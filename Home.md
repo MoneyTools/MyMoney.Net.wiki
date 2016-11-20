@@ -2,7 +2,7 @@ MyMoney is a rich client .NET 4.0 ClickOnce application for managing your person
 
 ![](https://github.com/clovett/MyMoney.Net/blob/master/Website/ScreenShot.png)
 
-![](https://github.com/clovett/MyMoney.Net/blob/master/Website/Icons/Accounts.png) Supports Banking, Credit Card, and Investment accounts, with Auto Categorization, Statement Reconcilitation, and simple identification and merging of duplicate transactions. 
+![](https://github.com/clovett/MyMoney.Net/blob/master/Website/Icons/Accounts.png) Supports [Banking](Bank-Accounts), Credit Card, and Investment accounts, with Auto Categorization, Statement Reconcilitation, and simple identification and merging of duplicate transactions. 
 
 ![](https://github.com/clovett/MyMoney.Net/blob/master/Website/Icons/Download.png) Save a lot of typing using secure [Online Banking](Online-Banking) to download statements from your bank, using OFX over secure HTTPS. No middle man storage of your account information, everything is directly from your bank to your local PC, just as secure as if you logged onto your Bank website and downloaded transactions yourself. For banks that don't support OFX, you can download Money or Quicken QFX files and import them. 
 
