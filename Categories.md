@@ -25,13 +25,13 @@ You can also get to this view from any transaction using Right Click "View By Ca
 
 The Categories Panel provides the following context menu items:
 
-Properties brings up the categories dialog for the selected category.
+**Properties **brings up the categories dialog for the selected category.
  
-Add New Category allows you to add a new top level or sub category which will then be inserted in the right place in the tree.
+**Add New Category **allows you to add a new top level or sub category which will then be inserted in the right place in the tree.
  
-Rename allows you to edit the category name, but won't let you specify an existing name here.  If you want to "merge" two categories use Drag/Drop - see below.
+**Rename **allows you to edit the category name, but won't let you specify an existing name here.  If you want to "merge" two categories use Drag/Drop - see below.
 
-Delete can only delete an unused category and will pop up the rename category dialog if you have transactions using this category so that you can redirect those transactions to some other category.
+**Delete **can only delete an unused category and will pop up the rename category dialog if you have transactions using this category so that you can redirect those transactions to some other category.
  
 You can also Drag/Drop a category anywhere in this list to change it's parent category.
  
