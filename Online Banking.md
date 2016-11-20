@@ -7,21 +7,21 @@ August 26, 2011
 [Home](Home)
 
 If your bank is in
-the[OFX
-Bank List](OFX Bank List)then chances are MyMoney can automatically download statements
+the [OFX
+Bank List](OFX Bank List) then chances are MyMoney can automatically download statements
 for you using the OFX protocol over a secure sockets (SSL) channel.You can sign up for online banking features
 using the “Download Accounts” menu item
 on the accounts panel context menu.
 
 If you are not sure
-you trust the internet for this sort of thing, please see[OFX
-Security](OFX%20Securityection-id={34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA}age-id={F16CFC57-A461-4E8F-8450-F9C71E6CF679}ndase-path=https://d.docs.live.net/8be02e1f61cabe84/Money%20Specs/Documentation.one)for more information.
+you trust the internet for this sort of thing, please see [OFX
+Security](OFX%20Securityection-id={34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA}age-id={F16CFC57-A461-4E8F-8450-F9C71E6CF679}ndase-path=https://d.docs.live.net/8be02e1f61cabe84/Money%20Specs/Documentation.one) for more information.
 
 ![](Images/Online%20Banking.png)
 
 This takes you to
 the following Online Accounts dialog.This dialog fetches known banks that support online banking (otherwise
-known asOFX) and shows a list in the
+known as OFX) and shows a list in the
 Name field dropdown.
 
 ![](Images/Online%20Banking1.png)
@@ -34,8 +34,8 @@ financial software packages.
 
 When you connect, if
 anything goes wrong you will see a message like this.If you have problems connecting to your bank,
-then checkthe[Known
-OFX Issues](Known OFX Issues)for more information.
+then checkthe [Known
+OFX Issues ](Known OFX Issues)for more information.
 
 ![](Images/Online%20Banking2.png)
 
@@ -53,11 +53,11 @@ It is possible that
 your bank will also challenge you to provide more information as part of their
 "Multi-Factor Authentication",
 or "AUTHTOKEN", or "ChangePassword" protocols - see[OFX
-Security](OFX%20Securityection-id={34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA}age-id={F16CFC57-A461-4E8F-8450-F9C71E6CF679}ndase-path=https://d.docs.live.net/8be02e1f61cabe84/Money%20Specs/Documentation.one)for more information.
+Security](OFX%20Securityection-id={34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA}age-id={F16CFC57-A461-4E8F-8450-F9C71E6CF679}ndase-path=https://d.docs.live.net/8be02e1f61cabe84/Money%20Specs/Documentation.one) for more information.
 
 If you enter the
 right authentication information then you should see your online accounts which
-you can thenAdd(if they are not already
+you can then Add (if they are not already
 found in your list of accounts).
 
 ![](Images/Online%20Banking4.png)
@@ -75,7 +75,7 @@ If you were
 expecting a green check mark, but instead see a blue question mark for a given
 account, then it means your account numbers don't match what was downloaded
 from your bank. You can go back to your Account Properties to fix your account
-number, then try again.See[Setup
+number, then try again.See [Setup
 Accounts](Setup Accounts)
 
 Multiple Accounts at the same Financial Institution
@@ -128,7 +128,8 @@ tells you how many transactions were downloaded:
 You can click the
 row titled "Downloaded 43 new transactions" to see just those
 transactions that were downloaded.From
-there you can add missing[Category](Categories)information.They will stayboldas a reminder that you need to review them
+there you can add missing [Category](Categories)
+information.They will stay bold as a reminder that you need to review them
 .A good practice is to only accept the
 ones you have receipts for.For example,
 I recently found a transaction for several thousand dollars for the purchase of
@@ -164,11 +165,12 @@ By default for new
 accounts the program requests the last 30 days.After the first download it requests new transactions from the last time
 you clicked "Download".But if
 you need to you can reset the "Last
-Download" date using the Account Properties dialog.See[Setup
+Download" date using the Account Properties dialog.See [Setup
 Accounts](Setup Accounts).
 
 
-See also:[Merging](Merging)|[Home](Home)
+See also: [Merging](Merging)
+| [Home](Home)
 
 
 

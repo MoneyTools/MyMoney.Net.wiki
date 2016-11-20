@@ -18,7 +18,7 @@ ENTER or EQUALS it replaces the expression with the answer, in this case:
 $1187.50.
 
 It will then forget
-the expression so no, it is not a Spreadsheet application :-)
+the expression so no, it is not a Spreadsheet application :-) 
 
 Valid symbols are:
 

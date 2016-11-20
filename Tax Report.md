@@ -12,7 +12,7 @@ the Category Properties dialog:
 ![](Images/Tax%20Report.png)
 
 The
-tax categories are defined here:[http://turbotax.intuit.com/txf/TXF041.jsp](http://turbotax.intuit.com/txf/TXF041.jsp)
+tax categories are defined here: [http://turbotax.intuit.com/txf/TXF041.jsp](http://turbotax.intuit.com/txf/TXF041.jsp)
 
 The following report
 can be used to create a tax report which is then exportable to Turbo Tax:
@@ -30,7 +30,7 @@ file which can be imported into Turbo Tax.
 
 The report shows a summary for each category and each
 account.It also shows long term and
-short term capital gains (See[Cost
+short term capital gains (See [Cost
 Basis](Cost Basis)) for any security sales you have in your
 investment accounts.
 
@@ -57,9 +57,10 @@ Known bugs:
      effort.
 * Window resizing is really
      slow when the Tax Report is visible for some reason, some sort of WPF flow
-     document bug I suspect. 
+     document bug I suspect.  
 
-[Home](Home)|[Cost
+[Home](Home)
+| [Cost
 Basis](Cost Basis)
 
 

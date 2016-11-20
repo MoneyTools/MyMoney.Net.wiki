@@ -19,21 +19,21 @@ You can navigate
 ### Goto
 related transaction (F12)
 navigate between
-each end of a Transfer using
+each end of a Transfer using 
 
 ### View
 Transactions by Account
 show all
-transactions in the same Account as the selected transaction
+transactions in the same Account as the selected transaction 
 
 ### View
 Transactions by Category
 show
-all transactions with the same Categoryas the selected transaction
+all transactions with the same Categoryas the selected transaction 
 
 ### View Transactions by Payee
 show
-all transactions with the same Payee as the selected transaction
+all transactions with the same Payee as the selected transaction 
 
 ### View
 Transactions by Security

@@ -11,15 +11,17 @@ your known Securities using this View menu item:
 ![](Images/Securities.png)
 
 The following view
-appears, and is where you can specify theTypeof the security.The current price for
-Securities is automatically retrieved from[http://www.webservicex.net](http://www.webservicex.net)on a daily basis.The
+appears, and is where you can specify the Type
+of the security.The current price for
+Securities is automatically retrieved from [http://www.webservicex.net](http://www.webservicex.net)
+on a daily basis.The
 "LastPrice" is the previous day's closing price and %Change is the
 daily change.
 
 ![](Images/Securities1.png)
 
 You can enter any
-type of security in here.If[http://www.webservicex.net](http://www.webservicex.net)doesn't know
+type of security in here.If [http://www.webservicex.net](http://www.webservicex.net) doesn't know
 what it is then you can enter the price details manually.This view is also where you need to enter
 stock split information.If you click
 the little triangle in the first column the stock split window appears:
@@ -27,9 +29,9 @@ the little triangle in the first column the stock split window appears:
 
 Obviously you only
 need to go back as far as your first Buy transaction for each security.The following web site can be a good source
-of stock split history information:[http://getsplithistory.com/](http://getsplithistory.com/)
+of stock split history information: [http://getsplithistory.com/](http://getsplithistory.com/)
 
-MyMoneydoes not currently keep any stock price
+MyMoney does not currently keep any stock price
 history information, which helps keep your database smaller.But it does mean it cannot show % change over
 different time ranges.
 

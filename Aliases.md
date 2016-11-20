@@ -14,7 +14,7 @@ for newly downloaded transactions to automatically pick up the nice name you
 prefer for a given Payee.
 
 You can manage all
-your Aliases using theView/Aliasesmenu
+your Aliases using the View/Aliases menu
 item:
 
 ![](Images/Aliases.png)
@@ -23,7 +23,8 @@ If you delete a row
 from this list, it will not "undo" the rename, it will simply remove
 the alias so that future auto-renames no longer take place.
 
-See also[Payees](Payees)|[Home](Home).
+See also [Payees](Payees)
+| [Home](Home).
 
 
 

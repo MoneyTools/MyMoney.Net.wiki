@@ -15,7 +15,7 @@ using this context menu item when you right click on a transaction:
 
 Then a little widget
 will appear next to the payment column so you can expand/collapse the split
-details.
+details. 
 
 ![](Images/Splits1.png)
 
@@ -32,7 +32,8 @@ this button on the toolbar to show or hide all splits for all transactions:
 ![](Images/Splits2.png)
 
 You can do a
-transfer in a split, see[Transfers](Transfers)for details.
+transfer in a split, see [Transfers](Transfers)
+for details.
 
 If you right click a
 split the context menu provides the following handy things:
@@ -45,12 +46,13 @@ the clipboard.
 Paste the split into
 another transaction
 ### 
+
 Delete
 Delete the
 split
 
 ### Copy
-all splits
+all splits 
 Copy all splits onto
 the clipboard.
 
@@ -80,8 +82,14 @@ View all
 transactions that have the same payee as the selected split
 
 
-See also[Quick
-Search](Quick Search)|[Filtering](Filtering)|[Transfers](Transfers)|[Splits](Splits)|[Navigation](Navigation)|[Keyboard](Keyboard)|[Calculator](Calculator)|[Home](Home)
+See also [Quick
+Search](Quick Search) |[Filtering](Filtering)
+|[Transfers](Transfers)
+|[Splits](Splits)
+|[Navigation](Navigation)
+|[Keyboard](Keyboard)
+| [Calculator](Calculator)
+| [Home](Home)
 
 
 

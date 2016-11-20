@@ -16,13 +16,13 @@ following Report:
 
 You will get an all
 up "Investment Portfolio"
-report similar to the[Portfolio
-Tab](Investment Accounts)on a single[Investment
-Accounts](Investment Accounts)but this one provides an all up portfolio, ignoring transfers
+report similar to the [Portfolio
+Tab](Investment Accounts) on a single [Investment
+Accounts](Investment Accounts) but this one provides an all up portfolio, ignoring transfers
 between your accounts.This report will
 not include cash balances from bank accounts, or liabilities from any
-outstanding Loans.See[Networth
-Report](Networth Report)for that.
+outstanding Loans.See [Networth
+Report](Networth Report) for that.
 
 ![](Images/Investment%20Portfolio2.png)
 
@@ -65,8 +65,8 @@ since you bought that security.The Unit
 Cost is what you paid for the security and the Cost Basis is what you paid, but
 adjusted by any stock splits.
 
-See[Tax
-Report](Tax Report)for information on how to export capital gains tax information into
+See [Tax
+Report](Tax Report) for information on how to export capital gains tax information into
 Turbo Tax.
 
 [Home](Home)

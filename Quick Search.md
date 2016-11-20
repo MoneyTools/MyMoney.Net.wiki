@@ -29,7 +29,7 @@ boolean expression containing the following:
 ### 
 ### and
 Finds items that
-have both strings
+have both strings 
 
 ### 
 Same as
@@ -37,13 +37,13 @@ Same as
 
 ### or
 Finds items that
-have either string
+have either string 
 
-### |
+### | 
 Same as
 "or"
 
-### ()
+### () 
 Parentheses can
 group sub expressions
 
@@ -54,7 +54,7 @@ the above special symbols so they are matched as literals
 
 
 ## For
-example:
+example: 
 ![](Images/Quick%20Search2.png)
 find any transaction
 containing the string “costco fuel” in any combination of upper or lower case.
@@ -79,7 +79,8 @@ Find transactions
 containing the string "costco gas".So the ampersand here is not treated as a
 logical operation because of the double quotes.
 
-See also[Filtering](Filtering)|[Home](Home)
+See also [Filtering](Filtering)
+| [Home](Home)
 
 
 

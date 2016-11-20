@@ -31,8 +31,8 @@ category that has not been seen before the following dialog will appear:
 ![](Images/Categories2.png)
 
 Most of these fields
-are optional, except the name and Type.The Tax Category field is used by the[Tax
-Report](Tax Report)and is important if you want to export tax information to Turbo Tax.
+are optional, except the name and Type.The Tax Category field is used by the [Tax
+Report](Tax Report) and is important if you want to export tax information to Turbo Tax.
 
 When you select the
 "CATEGORIES" panel on the left you will see all your categories in a
@@ -56,25 +56,25 @@ transaction belongs in using "View By Account" or the back button.
 The Categories Panel
 provides the following context menu items:
 
-Propertiesbrings up the categories dialog for
+Properties brings up the categories dialog for
 the selected category.
 
-Add New Categoryallows you to add a new top
+Add New Category allows you to add a new top
 level or sub category which will then be inserted in the right place in the
 tree.
 
-Renameallows you to edit the category name,
+Rename allows you to edit the category name,
 but won't let you specify an existing name here.If you want to "merge" two
 categories use Drag/Drop - see below.
 
-Deletecan only delete an unused category
+Delete can only delete an unused category
 and will pop up the rename category dialog if you have transactions using this
 category so that you can redirect those transactions to some other category.
 
 You can also
 Drag/Drop a category anywhere in this list to change it's parent category.
 
-For informationBalance Budget- see[Budgets](Budgets)
+For information Balance Budget - see [Budgets](Budgets)
 
 
 Reorganizing using Drag/Drop
@@ -103,8 +103,8 @@ of leaving the transactions uncategorized, it moves them all to the new
 category you chose.
 
 
-See also[Auto
-Categorization](Auto Categorization)|[Home](Home)
+See also [Auto
+Categorization](Auto Categorization) | [Home](Home)
 
 
 

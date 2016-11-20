@@ -25,7 +25,7 @@ Attachments are not
 stored in the SQL Database, they are stored in the folder next to your database
 named *.Attachments.Inside this folder
 you will see subfolders organized by account, and inside those you will see
-your attachments named with the transaction id.
+your attachments named with the transaction id. 
 
 If you already have
 an attachment then the dialog loads it up so you can see it:
@@ -38,7 +38,8 @@ need to keep the paper copy someplace.
 
 If you want to add a
 new attachment you can paste an image or any rich text (which is handy if the
-receipt was in an email) or you can click theScanbutton :
+receipt was in an email) or you can click the Scan
+button :
 
 ![](Images/Attachments4.png)
 
@@ -47,12 +48,12 @@ connected scanner like this is perfect for scanning receipts:
 ![](Images/Attachments5.png)
 Click scan and it
 should recognize the boundary of the image.If the boundary is not correct, you can move the blue image cropping
-boundary to wherever you want and the image will be cropped when you clicksaveor close the dialog.
+boundary to wherever you want and the image will be cropped when you click save or close the dialog.
 
 ![](Images/Attachments6.png)
 
 If you don't like
-the scan, just pressdeleteand try
+the scan, just press delete and try
 again.Some receipts have ten feet of
 crap at the bottom that has nothing to do with your purchase.You might want to cut that off before
 scanning in order to save on disk space.One year worth of receipts, about 750 of them, takes about 60

@@ -6,7 +6,7 @@ March 16, 2012
 
 [Home](Home)
 
-TheMyMoneyapplication shows you information about
+The MyMoney application shows you information about
 the available updates that you can download.First it pings the vteam site and finds the latest info and if a newer
 version is available a new button appears on top right of the toolbar:
 
@@ -30,7 +30,7 @@ The Publisher should
 show "vteam.com".
 
 After installing an
-updateWindows 8may stop the app from
+update Windows 8 may stop the app from
 launching with this popup:
 ![](Images/Updates4.png)
 

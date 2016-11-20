@@ -6,7 +6,7 @@ February 09, 2012
 
 [Home](Home)
 
-Warning:The budget feature is still very much a work in
+Warning: The budget feature is still very much a work in
 progress.All suggestions are welcome.
 
 Budgeting is about
@@ -21,8 +21,8 @@ doing along the way.
 
 The first step in
 building a budget is deciding which bank accounts to include.You can add a bank account by checking the
-following box on the[Account
-Properties](Setup Accounts)dialog:
+following box on the [Account
+Properties](Setup Accounts) dialog:
 
 ![](Images/Budgets.png)
 
@@ -37,7 +37,8 @@ bother tracking spendingin because it
 is just small potatoes, then those might be excluded from your budget.
 
 The budget then will
-be managed primarily from the[Categories](Categories)panel.Initially you will see a column
+be managed primarily from the [Categories](Categories)
+panel.Initially you will see a column
 of zeros in the where the budget balances will be:
 
 ![](Images/Budgets1.png)
@@ -68,7 +69,7 @@ bring up the "Properties" dialog, and there you can enter this budget
 amount.
 ![](Images/Budgets3.png)
 
-TheActualfield here is showing the average
+The Actual field here is showing the average
 monthly spending.This field is just
 here for your convenience, you can ignore it or you can compute the actual
 spending for different ranges of time using the following drop down combo:
@@ -109,8 +110,8 @@ split, or the split is not complete:
 ![](Images/Budgets8.png)
 
 For example, when
-you expand this split you might see there is anunassigned
-amountlisted:
+you expand this split you might see there is an unassigned
+amount listed:
 ![](Images/Budgets9.png)
 
 Transfers may be
@@ -126,7 +127,7 @@ add a category and try again.
 Once all
 transactions have the required category information the Start button will work
 as follows.First money is taken from
-yourIncomecategory, typically
+your Income category, typically
 "savings" and is spread across your expense categories according to
 the budget amounts you defined earlier.Then the actual expenses are subtracted for the month you specified and
 the "balance" of your budget for that month is now showing.You might see something like this:
@@ -136,7 +137,8 @@ the "balance" of your budget for that month is now showing.You might see somethi
 The categories that
 show red have overspent their budgeted amount for that month.This is normal.Budgets do go over and under from month to
 month and you will see this illustrated in the Budget chart which you can
-display by clicking the Budget tab in the[Charts](Charts)area.
+display by clicking the Budget tab in the [Charts](Charts)
+area.
 ![](Images/Budgets12.png)
 
 But if you see

@@ -28,190 +28,191 @@ from 14 banks may indicate those banks don't really support OFX, or have shut
 down their OFX servers.
 
 22: Did not get the expected response from your
-financial institution. Your bank requiressecurity level 'TYPE1'which is not supported.
+financial institution. Your bank requires security level 'TYPE1' which is not supported. 
 Achieva Credit Union
+
 Affinity Plus
-Federal Credit Union
+Federal Credit Union 
 Canyon State Credit
-Union
-Credit Union 1
-Credit Union ONE
+Union 
+Credit Union 1 
+Credit Union ONE 
 Denver Community
-Federal Credit Union
-FAA Credit Union
-Hudson Valley FCU
+Federal Credit Union 
+FAA Credit Union 
+Hudson Valley FCU 
 IBM Southeast
-Employees Federal Credit Union
-Insight CU
+Employees Federal Credit Union 
+Insight CU 
 JSC Federal Credit
-Union
-Mercer
+Union 
+Mercer 
 Missoula Federal
-Credit Union
-Morgan Keegan Co, Inc.
+Credit Union 
+Morgan Keegan Co, Inc. 
 Robert W. Baird
-Co.
+Co. 
 Sacramento Credit
-Union
+Union 
 T. Rowe Price
-Retirement Plans
+Retirement Plans 
 UBS Financial
-Services Inc.
+Services Inc. 
 Unity One Federal
-Credit Union
+Credit Union 
 USAgencies Credit
-Union
+Union 
 Velocity Credit
-Union
+Union 
 Whatcom Educational
-CU
+CU 
 
 15: The underlying connection was closed: Could not
-establish trust relationship for theSSL/TLS secure channel.
+establish trust relationship for the SSL/TLS secure channel. 
 121 Financial Credit
-Union
+Union 
 Amplify Federal
-Credit Union
+Credit Union 
 Continental Federal
-Credit Union
+Credit Union 
 CPM Federal Credit
-Union
-Elevations CU
+Union 
+Elevations CU 
 Hawthorne Credit
-Union
+Union 
 Navy Army Federal
-Credit Union
+Credit Union 
 Picatinny Federal
-Credit Union
+Credit Union 
 Yakima Valley Credit
-Union
-Bank One
-Chase
-First USA
+Union 
+Bank One 
+Chase 
+First USA 
 FirstBank of
-Colorado
+Colorado 
 Northern Trust –
-Banking
+Banking 
 Northern Trust –
-Investments
+Investments 
 The result of these
 errors are harder to debug because the error message is so non-descript.Some of the errors may indicate that the bank
 actually does not talk OFX at all, or they have shut down that gateway, like
 the “Bank of America (California)” case below.
 
 10: The remote server returned an error: (400) Bad
-Request.
+Request. 
 Abbott Laboratories
-Employee CU
+Employee CU 
 Andrews Federal
-Credit Union
+Credit Union 
 Century Federal
-Credit Union
+Credit Union 
 Charlotte State Bank
-– DC
-Fremont Bank
+– DC 
+Fremont Bank 
 Janney Montgomery
-Scott LLC
-Las Colinas FCU
+Scott LLC 
+Las Colinas FCU 
 Prudential
-Retirement
-Sterne Agee
-T. Rowe Price
+Retirement 
+Sterne Agee 
+T. Rowe Price 
 
 3: The remote server returned an error: (404) Not
-Found.
-Air Academy FCU
+Found. 
+Air Academy FCU 
 Allegiance Community
-Bank
+Bank 
 Citadel Federal
-Credit Union
+Credit Union 
 
-2: Error parsing OFX response
+2: Error parsing OFX response 
 American Express
-Brokerage
+Brokerage 
 Educational
-Employees CU
+Employees CU 
 
 1: Bank of America has completed a planned systems
-update for accounts opened in California. Please visit[www.bankofamerica.com/Financialmanagement](http://www.bankofamerica.com/Financialmanagement)for detailed instructions on how to update your
-settings and avoid service interruptions.
+update for accounts opened in California. Please visit [www.bankofamerica.com/Financialmanagement](http://www.bankofamerica.com/Financialmanagement) for detailed instructions on how to update your
+settings and avoid service interruptions. 
 Bank of America
-(California)
+(California) 
 
 1: The remote server returned an error: (406) Not
-Acceptable.
+Acceptable. 
 Bank of Stockton –
-OLD
+OLD 
 
-2: General Error
+2: General Error 
 BB Banking and
-Bill Payment
+Bill Payment 
 Xceed Financial
-Credit Union
+Credit Union 
 
 2: The remote server returned an error: (500) Internal
-Server Error.
+Server Error. 
 Capitol Federal
-Savings Bank
+Savings Bank 
 Technology Credit
-Union
+Union 
 
 4: The underlying connection was closed: An unexpected
-error occurred on a send.
+error occurred on a send. 
 Dominion Credit
-Union
+Union 
 Fort Stewart Georgia
-Federal Credit Union
+Federal Credit Union 
 Silver State Schools
-CU
-Southeastern CU
+CU 
+Southeastern CU 
 
 3: The remote server returned an error: (503) Server
-Unavailable.
-First Clearing, LLC
-Wachovia Bank
+Unavailable. 
+First Clearing, LLC 
+Wachovia Bank 
 Wachovia Sec-Wells
-Fargo Advisors
+Fargo Advisors 
 
-3: Error returned from server
+3: Error returned from server 
 First National Bank
-of St. Louis
-Florida Gulf Bank
-ING Direct
+of St. Louis 
+Florida Gulf Bank 
+ING Direct 
 
 1: We're sorry for the inconvenience. This function is
 currently not available. Try the function again or call us at 1-888-464-3232 to
 speak with a Direct Associate. (Error Code: INVALID_PERSONAL_CUSTOMER)
-(27-Oct-2012 23:11)
-ING DIRECT Canada
+(27-Oct-2012 23:11) 
+ING DIRECT Canada 
 
-2: The operation has timed out
+2: The operation has timed out 
 Premier Bank
-Rochester
+Rochester 
 Private Bank of
-Buckhead
+Buckhead 
 
 1: The underlying connection was closed: The
-connection was closed unexpectedly.
-PSECU
+connection was closed unexpectedly. 
+PSECU 
 
 1: The server does not support the PROFMSGSRQV1
 request, or a request was made against an invalid organization. Please verify
 the Organization name and FID and try again. [ref:
-d43f244c-291c-486d-8d96-8f291689d6ae]
+d43f244c-291c-486d-8d96-8f291689d6ae] 
 Simmons First
-National Bank
+National Bank 
 
 2: The remote server returned an error: (501) Not
-Implemented.
+Implemented. 
 The Bank of Miami,
-N.A
+N.A 
 Western National
-Bank
+Bank 
 
 1: This server does not support the requested
-InstitutionID
-TIB Bank
+InstitutionID 
+TIB Bank 
 
 [Home](Home)
 

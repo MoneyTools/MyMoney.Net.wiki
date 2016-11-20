@@ -21,7 +21,7 @@ the same operation using drag/drop.
 
 The transactions are
 merged in a way that preserves any information that you might have entered in
-each transaction.
+each transaction. 
 
 
 

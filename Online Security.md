@@ -7,7 +7,7 @@ October 30, 2012
 [Home](Home)
 
 All communication
-with your bank over the OFX protocol is protected by encryption using theSecure Sockets Layer(SSL) over the standard
+with your bank over the OFX protocol is protected by encryption using the Secure Sockets Layer (SSL) over the standard
 web HTTPS protocol, which is the same level of protection you get when you
 logon to your bank using your web browser.The connection to the bank is a direct connection with no other servers in
 between.

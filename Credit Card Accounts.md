@@ -7,8 +7,8 @@ February 09, 2012
 [Home](Home)
 
 Credit Card Accounts
-are essentially identical to[Bank
-Accounts](Bank Accounts), except they will be listed in a different group under the
+are essentially identical to [Bank
+Accounts](Bank Accounts), except they will be listed in a different group under the 
 ![](Images/Credit%20Card%20Accounts.png)
 
 Some financial
@@ -24,8 +24,15 @@ the Accounts Panel will be red:
 This is to help
 remind our kids that red is bad, credit cards are insidious.User beware :-)
 
-See also[Quick
-Search](Quick Search)|[Filtering](Filtering)|[Transfers](Transfers)|[Splits](Splits)|[Navigation](Navigation)|[Keyboard](Keyboard)|[Calculator](Calculator)|[Merging](Merging)|[Home](Home)
+See also [Quick
+Search](Quick Search) |[Filtering](Filtering)
+|[Transfers](Transfers)
+|[Splits](Splits)
+|[Navigation](Navigation)
+|[Keyboard](Keyboard)
+| [Calculator](Calculator)|
+[Merging](Merging)
+| [Home](Home)
 
 
 

@@ -19,7 +19,7 @@ auto-categorization works best if you have already filled in the
 "Amount" of the transaction since it uses the following algorithm:
 
 1. Find all other transactions
-     involving thisPayeeand group them by their categories.
+     involving this Payee and group them by their categories.
 1. Find the mean for each group
      and find how many standard deviations the new amount is from that mean.
 1. Pick the group that is
@@ -35,7 +35,7 @@ at a consistently empty state.But the
 statistical nature of the algorithm can handle some variation here also.
 
 This works best if
-your Payee names are normalized using payee aliasing -- see[Aliases](Aliases).
+your Payee names are normalized using payee aliasing -- see [Aliases](Aliases).
 
 [Home](Home)
 

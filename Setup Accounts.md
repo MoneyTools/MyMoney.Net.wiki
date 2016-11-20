@@ -12,8 +12,8 @@ manually using the following context menu item available in the accounts panel:
 ![](Images/Setup%20Accounts.png)
 
 Or you can download
-your accounts using the[Online
-Banking](Online Banking)features.
+your accounts using the [Online
+Banking](Online Banking) features.
 
 If you are importing
 data from QIF files then you will need to create the accounts first.
@@ -25,7 +25,7 @@ download, which is just as good as QFX.
 
 Either way, the New
 Account dialog contains the following information.You can also get back to this dialog by right
-clicking on the account and selectingProperties:
+clicking on the account and selecting Properties:
 
 ![](Images/Setup%20Accounts1.png)
 
@@ -33,19 +33,20 @@ Most of these fields
 are optional, except Name, and Account Number.Name is the name of the account you would like to use, doesn't have to
 match your bank account name.
 
-Account numberis used to match downloaded
+Account number is used to match downloaded
 transactions, so needs to be correct.Sometimes these can be a bit tricky - for example Fidelity removes the
 "-" connector.So if you want
-to use the[Online
-Banking](Online Banking)feature you should "Add" the account that way to be sure
+to use the [Online
+Banking](Online Banking) feature you should "Add" the account that way to be sure
 the account number is correct.
 
-TheDescriptionis entirely optional.
+The Description is entirely optional.
 
-SeeAccount Typedescription below.
+See Account Type description below.
 
-TheTax Deferredcheckbox causes the value of this
-account to be separated in[Networth](Networth Report)and[Investment
+The Tax Deferred checkbox causes the value of this
+account to be separated in [Networth](Networth Report)
+and [Investment
 Portfolio](Investment Portfolio).For example, you could
 check this on a 401k or IRA account.
 
@@ -54,18 +55,18 @@ is the amount that you need to enter in order to start balancing the account,
 so whatever month you want start from, grab the ending balance from your
 previous bank statement.
 
-TheOnline Accountfield is how you connect your
-account to[Online
+The Online Account field is how you connect your
+account to [Online
 Banking](Online Banking).
 
-TheCurrencyis optional and is only needed if you
+The Currency is optional and is only needed if you
 plan to have multiple accounts with different currencies.
 
-TheReconcile Warningfield helps you remember to
-balance your accounts before your bank removes the online statements.See[Balancing
+The Reconcile Warning field helps you remember to
+balance your accounts before your bank removes the online statements.See [Balancing
 Accounts](Balancing Accounts).
 
-TheClosedcheckbox simply removes the account from
+The Closed checkbox simply removes the account from
 the default view to cleanup the list of accounts.Keeping these around can help with transfers
 from accounts that are still open.Closing
 an account does not remove any data.You
@@ -75,32 +76,33 @@ context menu:
 You probably never
 need to delete any data.15 years of
 transactions for a single family is about 15 megabytes.So with the size of hard drives these days,
-you can easily store all your transactions for life, including[Attachments](Attachments).Of course, I would then recommend the SQL
+you can easily store all your transactions for life, including [Attachments](Attachments).Of course, I would then recommend the SQL
 Lite database which will be able to handle bigger databases than the XML file
 formats.
 
-TheLast Downloaddate can be used to reset the
+The Last Download date can be used to reset the
 Online Account synchronization date.
 
 The following
 account types are supported:
 ![](Images/Setup%20Accounts2.png)
 
-SavingsandCheckingare designed for[Bank
-Accounts](Bank Accounts).MoneyMarketis just another kind of savings account.
+Savings and Checking
+are designed for [Bank
+Accounts](Bank Accounts).MoneyMarket is just another kind of savings account.
 
-Cashis like a bank account, and can be used to
+Cash is like a bank account, and can be used to
 track petty cash,
 
-Creditis for credit cards but is very similar
-to bank accounts.See[Credit
+Credit is for credit cards but is very similar
+to bank accounts.See [Credit
 Card Accounts](Credit Card Accounts).
 
-Investmentis for brokerage accounts.See[Investment
+Investment is for brokerage accounts.See [Investment
 Accounts](Investment Accounts).
 
-Assetis an account that you can deposit assets
-into just so they get added to your net worth statement.See[Assets](Assets).
+Asset is an account that you can deposit assets
+into just so they get added to your net worth statement.See [Assets](Assets).
 
 
 [Home](Home)

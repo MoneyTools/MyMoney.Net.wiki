@@ -18,12 +18,12 @@ default)
 
 ### Unreconciled
 Show only those
-transactions that have not been reconciled.See[Balancing
+transactions that have not been reconciled.See [Balancing
 Accounts](Balancing Accounts)
 
 ### Unaccepted
 Show only those
-transactions that have not been accepted.See[Online
+transactions that have not been accepted.See [Online
 Banking](Online Banking).
 
 ### Uncategorized
@@ -35,8 +35,8 @@ Show check marks
 indicating whether the transaction is included in a budget or not.
 
 
-See also[Quick
-Search](Quick Search)|[Home](Home)
+See also [Quick
+Search](Quick Search) | [Home](Home)
 
 
 

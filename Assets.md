@@ -29,8 +29,15 @@ Same can be done
 with cars or jewelry or any other large asset you wish to track as part of your
 net worth statement.
 
-See also[Quick
-Search](Quick Search)|[Filtering](Filtering)|[Transfers](Transfers)|[Splits](Splits)|[Navigation](Navigation)|[Keyboard](Keyboard)|[Calculator](Calculator)|[Merging](Merging)|[Home](Home)
+See also [Quick
+Search](Quick Search) |[Filtering](Filtering)
+|[Transfers](Transfers)
+|[Splits](Splits)
+|[Navigation](Navigation)
+|[Keyboard](Keyboard)
+| [Calculator](Calculator)
+| [Merging](Merging)
+| [Home](Home)
 
 
 

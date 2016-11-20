@@ -13,7 +13,7 @@ register.
 ![](Images/Charts.png)
 
 
-TheTrendschart shows the balance of your account
+The Trends chart shows the balance of your account
 over time.In this picture we can see
 two big deposits, and we also see the account dip below zero a few times.As you move the mouse a pointer follows
 showing the balance at that date :
@@ -27,7 +27,7 @@ compare 2010 and 2011 trends.
 ![](Images/Charts2.png)
 
 The next 2 tabs show
-pie charts ofincomeandexpenseby category for the selected
+pie charts of income and expense by category for the selected
 transactions you are looking at.
 
 ![](Images/Charts3.png)
@@ -50,7 +50,7 @@ column to see a filtered view of all transactions on that year or month (if you
 switch the view to Monthly).
 
 The Budget graph
-shows where you are at with your current[Budget](Budgets)
+shows where you are at with your current [Budget](Budgets)
 
 [Home](Home)
 

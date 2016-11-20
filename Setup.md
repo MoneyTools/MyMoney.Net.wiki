@@ -7,19 +7,21 @@ February 08, 2012
 [Home](Home)
 
 
-[MyMoney.exe](http://vteam.com/MyMoney/download/MyMoney.application)is a .NET 4.0 application for
+[MyMoney.exe](http://vteam.com/MyMoney/download/MyMoney.application) is a .NET 4.0 application for
 managing personal finances.It is
-automatically[updated](Updates)with the latest features and fixes.
+automatically [updated](Updates)
+with the latest features and fixes.
 
 When you first
 launch the app you will be greeted with a setup dialog where you can choose the
 type of data store you want to use.You
-will see three SQL options, and two XML file options.See detailed[Comparison](Setup)below on these options.
+will see three SQL options, and two XML file options.See detailed [Comparison](Setup)
+below on these options.
 
 ![](Images/Setup.png)
 
-SQL LiteandSQL
-CEoptions provide databases stored in a single file.The file is portable so you can move it with
+SQL Lite and SQL
+CE options provide databases stored in a single file.The file is portable so you can move it with
 you or store it on a folder that gets synchronized across your machines
 automatically.You can add a password to
 encrypt the file so if anyone steals the file they will not be able to read
@@ -32,13 +34,13 @@ the result of a failed decryption.
 ![](Images/Setup1.png)
 
 The SQL CE option is
-only available if you have the[Microsoft SQL
-Server Compact Edition 4.0](http://www.microsoft.com/download/en/details.aspx?id=17876)package installed whereas theSQL Liteoption requires no additional setup.
+only available if you have the [Microsoft SQL
+Server Compact Edition 4.0](http://www.microsoft.com/download/en/details.aspx?id=17876) package installed whereas the SQL Lite option requires no additional setup.
 
-TheSQL Serveroption allows you to store your
+The SQL Server option allows you to store your
 financial records in a full SQL server database.You can download a free SQL server from
 Microsoft called "SQL Express" or you can use the SQL Local Database
-that comes with Visual Studio.WhileMyMoneydoes not support more than one user at
+that comes with Visual Studio.While MyMoney does not support more than one user at
 a time, SQL server allows that database to be accessed from any machine on your
 network.It is also faster than SQL CE
 and supports Backup/Restore procedures and can have multiple user accounts. The
@@ -47,7 +49,7 @@ application.
 
 ![](Images/Setup2.png)
 
-TheXML Fileoption stores your data in a plain
+The XML File option stores your data in a plain
 text XML file. This is the least secure, and every save operation is a lot
 slower than if you use the SQL database options since it has to write out the
 entire data set each time.The XML
@@ -55,7 +57,7 @@ format is also larger than the other formats.
 
 ![](Images/Setup3.png)
 
-TheBinary XMLformat is a compressed, optionally
+The Binary XML format is a compressed, optionally
 encrypted XML format, so it is more secure, but every save operation is still a
 lot slower than if you use the SQL database options since it has to write out
 the entire data set each time you save whereas the SQL database are able to
@@ -79,12 +81,13 @@ To open a password
 protected file on another machine you must provide the same password that was
 used to save it.The password is saved
 in your local settings so you don't have to keep typing it in.But this convenience could also help you
-forget the password.
+forget the password. 
 
-Comparison
+Comparison 
 
 The following is a
-performance comparison between theSavetime of various formats, the time is in milliseconds, and this is using a
+performance comparison between the Save
+time of various formats, the time is in milliseconds, and this is using a
 realistic dataset (15 years worth of data for a family of 5):
 
 ![](Images/Setup7.png)
@@ -118,9 +121,10 @@ The Binary XML file
 is small because it is encrypted (assuming you provide a password).XML compresses very well, even better than
 SQL binary data.This is the reason
 Office uses a compressed XML format also.But, as always, it is a classic space/time trade off since binary XML
-also has the slowestSavetime.
+also has the slowest Save time.
 
-Next step, see[Welcome](Welcome)|[Home](Home)
+Next step, see [Welcome](Welcome)
+| [Home](Home)
 
 
 
