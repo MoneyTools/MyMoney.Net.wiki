@@ -5,566 +5,553 @@ October 30, 2012
 12:57 AM
 
 [Home](Home)
- 
+
 We have the OFX URL for the following 338 banks and we
 can get a valid OFX profile response from them, so theoretically with the right
 online user id and password you should be able to connect to these banks and
-download your statements automatically after you follow the [Online
-Banking](Online Banking) instructions.
- 
+download your statements automatically after you follow the[Online
+Banking](Online Banking)instructions.
+
 If your bank is not
-listed here, you may be able to get it from [http://www.ofxhome.com/](http://www.ofxhome.com/).   Please also check the [Known
+listed here, you may be able to get it from[http://www.ofxhome.com/](http://www.ofxhome.com/).Please also check the[Known
 OFX Issues](Known OFX Issues).
- 
-1st Advantage FCU 
-1st Source Bank 
+
+1st Advantage FCU
+1st Source Bank
 Advantage National
-Bank 
+Bank
 Advantis Credit
-Union 
+Union
 Affinity Federal
-Credit Union 
+Credit Union
 Allegacy Federal
-Credit Union 
+Credit Union
 Allied Healthcare
-FCU 
-Alpine Bank 
+FCU
+Alpine Bank
 Amegy Bank of Texas
-– DIRECT 
+– DIRECT
 America First Credit
-Union 
-American Express Card 
-American Funds 
+Union
+American Express Card
+American Funds
 American Momentum
-Bank 
+Bank
 American National
-Bank 
+Bank
 American Riviera
-Bank 
+Bank
 Ameriprise Brokerage
-
 Ameritrade
-Institutional Services 
+Institutional Services
 AmSouth Investment
-Services, Inc. 
+Services, Inc.
 Anchor Bank –
-Washington 
+Washington
 APCO EMPLOYEES
-CREDIT UNION 
-Apple FCU 
+CREDIT UNION
+Apple FCU
 Arizona Federal
-Credit Union 
-Arizona State CU 
+Credit Union
+Arizona State CU
 AT Universal
-Card 
-Athol Savings Bank 
+Card
+Athol Savings Bank
 Banc of America
-Investment Services, Inc. 
-BancorpSouth 
+Investment Services, Inc.
+BancorpSouth
 Bank Fund Staff FCU
-New 
+New
 Bank of America (All
-Other States except WA and ID) 
+Other States except WA and ID)
 Bank of America
-(Formerly Fleet) 
+(Formerly Fleet)
 Bank of American
-Fork – Direct 
-Bank of Internet 
-Bank of Marin 
-Bank of Princeton 
+Fork – Direct
+Bank of Internet
+Bank of Marin
+Bank of Princeton
 Bank of Stockton –
-NEW 
+NEW
 Bank of the Cascades
-(formerly Farmers and Merchants Bank) 
-Bank of the West 
-Bank One (Chicago) 
+(formerly Farmers and Merchants Bank)
+Bank of the West
+Bank One (Chicago)
 Bank One (Michigan
-and Florida) 
-BankAtlantic 
+and Florida)
+BankAtlantic
 BankBoston PC
-Banking 
-BankDirect 
+Banking
+BankDirect
 Beverly Co-Operative
-Bank 
-Boeing Employees Credit Union 
+Bank
+Boeing Employees Credit Union
 Bridgehampton
-National Bank. NY 
+National Bank. NY
 California Bank
-Trust 
+Trust
 California Credit
-Union 
+Union
 Cambridge Portuguese
-Credit Union 
+Credit Union
 Cambridge Savings
-Bank 
+Bank
 Campus USA Credit
-Union 
-Capital Bank (CA) 
+Union
+Capital Bank (CA)
 Capital Bank- QN QB
-DC (FL) 
+DC (FL)
 Capital One Bank
-(Not Credit Cards) 
-Cardinal Bank 
+(Not Credit Cards)
+Cardinal Bank
 Cedar Point Federal
-Credit Union 
-Centra Credit Union 
+Credit Union
+Centra Credit Union
 Central Florida
-Educators Federal Credit Union 
-Centura Bank 
-Charles Schwab Co., INC 
+Educators Federal Credit Union
+Centura Bank
+Charles Schwab Co., INC
 Charles Schwab Bank,
-N.A. 
+N.A.
 Charlotte Metro
-Credit Union 
-Charter One 
+Credit Union
+Charter One
 Charter One �� Small
-Business 
+Business
 Chase Investment
-Services 
+Services
 Chase Manhattan Bank
-
-Chemical Bank 
+Chemical Bank
 Chesterfield Federal
-Credit Union 
+Credit Union
 Chevron Federal
-Credit Union 
-Chittenden Bank 
-Citi Cards 
+Credit Union
+Chittenden Bank
+Citi Cards
 Citi Personal Wealth
-Management 
-Citibank 
+Management
+Citibank
 Citizens and Farmers
-Bank 
+Bank
 Citizens Bank – Mid
-Atl – Consumer 
+Atl – Consumer
 Citizens Bank – New
-England – Business 
+England – Business
 Citizens Bank – New
-England – Consumer 
+England – Consumer
 City National Bank
-of CA-Dir Con 
+of CA-Dir Con
 City National Bank
-of Florida 
+of Florida
 City-County Federal
-Credit Union 
+Credit Union
 Clark County Credit
-Union 
+Union
 Clearview Federal
-Credit Union 
+Credit Union
 Collegedale Credit
-Union 
-Colonial Bank 
+Union
+Colonial Bank
 Columbia Credit
-Union 
+Union
 Comercial Federal
-Bank 
-Comerica 
+Bank
+Comerica
 Commerce Bank – MO,
-KS, IL 
+KS, IL
 Community Bank, N.A.
-
 Community Resource
-Bank 
+Bank
 Community Trust Bank
-of LA-IB 
-Compass Bank 
-CompassPC 
-COMSTAR FCU 
+of LA-IB
+Compass Bank
+CompassPC
+COMSTAR FCU
 Consumers Credit
-Union 
+Union
 Credit Suisse
-Private Banking 
+Private Banking
 CSFB Private Client
-Services 
-DATCU 
+Services
+DATCU
 Delta Community
-Credit Union 
+Credit Union
 Department of
-Commerce FCU 
+Commerce FCU
 Desert Schools
-Federal Credit Union 
-Discover Bank 
-Discover Card 
-Discover Platinum 
-E*TRADE Financial 
-EAB 
-East West Bank 
-Eastern Bank 
+Federal Credit Union
+Discover Bank
+Discover Card
+Discover Platinum
+E*TRADE Financial
+EAB
+East West Bank
+Eastern Bank
 Easthampton Savings
-Bank 
+Bank
 Eastman Credit Union
-
 Educational Systems
-FCU 
+FCU
 Educators CU WI –
-Direct 
-Edward Jones 
+Direct
+Edward Jones
 Fairwinds Credit
-Union 
+Union
 Fidelity Bank-
-Wichita 
-Fidelity Investments 
+Wichita
+Fidelity Investments
 Fidelity NetBenefits
-
-Fifth Third Bancorp 
-Finance Center FCU 
+Fifth Third Bancorp
+Finance Center FCU
 Financial Network
-Investment Corp 
+Investment Corp
 First American
-Bank-OK 
+Bank-OK
 First American State
-Bank 
-First Citizens 
+Bank
+First Citizens
 First Citizens Bank,
-NC, VA, WV 
-First Command Bank 
+NC, VA, WV
+First Command Bank
 First Commonwealth
-FCU 
+FCU
 First Community
-Credit Union – MO 
-First Hawaiian Bank 
-First Horizon 
+Credit Union – MO
+First Hawaiian Bank
+First Horizon
 First Independent
-Bank (Reno, NV) 
+Bank (Reno, NV)
 First Internet Bank
-of Indiana 
+of Indiana
 First Interstate
-Bank 
+Bank
 First Nat Bank of
-Springdale 
-First Republic Bank 
+Springdale
+First Republic Bank
 First Security
-Investment 
+Investment
 First Service
-Federal Credit Union 
-First Tech Federal Credit Union 
-First Tennessee 
-Firstar 
+Federal Credit Union
+First Tech Federal Credit Union
+First Tennessee
+Firstar
 Florence Savings
-Bank 
+Bank
 Fort Sill Federal
-Credit Union 
+Credit Union
 Franklin Templeton
-Bank Trust 
+Bank Trust
 Franklin Templeton
-Investments 
-Gold Canyon Bank 
+Investments
+Gold Canyon Bank
 Golden 1 Credit
-Union 
-Goldman Sachs 
+Union
+Goldman Sachs
 Greylock Federal
-Credit Union 
+Credit Union
 Harris Investor
-Services, Inc 
+Services, Inc
 Herald National Bank
--IB 
-Heritage Bank – KY 
+-IB
+Heritage Bank – KY
 Hewitt
-Assoc-YourBenefits Resources 
+Assoc-YourBenefits Resources
 Hewitt Financial
-Services 
+Services
 HFS Federal Credit
-Union 
+Union
 Hills Bank and Trust
-– Direct 
+– Direct
 Horizon Credit Union
-
 Huntington National
-Bank 
+Bank
 Indiana Members
-Credit Union 
+Credit Union
 ING Financial
-Partners 
+Partners
 ING Institutional
-Plan Services 
+Plan Services
 International Bank
-of Commerce 
+of Commerce
 InTouch Credit Union
-
-INTRUST Bank 
-Invesco 
+INTRUST Bank
+Invesco
 IronStone Bank –
-Direct Connect 
-J.P. Morgan 
+Direct Connect
+J.P. Morgan
 J.P. Morgan Chase
-Bank 
+Bank
 J.P. Morgan Chase
-Bank – Texas 
+Bank – Texas
 J.P. Morgan Clearing
-Corp. 
+Corp.
 J.P. Morgan Private
-Banking 
+Banking
 J.P. Morgan
-Retirement Plan Services 
+Retirement Plan Services
 J.P. Morgan
-Securities 
-Janus 
+Securities
+Janus
 Johns Hopkins
-Federal Credit Union 
+Federal Credit Union
 Kemba Credit Union,
-Inc. 
+Inc.
 Kemba Financial CU –
-Direct 
-Key Bank 
+Direct
+Key Bank
 Kinecta Federal
-Credit Union 
+Credit Union
 Kirtland Federal
-Credit Union 
+Credit Union
 Kitsap Community FCU
-
 Lake Trust Credit
-Union 
-LaSalle Bank N.A. 
+Union
+LaSalle Bank N.A.
 Last Chance Bank Of
-Hope 
-Liberty Bank ��� CT 
+Hope
+Liberty Bank ��� CT
 Local Government
-Federal CU 
+Federal CU
 Los Alamos National
-Bank 
+Bank
 Los Angeles
-Fireman’s Credit Union 
-M Bank 
+Fireman’s Credit Union
+M Bank
 M Securities,
-Inc. 
-Marquette Banks 
-Mellon Bank 
-Merchants Bank – VT 
-Merrill Lynch Co., Inc. 
+Inc.
+Marquette Banks
+Mellon Bank
+Merchants Bank – VT
+Merrill Lynch Co., Inc.
 Merrill Lynch Online
-Payment 
+Payment
 Metcalf Bank ���
-Business 
+Business
 Metcalf Bank ���
-Personal 
-Metro Bank 
+Personal
+Metro Bank
 Metro Health
-Services FCU 
-Michigan National 
+Services FCU
+Michigan National
 Michigan State
-University Federal CU 
-Middleburg Bank 
-Mission FCU 
-Morgan Stanley 
+University Federal CU
+Middleburg Bank
+Mission FCU
 Morgan Stanley
-(Smith Barney) 
+Morgan Stanley
+(Smith Barney)
 Motorola Employees
-Credit Union 
+Credit Union
 Mountain America
-Credit Union 
+Credit Union
 Mountain West Bank,
-NA–Montana 
-myStreetscape 
-Nantucket Bank 
+NA–Montana
+myStreetscape
+Nantucket Bank
 Nassau Educators FCU
-Quicken 
+Quicken
 Nassau Financial FCU
-
 National Bank of
-Arizona 
-National Penn Bank 
+Arizona
+National Penn Bank
 Nationwide Federal
-Credit Union 
-NetExchange Client 
+Credit Union
+NetExchange Client
 Nevada State Bank –
-NEW 
+NEW
 Nevada State Bank –
-OLD 
+OLD
 New Mexico Bank and
-Trust 
+Trust
 New Resource Bank –
-IB QFX WC DC 
-NewportFed 
-NMIS, LLC 
+IB QFX WC DC
+NewportFed
+NMIS, LLC
 North Community Bank
-
 Northampton
-Co-operative Bank 
+Co-operative Bank
 Northstar Bank of
-Texas 
+Texas
 Northwestern Mutual
-Credit Union 
-Norwest 
+Credit Union
+Norwest
 nuVision Financial
-FCU 
-OceanFirst Bank 
-OCTFCU 
-Old National 
-OneWest Bank 
-Oppenheimer Co. Inc. 
-OptionsXpress, Inc 
+FCU
+OceanFirst Bank
+OCTFCU
+Old National
+OneWest Bank
+Oppenheimer Co. Inc.
+OptionsXpress, Inc
 Oregon College
-Savings Plan 
+Savings Plan
 Oregon Community
-Credit Union 
+Credit Union
 Pacific Capital
-Bank, N.A. 
-Patelco CU 
+Bank, N.A.
+Patelco CU
 Penson Financial
-Services 
+Services
 People’s United Bank
-– CT 
-Peremel Company, Inc 
+– CT
+Peremel Company, Inc
 Pershing Advisor
-Solutions 
-PNC Bank 
+Solutions
+PNC Bank
 Premier America
-Credit Union 
+Credit Union
 Premier Members
-Federal Credit Union 
-Presidential Bank 
+Federal Credit Union
+Presidential Bank
 Principal Financial
-Group 
-Private Issue (R) 
+Group
+Private Issue (R)
 Provident Credit
-Union 
-Quicken Credit Card 
-Quincy Credit Union 
-Rabobank 
-RBC Bank (USA) 
-RBC Dain Rauscher 
+Union
+Quicken Credit Card
+Quincy Credit Union
+Rabobank
+RBC Bank (USA)
+RBC Dain Rauscher
 RBC Wealth
-Management 
+Management
 Redstone Federal
-Credit Union 
-Regions Bank 
-Republic Bank Trust 
+Credit Union
+Regions Bank
+Republic Bank Trust
 Rivermark Community
-Credit Union 
-Rock Canyon Bank 
-Ryan Beck Co 
-S Bank 
-SAFE Credit Union 
-Salem Five 
+Credit Union
+Rock Canyon Bank
+Ryan Beck Co
+S Bank
+SAFE Credit Union
+Salem Five
 Salomon Smith Barney
-
 Sandia Laboratory
-Federal Credit Union 
+Federal Credit Union
 Savings Institute
-Bank Trust 
+Bank Trust
 Schools Financial
-Credit Union 
+Credit Union
 Schwab – The 401k
-Company 
-Scottrade, Inc. 
-Sears Card 
+Company
+Scottrade, Inc.
+Sears Card
 Securian Financial
-Services, Inc. 
-ServisFirst Bank 
-ShareBuilder 
+Services, Inc.
+ServisFirst Bank
+ShareBuilder
 Sharonview Federal
-Credit Union 
+Credit Union
 Sierra Central
-Credit Union 
+Credit Union
 Smith Barney ���
-Investments 
-South Trust Bank 
+Investments
+South Trust Bank
 Southern Community
-Bank and Trust 
+Bank and Trust
 St. Marys Credit
-Union – NEW 
+Union – NEW
 Standard Federal
-Bank 
+Bank
 State Employees
-Credit Union 
+Credit Union
 Ste. Croix Regional
-FCU 
+FCU
 Summit Credit Union
-– WI 
+– WI
 Suncoast Schools
-Federal Credit Union 
-SunTrust 
+Federal Credit Union
+SunTrust
 Susquehanna Bank
-Group 
-Synergy FCU 
+Group
+Synergy FCU
 T. Rowe Price
-Brokerage 
-TD Ameritrade 
+Brokerage
+TD Ameritrade
 TD Bank
-BusinessDirect 
+BusinessDirect
 TD Bank Online
-Banking 
-Texans Credit Union 
-Texas Capital Bank 
+Banking
+Texans Credit Union
+Texas Capital Bank
 Texas Dow Employees
-Credit Union 
-The Fauquier Bank 
+Credit Union
+The Fauquier Bank
 The Golden 1 Credit
-Union 
+Union
 The National Iron
-Bank 
+Bank
 The Northampton
-Co-operative Bank 
-Think Mutual Bank 
+Co-operative Bank
+Think Mutual Bank
 TIAA-CREF Brokerage
-Services 
+Services
 Tower Federal Credit
-Union 
+Union
 Truliant Federal
-Credit Union 
+Credit Union
 U.S. Bank – PFM
-Direct Connect 
-Ulster Savings Bank 
-UMB Bank 
-Umpqua Bank 
-Union Bank, N.A. 
+Direct Connect
+Ulster Savings Bank
+UMB Bank
+Umpqua Bank
+Union Bank, N.A.
 United Bank –
-Business – MA 
+Business – MA
 United Bank –
-Massachusetts 
+Massachusetts
 United California
-Bank 
+Bank
 United Teletech
-Financial FCU 
+Financial FCU
 USAA Federal Savings
-Bank 
+Bank
 USAA Investment
-Management Co. 
-USE Credit Union 
+Management Co.
+USE Credit Union
 Utah Community
-Credit Union 
+Credit Union
 Utah Educational
-Savings Plan-UESP 
-UW Credit Union 
-VALIC 
-Valley Green Bank 
+Savings Plan-UESP
+UW Credit Union
+VALIC
+Valley Green Bank
 Van Kampen Funds,
-Inc. 
-Vanguard Group 
+Inc.
+Vanguard Group
 Vantage Credit Union
-
 Vectra Bank Colorado
-– QB 
-Vystar Credit Union 
+– QB
+Vystar Credit Union
 Waddell Reed –
-Ivy Funds 
-Wall Street Access 
+Ivy Funds
+Wall Street Access
 Washington Trust
-Bank 
+Bank
 Waterbury CT
-Teachers FCU 
+Teachers FCU
 Watermark Credit
-Union 
+Union
 Wells Fargo
-Advantage Funds 
+Advantage Funds
 Wells Fargo Advisors
-
-Wells Fargo Bank 
-West Coast Bank 
-Wheaton Bank Trust 
+Wells Fargo Bank
+West Coast Bank
+Wheaton Bank Trust
 Williamstown Savings
-Bank 
-Wings Financial 
-WSECU 
-Zions Bank 
-zWachovia 
+Bank
+Wings Financial
+WSECU
+Zions Bank
+zWachovia
 ZZZ – U.S. Trust
 Company, N.A.
- 
+
 [Home](Home)
 
 
 
- 
+
 
 
