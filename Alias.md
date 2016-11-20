@@ -1,4 +1,4 @@
-When you rename a payee and select the "Auto-Rename" checkbox in the Payee Rename dialog, then you are creating an "Alias" for that Payee.  Aliases are important for "Auto-Categorization" to work nicely.  Aliases make it possible for newly downloaded transactions to automatically pick up the nice name you prefer for a given Payee.
+When you rename a payee and select the "Auto-Rename" checkbox in the Payee Rename dialog, then you are creating an "Alias" for that Payee.  Aliases are important for "[Auto-Categorization](Auto-Categorization)" to work nicely.  Aliases make it possible for newly downloaded transactions to automatically pick up the nice name you prefer for a given Payee.
 
 You can manage all your Aliases using the View/Aliases menu item:
 
