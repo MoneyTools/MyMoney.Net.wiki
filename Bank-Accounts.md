@@ -1,6 +1,6 @@
 When you setup a bank account it will be empty, and you can start entering data by clicking in any column.   Click the column headers to sort the list by that column value.
 
-![](https://github.com/clovett/MyMoney.Net/blob/master/Website/BankAccount.png)
+![](https://github.com/clovett/MyMoney.Net/blob/master/Website/images/BankAccount.png)
 
 You can add a new transaction by clicking below the last one or by typing ENTER key twice after selecting the last row.  You can add a new transaction right before the selected one by typing the INSERT key on your keyboard, which is handy if you want to give it a date in that general location rather than scrolling to the end.
 
