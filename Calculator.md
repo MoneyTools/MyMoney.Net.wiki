@@ -4,14 +4,14 @@ Saturday,
 March 31, 2012
 10:46 PM
 
-[Home](Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 On most numeric
 fields within the MyMoney application you can type in a mathematic expression
 and as soon as it sees you do that a calculator will popup automatically.For example, in the following field I have
 entered the expression (1500 * 9.5)/12.
 
-![](Images/Calculator.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Calculator.png)
 
 Now when I type
 ENTER or EQUALS it replaces the expression with the answer, in this case:
@@ -76,7 +76,7 @@ the memory
 ### √
 Square root
 
-[Home](Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 

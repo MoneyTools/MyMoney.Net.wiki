@@ -4,7 +4,7 @@ Thursday,
 February 09, 2012
 2:42 AM
 
-[Home](Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 You can
 "Copy" the selected transaction, go to another account and Paste that
@@ -21,9 +21,9 @@ that split to the other transaction.
 Lastly, you can
 "Copy All Splits" if you select the following command after right
 click on a split:
-![](Images/Clipboard.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Clipboard.png)
 
-[Home](Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 

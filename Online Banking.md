@@ -4,11 +4,11 @@ Friday,
 August 26, 2011
 10:27 PM
 
-[Home](Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 If your bank is in
 the [OFX
-Bank List](OFX Bank List) then chances are MyMoney can automatically download statements
+Bank List](https://github.com/clovett/MyMoney.Net/wiki/OFX Bank List) then chances are MyMoney can automatically download statements
 for you using the OFX protocol over a secure sockets (SSL) channel.You can sign up for online banking features
 using the “Download Accounts” menu item
 on the accounts panel context menu.
@@ -17,14 +17,14 @@ If you are not sure
 you trust the internet for this sort of thing, please see [OFX
 Security](OFX%20Securityection-id={34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA}age-id={F16CFC57-A461-4E8F-8450-F9C71E6CF679}ndase-path=https://d.docs.live.net/8be02e1f61cabe84/Money%20Specs/Documentation.one) for more information.
 
-![](Images/Online%20Banking.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking.png)
 
 This takes you to
 the following Online Accounts dialog.This dialog fetches known banks that support online banking (otherwise
 known as OFX) and shows a list in the
 Name field dropdown.
 
-![](Images/Online%20Banking1.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking1.png)
 
 Find your bank in
 this list and then click “Connect…”.If
@@ -35,14 +35,14 @@ financial software packages.
 When you connect, if
 anything goes wrong you will see a message like this.If you have problems connecting to your bank,
 then checkthe [Known
-OFX Issues ](Known OFX Issues)for more information.
+OFX Issues ](https://github.com/clovett/MyMoney.Net/wiki/Known OFX Issues)for more information.
 
-![](Images/Online%20Banking2.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking2.png)
 
 If the “Connect” step works then it will show you the
 information returned from the OFX address, together with the credentials you
 need to logon:
-![](Images/Online%20Banking3.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking3.png)
 
 If this looks right
 you can enter your online banking user id and password for that bank.Included are instructions from the financial
@@ -60,23 +60,23 @@ right authentication information then you should see your online accounts which
 you can then Add (if they are not already
 found in your list of accounts).
 
-![](Images/Online%20Banking4.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking4.png)
 
-![](Images/Online%20Banking5.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking5.png)
 The blue question
 mark means the account numbers didn't match any of your existing accounts.Click this question mark button to add this
 account to your list of accounts.
 
 If the account was
 found in your local database you will see a green check mark instead:
-![](Images/Online%20Banking6.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking6.png)
 
 If you were
 expecting a green check mark, but instead see a blue question mark for a given
 account, then it means your account numbers don't match what was downloaded
 from your bank. You can go back to your Account Properties to fix your account
 number, then try again.See [Setup
-Accounts](Setup Accounts)
+Accounts](https://github.com/clovett/MyMoney.Net/wiki/Setup Accounts)
 
 Multiple Accounts at the same Financial Institution
 If you are tracking
@@ -86,7 +86,7 @@ may need two separate online accounts for that bank, with different logon creden
 
 To set this up, edit
 the "Name" field of the OnlineAccount dialog so it is unique:
-![](Images/Online%20Banking7.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking7.png)
 
 When you click
 Connect you will then be prompted for new credentials, type in the different
@@ -97,7 +97,7 @@ Sometimes (for
 example, when the accounts are linked at the financial institution) the online
 bank will return both accounts again when you login with the new credentials
 and so you will see two green checkmarks like this:
-![](Images/Online%20Banking8.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking8.png)
 
 But you may not want
 to do this.If you used your work
@@ -105,7 +105,7 @@ credentials, you may want to de-select your personal AMEX card by clicking the
 green checkmark.You will then see this
 :
 
-![](Images/Online%20Banking9.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking9.png)
 
 This will ensure
 that it doesn’t get confused and try and download your personal AMEX info using
@@ -116,19 +116,19 @@ your work AMEX credentials.
 Once the accounts
 have been added, you can use thefollowing button on the toolbar to download statements for these
 accounts:
-![](Images/Online%20Banking10.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking10.png)
 
 When you click the
 download button the following tab appears at the bottom section of the app:
-![](Images/Online%20Banking11.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking11.png)
 And when complete it
 tells you how many transactions were downloaded:
-![](Images/Online%20Banking12.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking12.png)
 
 You can click the
 row titled "Downloaded 43 new transactions" to see just those
 transactions that were downloaded.From
-there you can add missing [Category](Categories)
+there you can add missing [Category](https://github.com/clovett/MyMoney.Net/wiki/Categories)
 information.They will stay bold as a reminder that you need to review them
 .A good practice is to only accept the
 ones you have receipts for.For example,
@@ -148,7 +148,7 @@ and last QIF.
 Sometimes the OFX
 service might be down for maintenance, and you will get an error like this:
 
-![](Images/Online%20Banking13.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking13.png)
 When this happens
 you can click the "Details" link to find out more about what
 happened, sometimes this contains a message from the bank as to why the service
@@ -158,7 +158,7 @@ trying.You can manually remove the
 online connection by clearing the following field in your Account Properties
 dialog:
 
-![](Images/Online%20Banking14.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking14.png)
 
 Download Range
 By default for new
@@ -166,11 +166,11 @@ accounts the program requests the last 30 days.After the first download it reque
 you clicked "Download".But if
 you need to you can reset the "Last
 Download" date using the Account Properties dialog.See [Setup
-Accounts](Setup Accounts).
+Accounts](https://github.com/clovett/MyMoney.Net/wiki/Setup Accounts).
 
 
-See also: [Merging](Merging)
-| [Home](Home)
+See also: [Merging](https://github.com/clovett/MyMoney.Net/wiki/Merging)
+| [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 

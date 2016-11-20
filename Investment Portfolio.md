@@ -4,27 +4,27 @@ Thursday,
 February 09, 2012
 1:55 AM
 
-[Home](Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 If you click on the
 following divider in your Accounts view:
-![](Images/Investment%20Portfolio.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Investment%20Portfolio.png)
 
 Or select the
 following Report:
-![](Images/Investment%20Portfolio1.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Investment%20Portfolio1.png)
 
 You will get an all
 up "Investment Portfolio"
 report similar to the [Portfolio
-Tab](Investment Accounts) on a single [Investment
-Accounts](Investment Accounts) but this one provides an all up portfolio, ignoring transfers
+Tab](https://github.com/clovett/MyMoney.Net/wiki/Investment Accounts) on a single [Investment
+Accounts](https://github.com/clovett/MyMoney.Net/wiki/Investment Accounts) but this one provides an all up portfolio, ignoring transfers
 between your accounts.This report will
 not include cash balances from bank accounts, or liabilities from any
 outstanding Loans.See [Networth
-Report](Networth Report) for that.
+Report](https://github.com/clovett/MyMoney.Net/wiki/Networth Report) for that.
 
-![](Images/Investment%20Portfolio2.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Investment%20Portfolio2.png)
 
 The Gain/Loss is
 computed from when the stocks were purchased.There is no daily/monthly/quarterly numbers on gain/loss since this
@@ -40,13 +40,13 @@ followed by a list of all positions still held (after accounting for all
 Sell/Remove transactions) grouped by the security type.For example, you will see a summary like this
 for Equities:
 
-![](Images/Investment%20Portfolio3.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Investment%20Portfolio3.png)
 
 Each row here is
 expandable if you click on the little triangle on the left. For example, if you
 expand "Microsoft corp total"
 here you will see a list of details like this:
-![](Images/Investment%20Portfolio4.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Investment%20Portfolio4.png)
 
 This list contains a
 row for each unique buy date and unit price when you bought this stock.So each row then has unique "cost
@@ -66,10 +66,10 @@ Cost is what you paid for the security and the Cost Basis is what you paid, but
 adjusted by any stock splits.
 
 See [Tax
-Report](Tax Report) for information on how to export capital gains tax information into
+Report](https://github.com/clovett/MyMoney.Net/wiki/Tax Report) for information on how to export capital gains tax information into
 Turbo Tax.
 
-[Home](Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 

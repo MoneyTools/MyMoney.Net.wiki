@@ -4,21 +4,21 @@ Tuesday,
 February 07, 2012
 4:38 PM
 
-[Home](Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 The first column of
 a transaction view is labeled "A" and stands for
 "Attachments"
 
-![](Images/Attachments.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Attachments.png)
 
 When you have an
 attachment associated with a transaction a little paper clip appears like this:
-![](Images/Attachments1.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Attachments1.png)
 
 When you select this
 paper clip a scanner button appears:
-![](Images/Attachments2.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Attachments2.png)
 
 
 Attachments are not
@@ -30,7 +30,7 @@ your attachments named with the transaction id.
 If you already have
 an attachment then the dialog loads it up so you can see it:
 
-![](Images/Attachments3.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Attachments3.png)
 
 If you are keeping
 receipts for sales tax deduction, check with your accountant to see if you also
@@ -41,16 +41,16 @@ new attachment you can paste an image or any rich text (which is handy if the
 receipt was in an email) or you can click the Scan
 button :
 
-![](Images/Attachments4.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Attachments4.png)
 
 A little USB
 connected scanner like this is perfect for scanning receipts:
-![](Images/Attachments5.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Attachments5.png)
 Click scan and it
 should recognize the boundary of the image.If the boundary is not correct, you can move the blue image cropping
 boundary to wherever you want and the image will be cropped when you click save or close the dialog.
 
-![](Images/Attachments6.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Attachments6.png)
 
 If you don't like
 the scan, just press delete and try
@@ -65,15 +65,15 @@ attachments as you want associated with a single transaction.
 
 When you paste rich
 text content, it can also contain images.
-![](Images/Attachments7.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Attachments7.png)
 
 Printing
 Sometimes you need
 to return an item and you need a print out of the receipt, just select the
 image and click the print button:
-![](Images/Attachments8.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Attachments8.png)
 
-[Home](Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 

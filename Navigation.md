@@ -4,14 +4,14 @@ Thursday,
 February 09, 2012
 12:57 AM
 
-[Home](Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 There are several
 ways to navigate between different views, and MyMoney keeps a history of the
 views you have visited .You can
 navigate back and forwards through that view history using these buttons at the
 top left:
-![](Images/Navigation.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Navigation.png)
 
 You can navigate
 (and pivot) using the following commands on the transaction view context menu:
@@ -40,7 +40,7 @@ Transactions by Security
 show all investment
 transactions with the same Security
 
-[Home](Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 

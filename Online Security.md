@@ -4,7 +4,7 @@ Tuesday,
 October 30, 2012
 6:16 PM
 
-[Home](Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 All communication
 with your bank over the OFX protocol is protected by encryption using the Secure Sockets Layer (SSL) over the standard
@@ -17,7 +17,7 @@ hard to break, even if someone was spying on your network watching everything
 going over the wire, this is what they would see in a typical conversation
 between MyMoney and your bank.
 
-![](Images/Online%20Security.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Security.png)
 
 Decrypting this
 requires keys that a random spy will not have, which makes your data secure.
@@ -36,7 +36,7 @@ additional fields that need to be filled in order to authenticate your
 connection.These fields will show up on
 the Password Dialog, as shown below:
 
-![](Images/Online%20Security1.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Security1.png)
 
 
 Multi-Factor Authentication
@@ -45,7 +45,7 @@ ask for additional information at any time in the future, just as a double
 check using the MFAChallenge protocol.If this happens you will see the following dialog, with different
 questions depending on your bank.
 
-![](Images/Online%20Security2.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Security2.png)
 
 AuthToken
 Similarly, your bank
@@ -54,16 +54,16 @@ how to get one.This may involve
 visiting their web site or making a phone call.Once you have the token you can enter it here and then your bank will
 grant you online access to your bank accounts.
 
-![](Images/Online%20Security3.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Security3.png)
 
 Change Password
 Your bank may also
 request a password change.If this
 happens you will see this dialog:
 
-![](Images/Online%20Security4.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Security4.png)
 
-[Home](Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 

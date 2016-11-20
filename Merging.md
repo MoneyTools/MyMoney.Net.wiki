@@ -4,7 +4,7 @@ Tuesday,
 November 6, 2012
 11:21 PM
 
-[Home](Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 Sometimes you may
 find a duplicate transaction in your account.This can happen if the online banking transaction was not automatically
@@ -12,7 +12,7 @@ merged with a similar transaction you created by hand.For example, in the follow
 blue connector on the right showing us that we may have a duplicate transaction
 for $22.43 to Staples.
 
-![](Images/Merging.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Merging.png)
 
 In this case if you
 agree it is a duplicate you can click the "Merge" button and the
