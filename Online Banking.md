@@ -1,14 +1,14 @@
-# Online Banking
+
 
 Friday,
 August 26, 2011
 10:27 PM
 
-[Home](Home.htm)
+[Home](Home)
  
 If your bank is in
 the [OFX
-Bank List](OFX Bank List.htm) then chances are MyMoney can automatically download statements
+Bank List](OFX Bank List) then chances are MyMoney can automatically download statements
 for you using the OFX protocol over a secure sockets (SSL) channel.  You can sign up for online banking features
 using the “Download Accounts” menu item
 on the accounts panel context menu.  
@@ -37,7 +37,7 @@ financial software packages.
 When you connect, if
 anything goes wrong you will see a message like this.  If you have problems connecting to your bank,
 then check  the [Known
-OFX Issues ](Known OFX Issues.htm)for more information.
+OFX Issues ](Known OFX Issues)for more information.
  
 ![](Images/Online%20Banking2.png)
  
@@ -78,7 +78,7 @@ expecting a green check mark, but instead see a blue question mark for a given
 account, then it means your account numbers don't match what was downloaded
 from your bank. You can go back to your Account Properties to fix your account
 number, then try again.  See [Setup
-Accounts](Setup Accounts.htm)
+Accounts](Setup Accounts)
  
 Multiple Accounts at the same Financial Institution
 If you are tracking
@@ -131,7 +131,7 @@ tells you how many transactions were downloaded:
 You can click the
 row titled "Downloaded 43 new transactions" to see just those
 transactions that were downloaded.  From
-there you can add missing [Category](Categories.htm)
+there you can add missing [Category](Categories)
 information.  They will stay bold as a reminder that you need to review them
 .  A good practice is to only accept the
 ones you have receipts for.  For example,
@@ -171,11 +171,11 @@ After the first download it requests new transactions from the last time
 you clicked "Download".  But if
 you need to you can reset the "Last
 Download" date using the Account Properties dialog.  See [Setup
-Accounts](Setup Accounts.htm).
+Accounts](Setup Accounts).
  
  
-See also: [Merging](Merging.htm)
-| [Home](Home.htm)
+See also: [Merging](Merging)
+| [Home](Home)
 
 
 

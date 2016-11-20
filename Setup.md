@@ -1,21 +1,21 @@
-# Setup
+
 
 Wednesday,
 February 08, 2012
 11:39 PM
 
-[Home](Home.htm)
+[Home](Home)
  
  
 [MyMoney.exe](http://vteam.com/MyMoney/download/MyMoney.application) is a .NET 4.0 application for
 managing personal finances.  It is
-automatically [updated](Updates.htm)
+automatically [updated](Updates)
 with the latest features and fixes.
  
 When you first
 launch the app you will be greeted with a setup dialog where you can choose the
 type of data store you want to use.  You
-will see three SQL options, and two XML file options.  See detailed [Comparison](Setup.htm)
+will see three SQL options, and two XML file options.  See detailed [Comparison](Setup)
 below on these options.
  
 ![](Images/Setup.png)
@@ -125,8 +125,8 @@ Office uses a compressed XML format also. 
 But, as always, it is a classic space/time trade off since binary XML
 also has the slowest Save time.
  
-Next step, see [Welcome](Welcome.htm)
-| [Home](Home.htm)
+Next step, see [Welcome](Welcome)
+| [Home](Home)
 
 
 

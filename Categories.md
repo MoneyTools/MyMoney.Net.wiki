@@ -1,10 +1,10 @@
-# Categories
+
 
 Thursday,
 February 09, 2012
 12:26 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 Entering new
 categories is easy, simply type in the category name you want.  For example, I might enter
@@ -33,7 +33,7 @@ category that has not been seen before the following dialog will appear:
 Most of these fields
 are optional, except the name and Type. 
 The Tax Category field is used by the [Tax
-Report](Tax Report.htm) and is important if you want to export tax information to Turbo Tax.
+Report](Tax Report) and is important if you want to export tax information to Turbo Tax.
  
 When you select the
 "CATEGORIES" panel on the left you will see all your categories in a
@@ -75,7 +75,7 @@ category so that you can redirect those transactions to some other category.
 You can also
 Drag/Drop a category anywhere in this list to change it's parent category.
  
-For information Balance Budget - see [Budgets](Budgets.htm)
+For information Balance Budget - see [Budgets](Budgets)
  
  
 Reorganizing using Drag/Drop
@@ -105,7 +105,7 @@ category you chose.
  
  
 See also [Auto
-Categorization](Auto Categorization.htm) | [Home](Home.htm)
+Categorization](Auto Categorization) | [Home](Home)
  
 
 

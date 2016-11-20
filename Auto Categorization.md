@@ -1,10 +1,10 @@
-# Auto Categorization
+
 
 Friday,
 March 23, 2012
 1:49 PM
 
-[Home](Home.htm)
+[Home](Home)
  
 When transactions
 are downloaded they will not have any "Category" information.  But often times the category is 1:1 related
@@ -35,9 +35,9 @@ at a consistently empty state.  But the
 statistical nature of the algorithm can handle some variation here also.
  
 This works best if
-your Payee names are normalized using payee aliasing -- see [Aliases](Aliases.htm).
+your Payee names are normalized using payee aliasing -- see [Aliases](Aliases).
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

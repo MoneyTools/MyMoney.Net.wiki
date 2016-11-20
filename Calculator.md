@@ -1,10 +1,10 @@
-# Calculator
+
 
 Saturday,
 March 31, 2012
 10:46 PM
 
-[Home](Home.htm)
+[Home](Home)
  
 On most numeric
 fields within the MyMoney application you can type in a mathematic expression
@@ -76,7 +76,7 @@ the memory
 ### √
 Square root
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

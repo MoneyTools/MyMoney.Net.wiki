@@ -1,10 +1,10 @@
-# Sample Data
+
 
 Sunday,
 February 12, 2012
 12:23 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 After creating a new
 empty database the following Help menu item can be used to populate some sample
@@ -26,7 +26,7 @@ histogram from your real data which can then be used in creating other sample
 data sets more similar to yours, but randomly generated so as to protect your
 confidentiality.
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

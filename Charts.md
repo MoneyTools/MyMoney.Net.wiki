@@ -1,10 +1,10 @@
-# Charts
+
 
 Thursday,
 February 09, 2012
 1:23 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 Different types of
 Charts can be selected from the tab strip shown below the main transaction
@@ -52,9 +52,9 @@ column to see a filtered view of all transactions on that year or month (if you
 switch the view to Monthly).
  
 The Budget graph
-shows where you are at with your current [Budget](Budgets.htm)
+shows where you are at with your current [Budget](Budgets)
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

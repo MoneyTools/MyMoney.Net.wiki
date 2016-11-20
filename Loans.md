@@ -1,10 +1,10 @@
-# Loans
+
 
 Thursday,
 February 09, 2012
 3:06 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 You can track the
 amount you owe in a loan using a Loan account. 
@@ -43,7 +43,7 @@ A graph at the
 bottom also shows the principal versus interest over time:
 ![](Images/Loans4.png)
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

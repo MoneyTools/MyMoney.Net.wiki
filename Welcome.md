@@ -1,39 +1,39 @@
-# Welcome
+
 
 Wednesday,
 February 08, 2012
 11:59 PM
 
-[Home](Home.htm)
+[Home](Home)
  
 Once you have
-completed your database [Setup](Setup.htm)
+completed your database [Setup](Setup)
 you will be welcomed by the following screen. 
 On the left you see four expandable panels for managing [Bank
-Accounts](Bank Accounts.htm), [Categories](Categories.htm),
-[Payees](Payees.htm)
-and [Securities](Securities.htm).  In the main area on the right will be your
-banking transactions, and the bottom tabbed section will contain various [charts](Charts.htm)
+Accounts](Bank Accounts), [Categories](Categories),
+[Payees](Payees)
+and [Securities](Securities).  In the main area on the right will be your
+banking transactions, and the bottom tabbed section will contain various [charts](Charts)
 and download status information.  
  
 The first thing you
 will want to do is [setup
-your accounts](Setup Accounts.htm).
+your accounts](Setup Accounts).
  
 ![](Images/Welcome.png)
  
 If you just want to
 play with the app to get a feel for it you can populate your new database with [Sample
-Data](Sample Data.htm).
+Data](Sample Data).
  
 See also [Quick
-Search](Quick Search.htm) |[Filtering](Filtering.htm)
-|[Transfers](Transfers.htm)
-|[Splits](Splits.htm)
-|[Navigation](Navigation.htm)
-|[Keyboard](Keyboard.htm)
-| [Calculator](Calculator.htm)
-| [Home](Home.htm)
+Search](Quick Search) |[Filtering](Filtering)
+|[Transfers](Transfers)
+|[Splits](Splits)
+|[Navigation](Navigation)
+|[Keyboard](Keyboard)
+| [Calculator](Calculator)
+| [Home](Home)
 
 
 

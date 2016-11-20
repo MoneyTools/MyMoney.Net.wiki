@@ -1,10 +1,10 @@
-# Tax Report
+
 
 Wednesday,
 February 08, 2012
 12:29 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 You can associate
 your categories with "Tax Categories" using the following field of
@@ -31,7 +31,7 @@ file which can be imported into Turbo Tax.
 The report shows a summary for each category and each
 account.  It also shows long term and
 short term capital gains (See [Cost
-Basis](Cost Basis.htm)) for any security sales you have in your
+Basis](Cost Basis)) for any security sales you have in your
 investment accounts.
  
 To
@@ -59,9 +59,9 @@ Known bugs:
      slow when the Tax Report is visible for some reason, some sort of WPF flow
      document bug I suspect.  
  
-[Home](Home.htm)
+[Home](Home)
 | [Cost
-Basis](Cost Basis.htm)
+Basis](Cost Basis)
 
 
 

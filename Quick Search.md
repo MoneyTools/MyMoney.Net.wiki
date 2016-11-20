@@ -1,10 +1,10 @@
-# Quick Search
+
 
 Thursday,
 February 09, 2012
 12:38 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 At the top of many
 of the panels in MyMoney is a search box:
@@ -79,8 +79,8 @@ Find transactions
 containing the string "costco gas".  So the ampersand here is not treated as a
 logical operation because of the double quotes.
  
-See also [Filtering](Filtering.htm)
-| [Home](Home.htm)
+See also [Filtering](Filtering)
+| [Home](Home)
 
 
 

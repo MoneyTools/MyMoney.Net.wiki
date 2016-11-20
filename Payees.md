@@ -1,10 +1,10 @@
-# Payees
+
 
 Thursday,
 February 09, 2012
 12:32 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 As you enter Payees
 they are automatically shown in the Payees panel on the left.  If a Payee is no longer used by any
@@ -50,13 +50,13 @@ But even better, you
 can select the "Auto-Rename"
 checkbox and next time MyMoney downloads a transaction from your bank with this
 "From" field, it will automatically replace it with the string your
-prefer.  This is called an [Alias](Aliases.htm).
+prefer.  This is called an [Alias](Aliases).
  
 Aliases are
 important for "[Auto
-Categorization](Auto Categorization.htm)" to work nicely.
+Categorization](Auto Categorization)" to work nicely.
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

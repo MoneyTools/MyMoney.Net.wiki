@@ -1,10 +1,10 @@
-# Setup Accounts
+
 
 Thursday,
 February 09, 2012
 12:07 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 There are two ways
 to setup accounts.  You can do it
@@ -13,7 +13,7 @@ manually using the following context menu item available in the accounts panel:
  
 Or you can download
 your accounts using the [Online
-Banking](Online Banking.htm) features.
+Banking](Online Banking) features.
  
 If you are importing
 data from QIF files then you will need to create the accounts first.
@@ -40,7 +40,7 @@ transactions, so needs to be correct. 
 Sometimes these can be a bit tricky - for example Fidelity removes the
 "-" connector.  So if you want
 to use the [Online
-Banking](Online Banking.htm) feature you should "Add" the account that way to be sure
+Banking](Online Banking) feature you should "Add" the account that way to be sure
 the account number is correct.
  
 The Description is entirely optional.
@@ -48,9 +48,9 @@ The Description is entirely optional.
 See Account Type description below.
  
 The Tax Deferred checkbox causes the value of this
-account to be separated in [Networth](Networth Report.htm)
+account to be separated in [Networth](Networth Report)
 and [Investment
-Portfolio](Investment Portfolio.htm).  For example, you could
+Portfolio](Investment Portfolio).  For example, you could
 check this on a 401k or IRA account.
  
 The opening balance
@@ -60,14 +60,14 @@ previous bank statement.
  
 The Online Account field is how you connect your
 account to [Online
-Banking](Online Banking.htm).  
+Banking](Online Banking).  
  
 The Currency is optional and is only needed if you
 plan to have multiple accounts with different currencies.
  
 The Reconcile Warning field helps you remember to
 balance your accounts before your bank removes the online statements.  See [Balancing
-Accounts](Balancing Accounts.htm).
+Accounts](Balancing Accounts).
  
 The Closed checkbox simply removes the account from
 the default view to cleanup the list of accounts.  Keeping these around can help with transfers
@@ -79,7 +79,7 @@ context menu:
 You probably never
 need to delete any data.  15 years of
 transactions for a single family is about 15 megabytes.  So with the size of hard drives these days,
-you can easily store all your transactions for life, including [Attachments](Attachments.htm).  Of course, I would then recommend the SQL
+you can easily store all your transactions for life, including [Attachments](Attachments).  Of course, I would then recommend the SQL
 Lite database which will be able to handle bigger databases than the XML file
 formats.
  
@@ -92,23 +92,23 @@ account types are supported:
  
 Savings and Checking
 are designed for [Bank
-Accounts](Bank Accounts.htm).   MoneyMarket is just another kind of savings account.
+Accounts](Bank Accounts).   MoneyMarket is just another kind of savings account.
  
 Cash is like a bank account, and can be used to
 track petty cash,
  
 Credit is for credit cards but is very similar
 to bank accounts.  See [Credit
-Card Accounts](Credit Card Accounts.htm).
+Card Accounts](Credit Card Accounts).
  
 Investment is for brokerage accounts.  See [Investment
-Accounts](Investment Accounts.htm).
+Accounts](Investment Accounts).
  
 Asset is an account that you can deposit assets
-into just so they get added to your net worth statement.  See [Assets](Assets.htm).
+into just so they get added to your net worth statement.  See [Assets](Assets).
  
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

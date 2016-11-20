@@ -1,4 +1,4 @@
-# Assets
+
 
 Sunday,
 September 1, 2013
@@ -30,14 +30,14 @@ with cars or jewelry or any other large asset you wish to track as part of your
 net worth statement.
  
 See also [Quick
-Search](Quick Search.htm) |[Filtering](Filtering.htm)
-|[Transfers](Transfers.htm)
-|[Splits](Splits.htm)
-|[Navigation](Navigation.htm)
-|[Keyboard](Keyboard.htm)
-| [Calculator](Calculator.htm)
-| [Merging](Merging.htm)
-| [Home](Home.htm)
+Search](Quick Search) |[Filtering](Filtering)
+|[Transfers](Transfers)
+|[Splits](Splits)
+|[Navigation](Navigation)
+|[Keyboard](Keyboard)
+| [Calculator](Calculator)
+| [Merging](Merging)
+| [Home](Home)
 
 
 

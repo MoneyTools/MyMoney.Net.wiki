@@ -1,10 +1,10 @@
-# Updates
+
 
 Friday,
 March 16, 2012
 5:04 PM
 
-[Home](Home.htm)
+[Home](Home)
  
 The MyMoney application shows you information about
 the available updates that you can download. 
@@ -47,7 +47,7 @@ a bug in Windows 8.  The ClickOnce setup
 would not have installed the update if the publisher was not set correctly in
 the digitally signed manifest.
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

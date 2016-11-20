@@ -1,10 +1,10 @@
-# Networth Report
+
 
 Thursday,
 February 09, 2012
 1:53 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 To get your full Net
 Worth select the Net Worth item under the Reports menu and you will see
@@ -34,7 +34,7 @@ to add or remove from the value of the asset. 
 For example, you could create an account for your cars, and one transaction
 per car listing the current market value of that car.
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

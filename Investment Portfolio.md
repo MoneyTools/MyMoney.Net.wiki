@@ -1,10 +1,10 @@
-# Investment Portfolio
+
 
 Thursday,
 February 09, 2012
 1:55 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 If you click on the
 following divider in your Accounts view:
@@ -17,12 +17,12 @@ following Report:
 You will get an all
 up "Investment Portfolio"
 report similar to the [Portfolio
-Tab](Investment Accounts.htm) on a single [Investment
-Accounts](Investment Accounts.htm) but this one provides an all up portfolio, ignoring transfers
+Tab](Investment Accounts) on a single [Investment
+Accounts](Investment Accounts) but this one provides an all up portfolio, ignoring transfers
 between your accounts.  This report will
 not include cash balances from bank accounts, or liabilities from any
 outstanding Loans.  See [Networth
-Report](Networth Report.htm) for that.
+Report](Networth Report) for that.
  
 ![](Images/Investment%20Portfolio2.png)
  
@@ -70,10 +70,10 @@ Cost is what you paid for the security and the Cost Basis is what you paid, but
 adjusted by any stock splits.  
  
 See [Tax
-Report](Tax Report.htm) for information on how to export capital gains tax information into
+Report](Tax Report) for information on how to export capital gains tax information into
 Turbo Tax.
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

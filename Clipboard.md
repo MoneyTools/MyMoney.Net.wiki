@@ -1,10 +1,10 @@
-# Clipboard
+
 
 Thursday,
 February 09, 2012
 2:42 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 You can
 "Copy" the selected transaction, go to another account and Paste that
@@ -23,7 +23,7 @@ Lastly, you can
 click on a split:
 ![](Images/Clipboard.png)
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

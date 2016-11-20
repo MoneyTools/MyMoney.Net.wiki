@@ -1,10 +1,10 @@
-# Attachments
+
 
 Tuesday,
 February 07, 2012
 4:38 PM
 
-[Home](Home.htm)
+[Home](Home)
  
 The first column of
 a transaction view is labeled "A" and stands for
@@ -75,7 +75,7 @@ to return an item and you need a print out of the receipt, just select the
 image and click the print button:
 ![](Images/Attachments8.png)
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

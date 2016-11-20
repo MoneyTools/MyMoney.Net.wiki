@@ -1,10 +1,10 @@
-# Bank Accounts
+
 
 Thursday,
 February 09, 2012
 12:19 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 When you setup a
 bank account it will be empty, and you can start entering data by clicking in
@@ -20,7 +20,7 @@ keyboard, which is handy if you want to give it a date in that general location
 rather than scrolling to the end.
  
 ### A
-is for [Attachments](Attachments.htm).  This is also useful for keeping scanned
+is for [Attachments](Attachments).  This is also useful for keeping scanned
 receipts so you can find them later.    
  
 ### Num
@@ -38,20 +38,20 @@ day/month.
 A color assigned to
 the category.  You can set the color
 using the Category Properties dialog. 
-See [Categories](Categories.htm).  
+See [Categories](Categories).  
  
 ### Payee
 Who the money went
 to or came from.  This doubles as a
 "Transfer" field when the transaction is transferring money to or
-from other accounts.  See [Payees](Payees.htm).  You can specify multiple Payees using by
-using [Splits](Splits.htm).
+from other accounts.  See [Payees](Payees).  You can specify multiple Payees using by
+using [Splits](Splits).
  
 ### Category
 You can design any
 category system you like to bucketize your transactions.  This can be handy for the various charts, and
 for budgeting.  You can specify multiple
-categories for a transaction by using [Splits](Splits.htm).  You can use the [Categories](Categories.htm)
+categories for a transaction by using [Splits](Splits).  You can use the [Categories](Categories)
 panel to manage your categories and generate charts.
  
 ### Memo
@@ -64,20 +64,20 @@ what the transaction was for.
 The status of the
 transaction.  It can be blank, "Cleared", "Electronic", "Reconciled"
 or "Void".  Reconciled can only be changed when [Balancing
-Accounts](Balancing Accounts.htm)
+Accounts](Balancing Accounts)
  
 ### Sales
 Tax
 Some states allow
 sales tax deductions and so this field can be handy for recording your sales
 tax figures, but is otherwise entirely optional.    But for you to get this deduction you must
-keep receipts.  See [Attachments](Attachments.htm).
+keep receipts.  See [Attachments](Attachments).
 
  
 ### Payment/Deposit
 The amount of the
 transaction.  Use the Payment field if
-you paid money, otherwise use the Deposit field.  If you have [Splits](Splits.htm)
+you paid money, otherwise use the Deposit field.  If you have [Splits](Splits)
 a triangle shows up next to this field that allows you to show or hide the
 splits in a drop down.
  
@@ -87,14 +87,14 @@ showing you the current balance of your account.  This field only makes sense i
 transactions by date (which is the default). 
  
 See also [Quick
-Search](Quick Search.htm) |[Filtering](Filtering.htm)
-|[Transfers](Transfers.htm)
-|[Splits](Splits.htm)
-|[Navigation](Navigation.htm)
-|[Keyboard](Keyboard.htm)
-| [Calculator](Calculator.htm)
-| [Merging](Merging.htm)
-| [Home](Home.htm)
+Search](Quick Search) |[Filtering](Filtering)
+|[Transfers](Transfers)
+|[Splits](Splits)
+|[Navigation](Navigation)
+|[Keyboard](Keyboard)
+| [Calculator](Calculator)
+| [Merging](Merging)
+| [Home](Home)
 
 
 

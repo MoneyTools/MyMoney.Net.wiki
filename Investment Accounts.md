@@ -1,10 +1,10 @@
-# Investment Accounts
+
 
 Friday,
 August 26, 2011
 10:19 PM
 
-[Home](Home.htm)
+[Home](Home)
  
 When you create an
 account of type "Investment" 
@@ -27,29 +27,29 @@ are transferred into or out of this account and these normally have no
 "Payment" or "Deposit" amount.
  
 Enter the exact
-number of shares you purchased or sold on that date.  Do NOT adjust the numbers based on future stock splits.  That is taken care of automatically via the [Securities](Securities.htm)
+number of shares you purchased or sold on that date.  Do NOT adjust the numbers based on future stock splits.  That is taken care of automatically via the [Securities](Securities)
 view.
  
 Portfolio Tab
 Once the security
-information with stock splits is setup using the [Securities](Securities.htm)
+information with stock splits is setup using the [Securities](Securities)
 view and current prices are available (either downloaded automatically, or
 entered by hand in the Securities view), you can use the second tab of your
 Investment account called "Portfolio".  This tab provides a report just for this
 account listing the holdings in that account (ignoring similar holdings in
 other accounts).  See [Investment
-Portfolio](Investment Portfolio.htm) for details on what is in this report.
+Portfolio](Investment Portfolio) for details on what is in this report.
  
  
 See also [Quick
-Search](Quick Search.htm) |[Filtering](Filtering.htm)
-|[Transfers](Transfers.htm)
-|[Splits](Splits.htm)
-|[Navigation](Navigation.htm)
-|[Keyboard](Keyboard.htm)
-| [Calculator](Calculator.htm)|
-[Merging](Merging.htm)
-| [Home](Home.htm)
+Search](Quick Search) |[Filtering](Filtering)
+|[Transfers](Transfers)
+|[Splits](Splits)
+|[Navigation](Navigation)
+|[Keyboard](Keyboard)
+| [Calculator](Calculator)|
+[Merging](Merging)
+| [Home](Home)
 
 
 

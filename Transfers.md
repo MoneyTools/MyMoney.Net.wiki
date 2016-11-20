@@ -1,10 +1,10 @@
-# Transfers
+
 
 Thursday,
 February 09, 2012
 1:31 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 You can create a
 "Transfer" transaction any time by entering "Transfer to:
@@ -32,7 +32,7 @@ creeping into your balancing process.  In
 fact, after 15 years of using this software, I've never had one case where I
 try and balance an account and the "Previous Balance" doesn't match
 my bank statement.   See [Balancing
-Accounts](Balancing Accounts.htm) for details.
+Accounts](Balancing Accounts) for details.
  
 You can use F12 to
 navigate back and forth between the two sides of the transfer.  For example, if I select this transaction:
@@ -54,7 +54,7 @@ deposit a bunch of checks as one deposit.
 What you cannot do
 is have a split transfer go to a split on the other side of that transfer.  
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

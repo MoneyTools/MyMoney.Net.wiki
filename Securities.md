@@ -1,10 +1,10 @@
-# Securities
+
 
 Thursday,
 February 09, 2012
 12:41 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 You can view all
 your known Securities using this View menu item:
@@ -52,7 +52,7 @@ then future downloads will match that correctly.
 Then next time when
 you download statements it will automatically find the matching security.
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

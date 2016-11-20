@@ -1,10 +1,10 @@
-# Keyboard
+
 
 Saturday,
 March 31, 2012
 10:28 PM
 
-[Home](Home.htm)
+[Home](Home)
  
 The MyMoney application has several handy keyboard
 shorts that you can remember to help you get around more efficiently.
@@ -13,7 +13,7 @@ shorts that you can remember to help you get around more efficiently.
 When you select a
 "Transfer" transaction, F12 jumps you to the other side of the
 transfer.  F12 again will bring you
-back.  See [Transfers](Transfers.htm).
+back.  See [Transfers](Transfers).
  
 ### ENTER
 When editing
@@ -41,7 +41,7 @@ Lookup the selected
 Payee name on the web.
  
 ### F6
-While editing [Splits](Splits.htm)
+While editing [Splits](Splits)
 this key will set the Amount of the current row such that the split balances
 and there is no unassigned amount.
  
@@ -66,19 +66,19 @@ field this jumps you to the Payment field and vice versa.
 ### CTRL+SPACE
 Toggles the Accept
 field on the selected row.  During [Balancing
-Accounts](Balancing Accounts.htm) this also "reconciles" the selected row.  So if your bank statement is in the same
+Accounts](Balancing Accounts) this also "reconciles" the selected row.  So if your bank statement is in the same
 order you can often very quickly CTRL+SPACE through your transactions and
 balance your account in a few seconds.
  
  
 See also [Quick
-Search](Quick Search.htm) |[Filtering](Filtering.htm)
-|[Transfers](Transfers.htm)
-|[Splits](Splits.htm)
-|[Navigation](Navigation.htm)
-|[Keyboard](Keyboard.htm)
-| [Calculator](Calculator.htm)
-| [Home](Home.htm)
+Search](Quick Search) |[Filtering](Filtering)
+|[Transfers](Transfers)
+|[Splits](Splits)
+|[Navigation](Navigation)
+|[Keyboard](Keyboard)
+| [Calculator](Calculator)
+| [Home](Home)
 
 
 

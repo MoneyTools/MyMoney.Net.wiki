@@ -1,10 +1,10 @@
-# Merging
+
 
 Tuesday,
 November 6, 2012
 11:21 PM
 
-[Home](Home.htm)
+[Home](Home)
  
 Sometimes you may
 find a duplicate transaction in your account. 

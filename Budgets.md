@@ -1,10 +1,10 @@
-# Budgets
+
 
 Thursday,
 February 09, 2012
 3:25 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 Warning: The budget feature is still very much a work in
 progress.  All suggestions are welcome.
@@ -22,7 +22,7 @@ doing along the way.
 The first step in
 building a budget is deciding which bank accounts to include.  You can add a bank account by checking the
 following box on the [Account
-Properties](Setup Accounts.htm) dialog:
+Properties](Setup Accounts) dialog:
  
 ![](Images/Budgets.png)
  
@@ -37,7 +37,7 @@ bother tracking spending  in because it
 is just small potatoes, then those might be excluded from your budget.  
  
 The budget then will
-be managed primarily from the [Categories](Categories.htm)
+be managed primarily from the [Categories](Categories)
 panel.  Initially you will see a column
 of zeros in the where the budget balances will be:
  
@@ -139,7 +139,7 @@ the "balance" of your budget for that month is now showing.   You might see so
 The categories that
 show red have overspent their budgeted amount for that month.   This is normal.  Budgets do go over and under from month to
 month and you will see this illustrated in the Budget chart which you can
-display by clicking the Budget tab in the [Charts](Charts.htm)
+display by clicking the Budget tab in the [Charts](Charts)
 area.
 ![](Images/Budgets12.png)
  
@@ -322,7 +322,7 @@ transfers.  This is not an undoable action.  So
 if you change your mind then don't "Save" when you exit.
 ![](Images/Budgets24.png)
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

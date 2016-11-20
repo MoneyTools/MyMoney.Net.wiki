@@ -1,10 +1,10 @@
-# Filtering
+
 
 Thursday,
 February 09, 2012
 7:02 PM
 
-[Home](Home.htm)
+[Home](Home)
  
 ![](Images/Filtering.png)
  
@@ -20,13 +20,13 @@ default)
 Show only those
 transactions that have not been reconciled. 
 See [Balancing
-Accounts](Balancing Accounts.htm)
+Accounts](Balancing Accounts)
  
 ### Unaccepted
 Show only those
 transactions that have not been accepted. 
 See [Online
-Banking](Online Banking.htm).
+Banking](Online Banking).
  
 ### Uncategorized
 Show only those
@@ -38,7 +38,7 @@ indicating whether the transaction is included in a budget or not.
  
  
 See also [Quick
-Search](Quick Search.htm) | [Home](Home.htm)
+Search](Quick Search) | [Home](Home)
 
 
 

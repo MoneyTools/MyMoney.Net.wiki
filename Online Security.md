@@ -1,10 +1,10 @@
-# Online Security
+
 
 Tuesday,
 October 30, 2012
 6:16 PM
 
-[Home](Home.htm)
+[Home](Home)
  
 All communication
 with your bank over the OFX protocol is protected by encryption using the Secure Sockets Layer (SSL) over the standard
@@ -66,7 +66,7 @@ happens you will see this dialog:
  
 ![](Images/Online%20Security4.png)
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

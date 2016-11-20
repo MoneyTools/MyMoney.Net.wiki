@@ -1,10 +1,10 @@
-# Navigation
+
 
 Thursday,
 February 09, 2012
 12:57 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 There are several
 ways to navigate between different views, and MyMoney keeps a history of the
@@ -41,7 +41,7 @@ Transactions by Security
 show all investment
 transactions with the same Security
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

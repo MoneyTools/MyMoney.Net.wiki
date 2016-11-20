@@ -1,10 +1,10 @@
-# Splits
+
 
 Thursday,
 February 09, 2012
 12:35 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 You can specify
 multiple Payees, or Categories for a transaction by "splitting" it
@@ -33,7 +33,7 @@ this button on the toolbar to show or hide all splits for all transactions:
 ![](Images/Splits2.png)
  
 You can do a
-transfer in a split, see [Transfers](Transfers.htm)
+transfer in a split, see [Transfers](Transfers)
 for details.
  
 If you right click a
@@ -87,13 +87,13 @@ transactions that have the same payee as the selected split
  
  
 See also [Quick
-Search](Quick Search.htm) |[Filtering](Filtering.htm)
-|[Transfers](Transfers.htm)
-|[Splits](Splits.htm)
-|[Navigation](Navigation.htm)
-|[Keyboard](Keyboard.htm)
-| [Calculator](Calculator.htm)
-| [Home](Home.htm)
+Search](Quick Search) |[Filtering](Filtering)
+|[Transfers](Transfers)
+|[Splits](Splits)
+|[Navigation](Navigation)
+|[Keyboard](Keyboard)
+| [Calculator](Calculator)
+| [Home](Home)
 
 
 

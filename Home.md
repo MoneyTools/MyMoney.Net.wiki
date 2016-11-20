@@ -1,4 +1,4 @@
-# Home
+
 
 Sunday,
 June 23, 2013
@@ -12,19 +12,19 @@ application](http://vteam.com/MyMoney/download/MyMoney.application) for managing
 ![](Images/Home1.png)
  
 ![](Images/Home2.png)
-Supports [Banking](Bank Accounts.htm),
+Supports [Banking](Bank Accounts),
 [Credit
-Card](Credit Card Accounts.htm), [Investment](Investment Accounts.htm)
-and [Assets](Assets.htm)
+Card](Credit Card Accounts), [Investment](Investment Accounts)
+and [Assets](Assets)
 accounts, with [Auto
-Categorization](Auto Categorization.htm), [Statement
-Reconcilitation](Balancing Accounts.htm), and auto identification and [merging](Merging.htm)
+Categorization](Auto Categorization), [Statement
+Reconcilitation](Balancing Accounts), and auto identification and [merging](Merging)
 of duplicate transactions.  
  
 ![](Images/Home3.png)
 Save a
-lot of typing using [Online Banking](Online Banking.htm) to download statements from your
-bank, using OFX over [secure](Online Security.htm) HTTPS. No middle man storage of
+lot of typing using [Online Banking](Online Banking) to download statements from your
+bank, using OFX over [secure](Online Security) HTTPS. No middle man storage of
 your account information, MyMoney talks directory from your PC to your bank,
 which is just as secure as if you logged onto your Bank website and downloaded
 transactions yourself. For banks that don't support OFX, you can download Money
@@ -34,7 +34,7 @@ or Quicken QFX files and import them.
 Secure
 storage of your data in multiple formats, including encrypted Binary XML, SQL
 Lite, SQL Compact Edition, SQL Local DB, or SQL Server. Your data can also be
-exported in XML or CSV formats.   See [Setup](Setup.htm) for details.
+exported in XML or CSV formats.   See [Setup](Setup) for details.
  
 ![](Images/Home5.png)
 Instant graphs show
@@ -45,7 +45,7 @@ and other investment categories.
  
 ![](Images/Home6.png)
 Basic
-support for [budgets](Budgets.htm) so you can set monthly goals for
+support for [budgets](Budgets) so you can set monthly goals for
 each category, then it provides a budget balancing feature where you can
 manually transfer money between budget categories, essentially treating your
 categories like mini bank accounts. This provides a flexibility in budgeting
@@ -56,17 +56,17 @@ to be used long term.
 Tax
 Categories can be assigned so that you can export your tax information to Turbo
 Tax. This includes a capital gains tax report for investments organized into
-short term and long term.   See [Tax Report](Tax Report.htm).
+short term and long term.   See [Tax Report](Tax Report).
  
 ![](Images/Home8.png)
 Bug free account
-reconciliation ([balancing](Balancing Accounts.htm))
+reconciliation ([balancing](Balancing Accounts))
 process that guarantees that once a statement is reconciled it stays that way.
 MyMoney stops you from making silly mistakes that could destroy years of
 account balancing.
  
 ![](Images/Home9.png)
-[Quick Search](Quick Search.htm) gives you a powerful ability to
+[Quick Search](Quick Search) gives you a powerful ability to
 find anything in many years of historical data almost instantly. For example,
 type "(costco
 or arco) and fuel"
@@ -74,19 +74,19 @@ to find all transactions recording a fuel related purchase from either costco
 or arco. 
  
 ![](Images/Home10.png)
-[Attachments](Attachments.htm) can be associated with each
+[Attachments](Attachments) can be associated with each
 transaction which is handy for tracking additional information that doesn't fit
 in the memo field. You can also use this to store a scanned copy of your store
 receipts so you can find your receipts quickly and easily. 
  
 ![](Images/Home11.png)
 Every
-numeric field in the application pops up a [calculator](Calculator.htm) so you can enter expressions to
+numeric field in the application pops up a [calculator](Calculator) so you can enter expressions to
 compute the value you want in that field. This saves you from having to switch
 between applications and makes entering data much more efficient. 
  
 ![](Images/Home12.png)
-[Extensibility](Extensibility.htm) in the architecture so developers
+[Extensibility](Extensibility) in the architecture so developers
 can easily add their own favorite features. For example, one developer added
 support for managing rental properties and loans while another added support
 for easily tracking sales tax. 

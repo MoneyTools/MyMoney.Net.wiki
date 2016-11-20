@@ -1,10 +1,10 @@
-# Known OFX Issues
+
 
 Tuesday,
 October 30, 2012
 12:59 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 If you have trouble
 getting Online Banking working with your bank you may be able to correct the
@@ -216,7 +216,7 @@ Bank
 InstitutionID 
 TIB Bank 
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

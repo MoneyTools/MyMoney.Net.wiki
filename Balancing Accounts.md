@@ -1,10 +1,10 @@
-# Balancing Accounts
+
 
 Thursday,
 February 09, 2012
 12:16 AM
 
-[Home](Home.htm)
+[Home](Home)
  
 Balancing an account
 is when you reconcile what is in your records versus a statement that you
@@ -80,7 +80,7 @@ things up is to go into balance mode, modify the amount of a reconciled
 transaction,  then hit "Cancel"
 - needless to say, this is not recommended.
  
-[Home](Home.htm)
+[Home](Home)
 
 
 

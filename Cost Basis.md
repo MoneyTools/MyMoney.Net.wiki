@@ -1,15 +1,15 @@
-# Cost Basis
+
 
 Sunday,
 July 21, 2013
 2:25 PM
 
 The [Investment
-Portfolio](Investment Portfolio.htm) report computes the cost basis of shares that you still own based
+Portfolio](Investment Portfolio) report computes the cost basis of shares that you still own based
 on when those shares were added to  your
 money accounts, taking into account any stock splits that have been recorded
-for those securities (see [Securities](Securities.htm)).  The [Tax
-Report](Tax Report.htm) also computes long term and short term
+for those securities (see [Securities](Securities)).  The [Tax
+Report](Tax Report) also computes long term and short term
 capital gains based on those same Cost Basis calculations.
  
 For
