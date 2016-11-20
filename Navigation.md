@@ -1,0 +1,50 @@
+# Navigation
+
+Thursday,
+February 09, 2012
+12:57 AM
+
+[Home](Home.htm)
+ 
+There are several
+ways to navigate between different views, and MyMoney keeps a history of the
+views you have visited .  You can
+navigate back and forwards through that view history using these buttons at the
+top left:
+![](Images/Navigation.png]
+ 
+You can navigate
+(and pivot) using the following commands on the transaction view context menu:
+ 
+### Goto
+related transaction (F12)
+navigate between
+each end of a Transfer using 
+ 
+### View
+Transactions by Account
+show all
+transactions in the same Account as the selected transaction 
+ 
+### View
+Transactions by Category
+show
+all transactions with the same Category 
+as the selected transaction 
+ 
+### View Transactions by Payee
+show
+all transactions with the same Payee as the selected transaction 
+ 
+### View
+Transactions by Security
+show all investment
+transactions with the same Security
+ 
+[Home](Home.htm)
+
+
+
+ 
+
+
