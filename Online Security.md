@@ -18,7 +18,7 @@ hard to break, even if someone was spying on your network watching everything
 going over the wire, this is what they would see in a typical conversation
 between MyMoney and your bank.
  
-![](Images/Online%20Security.png]
+![](Images/Online%20Security.png)
  
 Decrypting this
 requires keys that a random spy will not have, which makes your data secure.
@@ -37,7 +37,7 @@ additional fields that need to be filled in order to authenticate your
 connection.  These fields will show up on
 the Password Dialog, as shown below:
  
-![](Images/Online%20Security1.png]
+![](Images/Online%20Security1.png)
  
  
 Multi-Factor Authentication
@@ -47,7 +47,7 @@ check using the MFAChallenge protocol. 
 If this happens you will see the following dialog, with different
 questions depending on your bank.
  
-![](Images/Online%20Security2.png]
+![](Images/Online%20Security2.png)
  
 AuthToken
 Similarly, your bank
@@ -57,14 +57,14 @@ visiting their web site or making a phone call. 
 Once you have the token you can enter it here and then your bank will
 grant you online access to your bank accounts.
  
-![](Images/Online%20Security3.png]
+![](Images/Online%20Security3.png)
  
 Change Password 
 Your bank may also
 request a password change.  If this
 happens you will see this dialog:
  
-![](Images/Online%20Security4.png]
+![](Images/Online%20Security4.png)
  
 [Home](Home.htm)
 

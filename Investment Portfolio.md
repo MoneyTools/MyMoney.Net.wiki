@@ -8,11 +8,11 @@ February 09, 2012
  
 If you click on the
 following divider in your Accounts view:
-![](Images/Investment%20Portfolio.png]
+![](Images/Investment%20Portfolio.png)
  
 Or select the
 following Report:
-![](Images/Investment%20Portfolio1.png]
+![](Images/Investment%20Portfolio1.png)
  
 You will get an all
 up "Investment Portfolio"
@@ -24,7 +24,7 @@ not include cash balances from bank accounts, or liabilities from any
 outstanding Loans.  See [Networth
 Report](Networth Report.htm) for that.
  
-![](Images/Investment%20Portfolio2.png]
+![](Images/Investment%20Portfolio2.png)
  
 The Gain/Loss is
 computed from when the stocks were purchased. 
@@ -41,13 +41,13 @@ followed by a list of all positions still held (after accounting for all
 Sell/Remove transactions) grouped by the security type.  For example, you will see a summary like this
 for Equities:
  
-![](Images/Investment%20Portfolio3.png]
+![](Images/Investment%20Portfolio3.png)
  
 Each row here is
 expandable if you click on the little triangle on the left. For example, if you
 expand "Microsoft corp total"
 here you will see a list of details like this:
-![](Images/Investment%20Portfolio4.png]
+![](Images/Investment%20Portfolio4.png)
  
 This list contains a
 row for each unique buy date and unit price when you bought this stock.  So each row then has unique "cost

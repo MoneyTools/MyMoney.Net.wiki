@@ -12,11 +12,11 @@ received from your bank or credit card company.
  
 When you right click
 on an account, you can Select the "Balance Account" menu item:
-![](Images/Balancing%20Accounts.png]
+![](Images/Balancing%20Accounts.png)
  
 This will cause a
 new panel to appear for balancing your account.
-![](Images/Balancing%20Accounts1.png]
+![](Images/Balancing%20Accounts1.png)
  
 Enter the new bank
 statement date, and the "Ending Balance", in this case it shows
@@ -36,7 +36,7 @@ field.
 When this reaches
 zero you are done balancing your account and you will see this confirmation:
  
-![](Images/Balancing%20Accounts2.png]
+![](Images/Balancing%20Accounts2.png)
  
 You can also cancel
 at any time and go back to what you were doing and it will undo any
@@ -50,7 +50,7 @@ an "R" in the Status column. 
 During this time newly reconciled transactions are highlighted in green
 so you can more easily see your progress.
  
-![](Images/Balancing%20Accounts3.png]
+![](Images/Balancing%20Accounts3.png)
  
 For added
 convenience you can press CTRL+SPACE to advance through the list of
@@ -65,7 +65,7 @@ will update that past statement.  But be
 careful you set the correct "New Statement" balance when you do that
 because if you have the wrong number it will throw off any forward statements
 and they will no longer balance.
-![](Images/Balancing%20Accounts4.png]
+![](Images/Balancing%20Accounts4.png)
  
 After you are
 finished with balancing your account the "Reconciled" transactions

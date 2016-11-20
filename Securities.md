@@ -8,7 +8,7 @@ February 09, 2012
  
 You can view all
 your known Securities using this View menu item:
-![](Images/Securities.png]
+![](Images/Securities.png)
  
 The following view
 appears, and is where you can specify the Type
@@ -18,14 +18,14 @@ on a daily basis.  The
 "LastPrice" is the previous day's closing price and %Change is the
 daily change.
  
-![](Images/Securities1.png]
+![](Images/Securities1.png)
  
 You can enter any
 type of security in here.  If [http://www.webservicex.net](http://www.webservicex.net) doesn't know
 what it is then you can enter the price details manually.  This view is also where you need to enter
 stock split information.  If you click
 the little triangle in the first column the stock split window appears:
-![](Images/Securities2.png]
+![](Images/Securities2.png)
  
 Obviously you only
 need to go back as far as your first Buy transaction for each security.  The following web site can be a good source
@@ -38,7 +38,7 @@ different time ranges.
 You can use the
 filter button at the top of the view to list only securities that are currently
 held rather than all the securities you have owned in the past.
-![](Images/Securities3.png]
+![](Images/Securities3.png)
  
 Lastly the CUSIP
 column may be important for automatically finding the right security when you

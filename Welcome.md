@@ -20,7 +20,7 @@ The first thing you
 will want to do is [setup
 your accounts](Setup Accounts.htm).
  
-![](Images/Welcome.png]
+![](Images/Welcome.png)
  
 If you just want to
 play with the app to get a feel for it you can populate your new database with [Sample

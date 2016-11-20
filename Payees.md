@@ -13,7 +13,7 @@ When you select a payee from the Payee panel, all transactions that
 specify that Payee appear and the charts then show a summary of those
 transactions.
  
-![](Images/Payees.png]
+![](Images/Payees.png)
  
 You can also get to
 this view from any transaction using Right Click "View By
@@ -39,7 +39,7 @@ Safeway
 You can right click
 such a transaction and select "Rename Payee"
  
-![](Images/Payees1.png]
+![](Images/Payees1.png)
  
 Enter the new name
 and press OK.  This will do a one time

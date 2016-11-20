@@ -8,7 +8,7 @@ August 26, 2011
  
 When you create an
 account of type "Investment" 
-![](Images/Investment%20Accounts.png]
+![](Images/Investment%20Accounts.png)
  
 You will see two
 tabs, the first is the "activity" transactions, that you can
@@ -18,7 +18,7 @@ Securities (Stocks, Mutual Funds, etc). The following shows a deposit from
 "Dividends" (which has no Buy/Sell activity) followed by two Sell
 transactions and a Buy transaction.
  
-![](Images/Investment%20Accounts1.png]
+![](Images/Investment%20Accounts1.png)
  
 The
 "Activity"  types are "None" for cash transactions and Buy, Sell, Add or Remove for security

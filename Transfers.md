@@ -13,7 +13,7 @@ xxx" or "Transfer from: yyy" where "xxx" and
 These Payees are automatically added to your Payee drop down.  As soon as you type "Transfer" you
 will see the following:
  
-![](Images/Transfers.png]
+![](Images/Transfers.png)
  
 Pick the account you
 are transferring money to and enter the amount. 
@@ -36,17 +36,17 @@ Accounts](Balancing Accounts.htm) for details.
  
 You can use F12 to
 navigate back and forth between the two sides of the transfer.  For example, if I select this transaction:
-![](Images/Transfers1.png]
+![](Images/Transfers1.png)
  
 And press F12 then I
 will be taken to the Discover account to see the matching "Transfer
 from" transaction with opposite amount:
-![](Images/Transfers2.png]
+![](Images/Transfers2.png)
  
 You can also do
 transfers from a Split:
  
-![](Images/Transfers3.png]
+![](Images/Transfers3.png)
  
 This is handy if you
 deposit a bunch of checks as one deposit.

@@ -6,7 +6,7 @@ February 09, 2012
 
 [Home](Home.htm)
  
-![](Images/Filtering.png]
+![](Images/Filtering.png)
  
 This drop down
 appears at the top of the transaction view and allows you to quickly filter out

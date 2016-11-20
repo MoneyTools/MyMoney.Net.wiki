@@ -24,7 +24,7 @@ building a budget is deciding which bank accounts to include.  You can add a ba
 following box on the [Account
 Properties](Setup Accounts.htm) dialog:
  
-![](Images/Budgets.png]
+![](Images/Budgets.png)
  
 The budget then
 operates on your top level categories over transactions in these accounts.  Why would you exclude an account from the
@@ -41,7 +41,7 @@ be managed primarily from the [Categories](Categories.htm)
 panel.  Initially you will see a column
 of zeros in the where the budget balances will be:
  
-![](Images/Budgets1.png]
+![](Images/Budgets1.png)
  
 The first thing to
 do in setting up a budget is to look at past spending trends to get an idea of
@@ -49,7 +49,7 @@ how much you need to allocate for each top level category.  When you select a c
 "History"  of that category as
 a graph, for example "Clothing" might look like this:
  
-![](Images/Budgets2.png]
+![](Images/Budgets2.png)
  
 If you don't have
 this much history yet, then you can change the Year drop down to
@@ -67,23 +67,23 @@ you can see the projected trend predicts you will spend $2817 in 2012. So you
 can divide this by 12 and use it as your monthly budget.    You can then right click the category and
 bring up the "Properties" dialog, and there you can enter this budget
 amount.  
-![](Images/Budgets3.png]
+![](Images/Budgets3.png)
  
 The Actual field here is showing the average
 monthly spending.  This field is just
 here for your convenience, you can ignore it or you can compute the actual
 spending for different ranges of time using the following drop down combo:
-![](Images/Budgets4.png]
+![](Images/Budgets4.png)
  
 Once you have setup
 the category budget amounts for all categories you want to include in your
 budget you can then start to balance your budget using the "Balance
 budget…" category panel context menu item :
-![](Images/Budgets5.png]
+![](Images/Budgets5.png)
 When you select this
 command the following additional UI appears in the categories panel:
  
-![](Images/Budgets6.png]
+![](Images/Budgets6.png)
  
 If you want to start
 budgeting without any concern with past history then enter the date of the last
@@ -102,25 +102,25 @@ and you will see this error message. 
 When you click OK it will show you which transactions are missing the
 information that is needed:
  
-![](Images/Budgets7.png]
+![](Images/Budgets7.png)
  
 If it shows you a
 "Split" transaction then the category information is missing from the
 split, or the split is not complete:
  
-![](Images/Budgets8.png]
+![](Images/Budgets8.png)
  
 For example, when
 you expand this split you might see there is an unassigned
 amount listed:
-![](Images/Budgets9.png]
+![](Images/Budgets9.png)
  
 Transfers may be
 flagged also if the transfer is from a "budgeted" account to a
 "non-budgeted" account. This means the money has left the realm of
 the budget and therefore must be accounted for by categorization.  
  
-![](Images/Budgets10.png]
+![](Images/Budgets10.png)
  
 In this case just
 add a category and try again.
@@ -134,14 +134,14 @@ the budget amounts you defined earlier. 
 Then the actual expenses are subtracted for the month you specified and
 the "balance" of your budget for that month is now showing.   You might see something like this:
  
-![](Images/Budgets11.png]
+![](Images/Budgets11.png)
  
 The categories that
 show red have overspent their budgeted amount for that month.   This is normal.  Budgets do go over and under from month to
 month and you will see this illustrated in the Budget chart which you can
 display by clicking the Budget tab in the [Charts](Charts.htm)
 area.
-![](Images/Budgets12.png]
+![](Images/Budgets12.png)
  
 But if you see
 something unexpected you can click on that column to see the transactions for
@@ -149,14 +149,14 @@ that month.  You can also filter the
 transaction view to show only the transactions included in your budget by
 selecting the "Budgeted" filter
 in the following dropdown above the main transaction register.
-![](Images/Budgets13.png]
+![](Images/Budgets13.png)
  
 While balancing your
 budget, transactions included in your budget will have a check mark in the
 status column as follows which means this transaction was included in your
 budget.
-![](Images/Budgets14.png]
-![](Images/Budgets15.png] Side
+![](Images/Budgets14.png)
+![](Images/Budgets15.png) Side
 Note: this transaction is "gray" because it represents a single line
 item of a split. You can use "go to related transaction" (F12) to see
 the real transaction that contains this split.
@@ -207,17 +207,17 @@ variation, I can instead do a one time transfer of money from one budget to
 another by dragging the amount shown in the Gifts column and dropping it on the
 Food column, like this:
  
-![](Images/Budgets16.png]
+![](Images/Budgets16.png)
  
 And when you do this
 a category transfer dialog appears like this:
-![](Images/Budgets17.png]
+![](Images/Budgets17.png)
  
 And you can enter
 the amount of the transfer.  I might
 decide to transfer $50 this time and now the balances will all be in the black
 like this:
-![](Images/Budgets18.png]
+![](Images/Budgets18.png)
  
 This way I don’t
 need to carry forward the Food deficit and starve next month.  Instead by doing a transfer I am able to fine
@@ -230,7 +230,7 @@ Piling up fake debts to some rigid budget numbers is what kills most
 budgeting systems.  The budget is just a
 "tool", and it should be there to serve you, not punish you.
  
-![](Images/Budgets15.png] NOTE:
+![](Images/Budgets15.png) NOTE:
 you can only do category transfers when in "Balance budget…"
 mode.  After clicking "Finish"
 you drag/dropping the category amounts will no longer create a category
@@ -241,7 +241,7 @@ transfer is actually recorded as a real transaction, but you will only see
 these transactions when you are "viewing by category".  In this case you will see the following
 transfer:
  
-![](Images/Budgets19.png]
+![](Images/Budgets19.png)
  
 Notice the "Transfer to:" mentions a category name,
 and not a bank account.  This is a
@@ -256,7 +256,7 @@ doing.  It is setting up a bunch of
 automatic transfers from your Savings to the various budgeted categories.   If you click on your Savings  category you will see a whole bunch of
 transfers like this where the amounts match what you entered in each category
 Budget field:
-![](Images/Budgets20.png]
+![](Images/Budgets20.png)
 This means you can
 also do a one time tweak on the amount transferred from savings by editing the
 amounts shown here.    You could also
@@ -279,7 +279,7 @@ tighten up spending, or increase my budget next year.  Perhaps one car is getti
 more in repairs.  Maybe I need to sell a
 car or slow down and get less speeding tickets :-)  Only I can really know the right thing to do
 with this information.  
-![](Images/Budgets21.png]
+![](Images/Budgets21.png)
  
 Next Month's Projection
 It is nice to also
@@ -293,12 +293,12 @@ coloration of these columns is a reminder that this column is not officially
 up being different once all the transactions are finalized and I'm done
 removing noise and balancing with category transfers and so on.
  
-![](Images/Budgets22.png]
+![](Images/Budgets22.png)
  
 In this case I can
 see I'm already over budget on this category, so this is a reminder to tighten
 the belt on that category until the end of the month.     
-![](Images/Budgets15.png] Note:
+![](Images/Budgets15.png) Note:
 The running average line in green does NOT take the last column into account as
 early on in the month this would be misleading.
  
@@ -311,7 +311,7 @@ which is an all up summary across all categories.  You can also run the "Budget
 the numbers across all categories with highlighting in red for those that went
 over budget and totals for each month at the bottom.
  
-![](Images/Budgets23.png]
+![](Images/Budgets23.png)
  
  
 Starting Over
@@ -320,7 +320,7 @@ your budget balancing using the "Reset
 Budget" command on the Categories Panel context menu.  This will also remove all category
 transfers.  This is not an undoable action.  So
 if you change your mind then don't "Save" when you exit.
-![](Images/Budgets24.png]
+![](Images/Budgets24.png)
  
 [Home](Home.htm)
 

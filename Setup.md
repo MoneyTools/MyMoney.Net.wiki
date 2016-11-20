@@ -18,7 +18,7 @@ type of data store you want to use.  You
 will see three SQL options, and two XML file options.  See detailed [Comparison](Setup.htm)
 below on these options.
  
-![](Images/Setup.png]
+![](Images/Setup.png)
  
 SQL Lite and SQL
 CE options provide databases stored in a single file.  The file is portable so you can move it with
@@ -31,7 +31,7 @@ If you are opening
 an existing database using File.Open then you need to ensure you provide the
 correct password, otherwise you might see an error message like this, which is
 the result of a failed decryption.
-![](Images/Setup1.png]
+![](Images/Setup1.png)
  
 The SQL CE option is
 only available if you have the [Microsoft SQL
@@ -47,7 +47,7 @@ and supports Backup/Restore procedures and can have multiple user accounts. The
 SQL version might also be interesting to developers who want to extend this
 application.
  
-![](Images/Setup2.png]
+![](Images/Setup2.png)
  
 The XML File option stores your data in a plain
 text XML file. This is the least secure, and every save operation is a lot
@@ -55,7 +55,7 @@ slower than if you use the SQL database options since it has to write out the
 entire data set each time.   The XML
 format is also larger than the other formats.
  
-![](Images/Setup3.png]
+![](Images/Setup3.png)
  
 The Binary XML format is a compressed, optionally
 encrypted XML format, so it is more secure, but every save operation is still a
@@ -64,18 +64,18 @@ the entire data set each time you save whereas the SQL database are able to
 update just the changes you made (since that's mostly what a database is for
 after all).
  
-![](Images/Setup4.png]
+![](Images/Setup4.png)
  
 You can change your
 mind later and select a different database format using the File "Save
 As" menu item where you will see the following choices:
  
-![](Images/Setup5.png]
+![](Images/Setup5.png)
  
 This will prompt you
 for a new password, which you can leave blank if you want, but that is not
 recommended.
-![](Images/Setup6.png]
+![](Images/Setup6.png)
  
 To open a password
 protected file on another machine you must provide the same password that was
@@ -90,7 +90,7 @@ performance comparison between the Save
 time of various formats, the time is in milliseconds, and this is using a
 realistic dataset (15 years worth of data for a family of 5):
  
-![](Images/Setup7.png]
+![](Images/Setup7.png)
  
 The SQL formats are
 smarter about saving only what has changed, which is typically a tiny
@@ -102,7 +102,7 @@ Lite is the preferred choice because no additional setup is required.
 The following shows
 the file sizes for the same data set stored in the different formats.  
  
-![](Images/Setup8.png]
+![](Images/Setup8.png)
  
 The SQL CE and SQL
 Lite formats are limited to 2 gigabytes. 

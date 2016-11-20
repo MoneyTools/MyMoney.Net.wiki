@@ -10,14 +10,14 @@ You can specify
 multiple Payees, or Categories for a transaction by "splitting" it
 using this context menu item when you right click on a transaction:
  
-![](Images/Splits.png]
+![](Images/Splits.png)
  
  
 Then a little widget
 will appear next to the payment column so you can expand/collapse the split
 details. 
  
-![](Images/Splits1.png]
+![](Images/Splits1.png)
  
 You can enter
 multiple split entries with different payee/category information, and it will
@@ -30,7 +30,7 @@ split such that there is no unassigned amount.
  
 You can also use
 this button on the toolbar to show or hide all splits for all transactions:
-![](Images/Splits2.png]
+![](Images/Splits2.png)
  
 You can do a
 transfer in a split, see [Transfers](Transfers.htm)

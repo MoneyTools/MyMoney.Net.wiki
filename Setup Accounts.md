@@ -9,7 +9,7 @@ February 09, 2012
 There are two ways
 to setup accounts.  You can do it
 manually using the following context menu item available in the accounts panel:
-![](Images/Setup%20Accounts.png]
+![](Images/Setup%20Accounts.png)
  
 Or you can download
 your accounts using the [Online
@@ -28,7 +28,7 @@ Either way, the New
 Account dialog contains the following information.  You can also get back to this dialog by right
 clicking on the account and selecting Properties:
  
-![](Images/Setup%20Accounts1.png]
+![](Images/Setup%20Accounts1.png)
  
 Most of these fields
 are optional, except Name, and Account Number. 
@@ -88,7 +88,7 @@ Online Account synchronization date. 
  
 The following
 account types are supported:
-![](Images/Setup%20Accounts2.png]
+![](Images/Setup%20Accounts2.png)
  
 Savings and Checking
 are designed for [Bank

@@ -11,7 +11,7 @@ fields within the MyMoney application you can type in a mathematic expression
 and as soon as it sees you do that a calculator will popup automatically.  For example, in the following field I have
 entered the expression (1500 * 9.5)/12.  
  
-![](Images/Calculator.png]
+![](Images/Calculator.png)
  
 Now when I type
 ENTER or EQUALS it replaces the expression with the answer, in this case:

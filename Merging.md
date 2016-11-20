@@ -13,7 +13,7 @@ merged with a similar transaction you created by hand.  For example, in the fol
 blue connector on the right showing us that we may have a duplicate transaction
 for $22.43 to Staples.
  
-![](Images/Merging.png]
+![](Images/Merging.png)
  
 In this case if you
 agree it is a duplicate you can click the "Merge" button and the

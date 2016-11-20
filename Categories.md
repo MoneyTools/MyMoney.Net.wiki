@@ -10,7 +10,7 @@ Entering new
 categories is easy, simply type in the category name you want.  For example, I might enter
 "Food:Groceries" for this QFC item:
  
-![](Images/Categories.png]
+![](Images/Categories.png)
  
 The colon (:)
 separator denotes a sub-category, so I'm saying I want "Groceries" to be a sub-category of the top
@@ -22,13 +22,13 @@ The drop down is
 automatically filtered to show you matching categories and you can just type in
 any new category you want here and it will add a new category for you.  
  
-![](Images/Categories1.png]
+![](Images/Categories1.png)
  
  
 When you enter a new
 category that has not been seen before the following dialog will appear:
  
-![](Images/Categories2.png]
+![](Images/Categories2.png)
  
 Most of these fields
 are optional, except the name and Type. 
@@ -39,14 +39,14 @@ When you select the
 "CATEGORIES" panel on the left you will see all your categories in a
 Tree view where you can manage them (add, delete, rename, etc).
  
-![](Images/Categories3.png]
+![](Images/Categories3.png)
  
  
 When you select a
 category from this Categories Panel it will instantly show you all transactions
 that are assigned that category together with a chart of historical spending :
  
-![](Images/Categories4.png]
+![](Images/Categories4.png)
  
 You can also get to
 this view from any transaction using Right Click "View By
@@ -84,11 +84,11 @@ category and drop it on another to merge or move a category in the
 hierarchy.  For example, I could move the
 category "Memberships" from Household to Education, by dragging it up
 to Education and dropping it.
-![](Images/Categories5.png]
+![](Images/Categories5.png)
  
 When I do that  the following dialog appears:
  
-![](Images/Categories6.png]
+![](Images/Categories6.png)
  
 If I click the big
 "Move" block on the left it will move the Category, and all the

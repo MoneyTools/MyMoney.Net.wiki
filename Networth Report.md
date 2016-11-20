@@ -16,7 +16,7 @@ Worth Statement
 Generated
 on Tuesday, February 07, 2012
  
-![](Images/Networth%20Report.png]
+![](Images/Networth%20Report.png)
  
 This report
 summarizes the current value of all your holdings and subtracts credit card
@@ -26,7 +26,7 @@ You can also create
 Asset accounts to cover the value of personal property so those show up in the
 report also.  Just set the Account Type
 to "Asset" in the Account properties dialog:
-![](Images/Networth%20Report1.png]
+![](Images/Networth%20Report1.png)
  
 You can then use the
 Opening Balance to record the value of the Asset, or you can use transactions

@@ -17,7 +17,7 @@ You can manage all
 your Aliases using the View/Aliases menu
 item:
  
-![](Images/Aliases.png]
+![](Images/Aliases.png)
  
 If you delete a row
 from this list, it will not "undo" the rename, it will simply remove

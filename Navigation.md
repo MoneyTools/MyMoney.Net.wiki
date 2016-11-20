@@ -11,7 +11,7 @@ ways to navigate between different views, and MyMoney keeps a history of the
 views you have visited .  You can
 navigate back and forwards through that view history using these buttons at the
 top left:
-![](Images/Navigation.png]
+![](Images/Navigation.png)
  
 You can navigate
 (and pivot) using the following commands on the transaction view context menu:

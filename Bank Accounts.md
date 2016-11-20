@@ -10,7 +10,7 @@ When you setup a
 bank account it will be empty, and you can start entering data by clicking in
 any column.   Click the column headers to
 sort the list by that column value.
-![](Images/Bank%20Accounts.png]
+![](Images/Bank%20Accounts.png)
  
 You can add a new
 transaction by clicking below the last one or by typing ENTER key twice after

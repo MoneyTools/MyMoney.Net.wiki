@@ -9,24 +9,24 @@ February 08, 2012
 You can associate
 your categories with "Tax Categories" using the following field of
 the Category Properties dialog:
-![](Images/Tax%20Report.png]
+![](Images/Tax%20Report.png)
  
 The
 tax categories are defined here: [http://turbotax.intuit.com/txf/TXF041.jsp](http://turbotax.intuit.com/txf/TXF041.jsp)
  
 The following report
 can be used to create a tax report which is then exportable to Turbo Tax:
-![](Images/Tax%20Report1.png]
+![](Images/Tax%20Report1.png)
  
 First you will be
 prompted for the Year:
-![](Images/Tax%20Report2.png]
+![](Images/Tax%20Report2.png)
  
 In a few seconds you
 will get the compiled report, starting with a button that will export a *.txf
 file which can be imported into Turbo Tax.
  
-![](Images/Tax%20Report3.png]
+![](Images/Tax%20Report3.png)
  
 The report shows a summary for each category and each
 account.  It also shows long term and
@@ -41,7 +41,7 @@ and click Import and wha-la.  The
 following shows long term capital gains information imported from a txf file
 (which saves a lot of typing):
  
-![](Images/Tax%20Report4.jpeg]
+![](Images/Tax%20Report4.jpeg)
  
  
  

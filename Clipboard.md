@@ -21,7 +21,7 @@ that split to the other transaction.
 Lastly, you can
 "Copy All Splits" if you select the following command after right
 click on a split:
-![](Images/Clipboard.png]
+![](Images/Clipboard.png)
  
 [Home](Home.htm)
 
