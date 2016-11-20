@@ -9,4 +9,4 @@ When you first enter an empty Category field, MyMoney will automatically find th
 
 To illustrate how well this works, you can use this to figure out which car was just filled with gas based on the amount spent (assuming the cars are different - for example, it will easily tell the difference between an SUV and a Hybrid).  Obviously it works better if you fill the car at a consistently empty state.  But the statistical nature of the algorithm can handle some variation here also.
 
-This works best if your Payee names are normalized using payee aliasing -- see [Aliases](Aliases).
+This works best if your Payee names are normalized using payee aliasing -- see [Aliases](Alias).
