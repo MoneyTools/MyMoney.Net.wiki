@@ -27,6 +27,7 @@ case-insensitive.
 The search can be a
 boolean expression containing the following:
 ### ### and
+
 Finds items that
 have both strings 
 
@@ -34,25 +35,30 @@ have both strings
 "and"
 
 ### or
+
 Finds items that
 have either string 
 
 ### | 
+
 Same as
 "or"
 
 ### () 
+
 Parentheses can
 group sub expressions
 
 ### "
 "
+
 Quotes can escape
 the above special symbols so they are matched as literals
 
 
 ## For
 example: 
+
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search2.png)
 find any transaction
 containing the string “costco fuel” in any combination of upper or lower case.
