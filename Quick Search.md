@@ -37,7 +37,7 @@ Parentheses can group sub expressions
 Quotes can escape the above special symbols so they are matched as literals
 
 
-## ## For example: 
+## For example: 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search2.png)
 find any transaction containing the string “costco fuel” in any combination of upper or lower case.
 

@@ -31,18 +31,18 @@ If you are opening an existing database using File.Open then you need to ensure 
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Setup1.png)
 
-The SQL CE option is only available if you have the [Microsoft SQL Server Compact Edition 4.0](http://www.microsoft.com/download/en/details.aspx?id=17876) package installed whereas the **SQL Lite**  option requires no additional setup.
-
-You can change the Save the database to a new file and change password using the File "**Save As** " menu item.  It will prompt you for a new password, which you can leave blank if you want, but that is not recommended.
+You can change the password using the File "**Save As** " menu item.  It will prompt you for a new password, which you can leave blank if you want, but that is not recommended.
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Setup2.png)
 
 To open a password protected file on another machine you must provide the same password that was used to save it.  The password is saved in your local Windows Credential Store so you don't have to keep typing it in.  But this convenience could also help you forget the password.  If you open your Windows Credential Manager you will see an entry with a name starting with "MyMoney".
 
 
-## ## Expert Use Only
+## Expert Use Only
 
 **Only read the following if you are a database expert.**   
+
+The SQL CE option is only available if you have the [Microsoft SQL Server Compact Edition 4.0](http://www.microsoft.com/download/en/details.aspx?id=17876) package installed whereas the **SQL Lite**  option requires no additional setup.
 
 The **SQL Server**  option allows you to store your financial records in a full SQL server database.  You can download a free SQL server from Microsoft called "SQL Express" or you can use the SQL Local Database that comes with Visual Studio.  While **MyMoney**  does not support more than one user at a time, SQL server allows that database to be accessed from any machine on your network.  It is also faster than SQL CE and supports Backup/Restore procedures and can have multiple user accounts. The SQL version might also be interesting to developers who want to extend this application.
 
