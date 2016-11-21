@@ -31,6 +31,7 @@ down their OFX servers.
 
 22: Did not get the expected response from your
 financial institution. Your bank requires security level 'TYPE1' which is not supported. 
+
     Achieva Credit Union 
     Affinity Plus Federal Credit Union 
     Canyon State Credit Union 
