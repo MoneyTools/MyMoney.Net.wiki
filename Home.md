@@ -11,7 +11,7 @@ June 23, 2013
 
 ![](    https://github.com/clovett/MyMoney.Net/wiki/Images/Home.png)
 
-    **MyMoney**     is a rich client [    .NET 4.0 ClickOnce application](    http://vteam.com/MyMoney/download/MyMoney.application)     for managing your personal finances. 
+**MyMoney**     is a rich client [    .NET 4.0 ClickOnce application](    http://vteam.com/MyMoney/download/MyMoney.application)     for managing your personal finances. 
 
      
 
