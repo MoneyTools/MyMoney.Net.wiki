@@ -5,7 +5,7 @@ Thursday, February 09, 2012
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
-You can create a "Transfer" transaction any time by entering "Transfer to: xxx" or "Transfer from: yyy" where "xxx" and "yyy" are your account names.  These Payees are automatically added to your Payee drop down.  As soon as you type "Transfer" you will see the following:
+You can create a "Transfer" transaction any time by entering "Transfer to: xxx" or "Transfer from: yyy" where "xxx" and "yyy" are your account names.  These Payees are automatically added to your Payee drop down.  As soon as you type "Transfer" you will see something like this:
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Transfers.png)
 
@@ -17,13 +17,13 @@ You can use F12 to navigate back and forth between the two sides of the transfer
 And press F12 then I will be taken to the Discover account to see the matching "Transfer from" transaction with opposite amount:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Transfers2.png)
 
-You can also do transfers from a Split:
+You can also do transfers from a Split, in fact, this is usually the only time you would use the Payee column in a Split:
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Transfers3.png)
 
 This is handy if you deposit a bunch of checks as one deposit.
 
-What you cannot do is have a split transfer go to a split on the other side of that transfer.  
+What you cannot do is have a split transfer go to a split on the other side of that transfer.  But I have never found the need for that sort of thing.
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 

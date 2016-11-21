@@ -36,6 +36,9 @@ Parentheses can group sub expressions
 ### " "
 Quotes can escape the above special symbols so they are matched as literals
 
+### *
+If your search starts with asterix (*), it will search all accounts rather than the currently selected account.
+
 
 ## For example: 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search2.png)

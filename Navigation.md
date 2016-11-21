@@ -6,9 +6,12 @@ Thursday, February 09, 2012
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 There are several ways to navigate between different views, and MyMoney keeps a history of the views you have visited .  You can navigate back and forwards through that view history using these buttons at the top left:
+
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Navigation.png)
 
-You can navigate (and pivot) using the following commands on the transaction view context menu:
+Like any good web browser you can also use ALT-LEFT for Back and and ALT-RIGHT for Forward navigation.
+
+You can pivot to new transaction sets using the following commands on the transaction view context menu:
 
 ### Goto related transaction (F12)
 navigate between each end of a Transfer using 

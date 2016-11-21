@@ -15,10 +15,9 @@ Generated on Tuesday, February 07, 2012
 
 This report summarizes the current value of all your holdings and subtracts credit card balances, and any loans to provide a net worth total.
 
-You can also create Asset accounts to cover the value of personal property so those show up in the report also.  Just set the Account Type to "Asset" in the Account properties dialog:
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Networth%20Report1.png)
+You can also create [Asset](https://github.com/clovett/MyMoney.Net/wiki/Assets) accounts to cover the value of personal property so those show up in the report also.  Just set the Account Type to "Asset" in the Account properties dialog.
 
-You can then use the Opening Balance to record the value of the Asset, or you can use transactions to add or remove from the value of the asset.  For example, you could create an account for your cars, and one transaction per car listing the current market value of that car.
+You can then use the Opening Balance to record the value of the Asset, or you can use transactions to add or remove from the value of the asset.  For example, you could create an account for your house, and one transaction per year when your has valuation is changed by your local government to show the amount added/removed.
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
