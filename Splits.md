@@ -39,40 +39,49 @@ for details.
 If you right click a
 split the context menu provides the following handy things:
 
-### CopyCopy the split onto
+### Copy
+Copy the split onto
 the clipboard.
 
-### PastePaste the split into
+### Paste
+Paste the split into
 another transaction
 ### 
 
-DeleteDelete the
+Delete
+Delete the
 split
 
 
 ### Copy
-all splits Copy all splits onto
+all splits 
+Copy all splits onto
 the clipboard.
 
 ### Paste
-All SplitsPaste all those
+All Splits
+Paste all those
 splits elsewhere.
 
 
 ### Go to
-related transactionJump to the other
+related transaction
+Jump to the other
 side of a transfer split.
 
 
 ### View
-Transactions by AccountView all
+Transactions by Account
+View all
 transactions in the same account as the selected split
 
 ### View
-Transactions by CategoryView all
+Transactions by Category
+View all
 transactions that have the same category as the selected split
 ### ### View
-Transactions by PayeeView all
+Transactions by Payee
+View all
 transactions that have the same payee as the selected split
 
 

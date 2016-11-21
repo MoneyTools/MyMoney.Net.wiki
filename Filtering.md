@@ -12,23 +12,28 @@ This drop down
 appears at the top of the transaction view and allows you to quickly filter out
 certain transactions from view as follows:
 
-### TransactionsShow everything (the
+### Transactions
+Show everything (the
 default)
 
-### UnreconciledShow only those
+### Unreconciled
+Show only those
 transactions that have not been reconciled. 
 See [Balancing
 Accounts](https://github.com/clovett/MyMoney.Net/wiki/Balancing Accounts)
 
-### UnacceptedShow only those
+### Unaccepted
+Show only those
 transactions that have not been accepted. 
 See [Online
 Banking](https://github.com/clovett/MyMoney.Net/wiki/Online Banking).
 
-### UncategorizedShow only those
+### Uncategorized
+Show only those
 transactions that have no category information yet.
 
-### BudgetedShow check marks
+### Budgeted
+Show check marks
 indicating whether the transaction is included in a budget or not.
 
 

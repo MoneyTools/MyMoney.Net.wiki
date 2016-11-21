@@ -22,43 +22,58 @@ the expression so no, it is not a Spreadsheet application :-)
 
 Valid symbols are:
 
-### ()Parenthesis to group
+### ()
+Parenthesis to group
 a sub-expression
 
-### /Division
+### /
+Division
 
-### +Addition
+### +
+Addition
 
-### -Subtraction
+### -
+Subtraction
 
-### .Decimal point
+### .
+Decimal point
 
-### =Equals causes the
+### =
+Equals causes the
 calculation to complete.
 
-### %Percent (just divide
+### %
+Percent (just divide
 by 100)
 
-### 0-9Decimal Digits
+### 0-9
+Decimal Digits
 
-### ESCAPECancel and close the
+### ESCAPE
+Cancel and close the
 calculator
 
 The calculator also
 has some other convenient functions:
-### ### MCClear the memory
+### ### MC
+Clear the memory
 
-### MRRecall the memory
+### MR
+Recall the memory
 
-### MSSet the memory
+### MS
+Set the memory
 
-### M+Add the value to the
+### M+
+Add the value to the
 memory
 
-### CClear the value and
+### C
+Clear the value and
 the memory
 
-### √Square root
+### √
+Square root
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 

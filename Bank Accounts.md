@@ -19,59 +19,70 @@ new transaction right before the selected one by typing the INSERT key on your
 keyboard, which is handy if you want to give it a date in that general location
 rather than scrolling to the end.
 
-### Ais for [Attachments](https://github.com/clovett/MyMoney.Net/wiki/Attachments).  This is also useful for keeping scanned
+### A
+is for [Attachments](https://github.com/clovett/MyMoney.Net/wiki/Attachments).  This is also useful for keeping scanned
 receipts so you can find them later.    
 
-### NumIs for check numbers
+### Num
+Is for check numbers
 (sometimes your bank assigns numbers to bill payment transactions and those
 will show up here also).
 
-### DateThe date of the
+### Date
+The date of the
 transaction.  It will usually assign the
 right year, so  you can just enter the
 day/month.
 
-### CA color assigned to
+### C
+A color assigned to
 the category.  You can set the color
 using the Category Properties dialog. 
 See [Categories](https://github.com/clovett/MyMoney.Net/wiki/Categories).  
 
-### PayeeWho the money went
+### Payee
+Who the money went
 to or came from.  This doubles as a
 "Transfer" field when the transaction is transferring money to or
 from other accounts.  See [Payees](https://github.com/clovett/MyMoney.Net/wiki/Payees).  You can specify multiple Payees using by
 using [Splits](https://github.com/clovett/MyMoney.Net/wiki/Splits).
 
-### CategoryYou can design any
+### Category
+You can design any
 category system you like to bucketize your transactions.  This can be handy for the various charts, and
 for budgeting.  You can specify multiple
 categories for a transaction by using [Splits](https://github.com/clovett/MyMoney.Net/wiki/Splits).  You can use the [Categories](https://github.com/clovett/MyMoney.Net/wiki/Categories)
 panel to manage your categories and generate charts.
 
-### MemoType anything you
+### Memo
+Type anything you
 want here, can be reminders.  For
 downloaded transactions this can contain information that helps you remember
 what the transaction was for.
 
-### SThe status of the
+### S
+The status of the
 transaction.  It can be blank, "Cleared", "Electronic", "Reconciled"
 or "Void".  Reconciled can only be changed when [Balancing
 Accounts](https://github.com/clovett/MyMoney.Net/wiki/Balancing Accounts)
 
 ### Sales
-TaxSome states allow
+Tax
+Some states allow
 sales tax deductions and so this field can be handy for recording your sales
 tax figures, but is otherwise entirely optional.    But for you to get this deduction you must
 keep receipts.  See [Attachments](https://github.com/clovett/MyMoney.Net/wiki/Attachments).
 
 
-### Payment/DepositThe amount of the
+### Payment/Deposit
+The amount of the
 transaction.  Use the Payment field if
 you paid money, otherwise use the Deposit field.  If you have [Splits](https://github.com/clovett/MyMoney.Net/wiki/Splits)
 a triangle shows up next to this field that allows you to show or hide the
 splits in a drop down.
 
-### BalanceA read only field
+### Balance
+A read only field
 showing you the current balance of your account.  This field only makes sense if you sort the
 transactions by date (which is the default). 
 
