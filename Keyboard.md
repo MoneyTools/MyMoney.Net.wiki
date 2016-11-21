@@ -6,7 +6,7 @@ March 31, 2012
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
-The ** MyMoney**  application has several handy keyboard
+The **MyMoney**  application has several handy keyboard
 shorts that you can remember to help you get around more efficiently.
 
 ### F12

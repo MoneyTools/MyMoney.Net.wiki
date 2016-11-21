@@ -10,7 +10,7 @@ If your bank is in
 the [OFX
 Bank List](https://github.com/clovett/MyMoney.Net/wiki/OFX Bank List) then chances are MyMoney can automatically download statements
 for you using the OFX protocol over a secure sockets (SSL) channel.  You can sign up for online banking features
-using the “** Download Accounts** ” menu item
+using the “**Download Accounts** ” menu item
 on the accounts panel context menu.  
 
 If you are not sure
@@ -22,13 +22,13 @@ Security](OFX%20Security&ection-id={34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA}&age-id
 This takes you to
 the following Online Accounts dialog. 
 This dialog fetches known banks that support online banking (otherwise
-known as ** OFX** ) and shows a list in the
+known as **OFX** ) and shows a list in the
 Name field dropdown.  
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking1.png)
 
 Find your bank in
-this list and then click “** C** ** onnect…”.**   If
+this list and then click “**C** **onnect…”.**   If
 your bank is not listed here you may need to call and find out what the OFX
 Address is, and the Institution Name and ID. 
 Sometimes you can search the web and get the information from other
@@ -41,7 +41,7 @@ OFX Issues ](https://github.com/clovett/MyMoney.Net/wiki/Known OFX Issues)for mo
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking2.png)
 
-If the “** Connect** ” step works then it will show you the
+If the “**Connect** ” step works then it will show you the
 information returned from the OFX address, together with the credentials you
 need to logon:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking3.png)
@@ -53,13 +53,13 @@ yet.
 
 It is possible that
 your bank will also challenge you to provide more information as part of their
-"** Multi-Factor Authentication** ",
+"**Multi-Factor Authentication** ",
 or "AUTHTOKEN", or "ChangePassword" protocols - see   [OFX
 Security](OFX%20Security&ection-id={34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA}&age-id={F16CFC57-A461-4E8F-8450-F9C71E6CF679}&nd&ase-path=https://d.docs.live.net/8be02e1f61cabe84/Money%20Specs/Documentation.one) for more information.
 
 If you enter the
 right authentication information then you should see your online accounts which
-you can then ** Add**  (if they are not already
+you can then **Add**  (if they are not already
 found in your list of accounts).
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking4.png)
@@ -80,7 +80,7 @@ from your bank. You can go back to your Account Properties to fix your account
 number, then try again.  See [Setup
 Accounts](https://github.com/clovett/MyMoney.Net/wiki/Setup Accounts)
 
-** Multiple Accounts at the same Financial Institution** 
+**Multiple Accounts at the same Financial Institution** 
 If you are tracking
 multiple accounts in the same Money Database that come from the same online
 bank (for example, you may have a personal AMEX card and one for work) then you
@@ -94,7 +94,7 @@ When you click
 Connect you will then be prompted for new credentials, type in the different
 credentials.  
 
-** Deselecting Accounts** 
+**Deselecting Accounts** 
 Sometimes (for
 example, when the accounts are linked at the financial institution) the online
 bank will return both accounts again when you login with the new credentials
@@ -132,7 +132,7 @@ You can click the
 row titled "Downloaded 43 new transactions" to see just those
 transactions that were downloaded.  From
 there you can add missing [Category](https://github.com/clovett/MyMoney.Net/wiki/Categories)
-information.  They will stay ** bold**  as a reminder that you need to review them
+information.  They will stay **bold**  as a reminder that you need to review them
 .  A good practice is to only accept the
 ones you have receipts for.  For example,
 I recently found a transaction for several thousand dollars for the purchase of
@@ -164,12 +164,12 @@ dialog:
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking14.png)
 
-** Download Range** 
+**Download Range** 
 By default for new
 accounts the program requests the last 30 days. 
 After the first download it requests new transactions from the last time
 you clicked "Download".  But if
-you need to you can reset the "** Last
+you need to you can reset the "**Last
 Download** " date using the Account Properties dialog.  See [Setup
 Accounts](https://github.com/clovett/MyMoney.Net/wiki/Setup Accounts).
 

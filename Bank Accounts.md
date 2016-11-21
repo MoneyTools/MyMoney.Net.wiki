@@ -62,8 +62,8 @@ what the transaction was for.
 
 ### S
 The status of the
-transaction.  It can be blank, "** C** leared", "Electronic", "** R** econciled"
-or "** V** oid".  Reconciled can only be changed when [Balancing
+transaction.  It can be blank, "**C** leared", "Electronic", "**R** econciled"
+or "**V** oid".  Reconciled can only be changed when [Balancing
 Accounts](https://github.com/clovett/MyMoney.Net/wiki/Balancing Accounts)
 
 ### Sales Tax

@@ -32,7 +32,7 @@ non-zero number here it will simply create an interest transaction for you.
 At the bottom it
 shows your current balance compared with the ending balance you are
 expecting.  If there is any difference it
-will show that in the "** Off by** "
+will show that in the "**Off by** "
 field.
 
 When this reaches
@@ -48,7 +48,7 @@ reconciliation you did.
 When balancing an
 account a compact view of all your transactions in the specified statement
 range appear so you can mark the matching transactions listed on your bank
-statement as "** Reconciled** " with
+statement as "**Reconciled** " with
 an "R" in the Status column. 
 During this time newly reconciled transactions are highlighted in green
 so you can more easily see your progress.

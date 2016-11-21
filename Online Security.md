@@ -7,7 +7,7 @@ October 30, 2012
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 All communication
-with your bank over the OFX protocol is protected by encryption using the ** Secure Sockets Layer**  (SSL) over the standard
+with your bank over the OFX protocol is protected by encryption using the **Secure Sockets Layer**  (SSL) over the standard
 web HTTPS protocol, which is the same level of protection you get when you
 logon to your bank using your web browser. 
 The connection to the bank is a direct connection with no other servers in
@@ -30,7 +30,7 @@ Multi-Factor Authentication, AuthToken and ChangePassword .  All these add anot
 helps your bank be even more careful about granting online access to your bank
 accounts.
 
-** Additional Credentials** 
+**Additional Credentials** 
 When you first
 connect to your bank using the Download Accounts dialog your bank may send some
 additional fields that need to be filled in order to authenticate your
@@ -40,7 +40,7 @@ the Password Dialog, as shown below:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Security1.png)
 
 
-** Multi-Factor Authentication** 
+**Multi-Factor Authentication** 
 Your bank can also
 ask for additional information at any time in the future, just as a double
 check using the MFAChallenge protocol. 
@@ -49,7 +49,7 @@ questions depending on your bank.
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Security2.png)
 
-** AuthToken** 
+**AuthToken** 
 Similarly, your bank
 may request an Authentication Token from you, providing information to you on
 how to get one.  This may involve
@@ -59,7 +59,7 @@ grant you online access to your bank accounts.
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Security3.png)
 
-** Change Password**  
+**Change Password**  
 Your bank may also
 request a password change.  If this
 happens you will see this dialog:

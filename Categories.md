@@ -13,8 +13,8 @@ categories is easy, simply type in the category name you want.  For example, I 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Categories.png)
 
 The colon (:)
-separator denotes a sub-category, so I'm saying I want "** Groceries** " to be a sub-category of the top
-level "** Food** " category.   You can define any top level categories and
+separator denotes a sub-category, so I'm saying I want "**Groceries** " to be a sub-category of the top
+level "**Food** " category.   You can define any top level categories and
 sub-categories that you want, you can even have sub-sub categories if you
 really need them.
 
@@ -57,28 +57,28 @@ transaction belongs in using "View By Account" or the back button.
 The Categories Panel
 provides the following context menu items:
 
-** Properties**  brings up the categories dialog for
+**Properties**  brings up the categories dialog for
 the selected category.
 
-** Add New Category**  allows you to add a new top
+**Add New Category**  allows you to add a new top
 level or sub category which will then be inserted in the right place in the
 tree.
 
-** Rename**  allows you to edit the category name,
+**Rename**  allows you to edit the category name,
 but won't let you specify an existing name here.  If you want to "merge" two
 categories use Drag/Drop - see below.
 
-** Delete**  can only delete an unused category
+**Delete**  can only delete an unused category
 and will pop up the rename category dialog if you have transactions using this
 category so that you can redirect those transactions to some other category.
 
 You can also
 Drag/Drop a category anywhere in this list to change it's parent category.
 
-For information ** Balance Budget**  - see [Budgets](https://github.com/clovett/MyMoney.Net/wiki/Budgets)
+For information **Balance Budget**  - see [Budgets](https://github.com/clovett/MyMoney.Net/wiki/Budgets)
 
 
-** Reorganizing using Drag/Drop** 
+**Reorganizing using Drag/Drop** 
 You can drag one
 category and drop it on another to merge or move a category in the
 hierarchy.  For example, I could move the

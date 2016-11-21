@@ -6,7 +6,7 @@ March 16, 2012
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
-The ** MyMoney**  application shows you information about
+The **MyMoney**  application shows you information about
 the available updates that you can download. 
 First it pings the vteam site and finds the latest info and if a newer
 version is available a new button appears on top right of the toolbar:
@@ -28,10 +28,10 @@ Install the app will close and you will see this clickonce setup dialog:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Updates3.png)
 
 The Publisher should
-show "** vteam.com** ".  
+show "**vteam.com** ".  
 
 After installing an
-update ** Windows 8**  may stop the app from
+update **Windows 8**  may stop the app from
 launching with this popup:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Updates4.png)
 

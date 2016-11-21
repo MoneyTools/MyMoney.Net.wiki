@@ -36,7 +36,7 @@ investment accounts.
 
 To
 import into Turbo Tax, use the Import menu to import “From Accounting Software” then pick “Other Financial Software (TXF
-file), then click “** Browse to Find File** ”
+file), then click “**Browse to Find File** ”
 and click Import and wha-la.  The
 following shows long term capital gains information imported from a txf file
 (which saves a lot of typing):
@@ -46,7 +46,7 @@ following shows long term capital gains information imported from a txf file
 
 
 
-** Known bugs:** 
+**Known bugs:** 
 * 1099-DIV  “total
 dividend income” doesn’t import into TurboTax properly yet – that requires
 more work to fill out the total income versus qualified and non-qualified

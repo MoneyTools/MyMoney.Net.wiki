@@ -15,7 +15,7 @@ following Report:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Investment%20Portfolio1.png)
 
 You will get an all
-up "** Investment Portfolio** "
+up "**Investment Portfolio** "
 report similar to the [Portfolio
 Tab](https://github.com/clovett/MyMoney.Net/wiki/Investment Accounts) on a single [Investment
 Accounts](https://github.com/clovett/MyMoney.Net/wiki/Investment Accounts) but this one provides an all up portfolio, ignoring transfers
@@ -45,7 +45,7 @@ for Equities:
 
 Each row here is
 expandable if you click on the little triangle on the left. For example, if you
-expand "** Microsoft corp total** "
+expand "**Microsoft corp total** "
 here you will see a list of details like this:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Investment%20Portfolio4.png)
 

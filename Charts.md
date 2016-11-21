@@ -13,7 +13,7 @@ register.
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Charts.png)
 
 
-The ** Trends**  chart shows the balance of your account
+The **Trends**  chart shows the balance of your account
 over time.  In this picture we can see
 two big deposits, and we also see the account dip below zero a few times.  As you move the mouse a pointer follows
 showing the balance at that date :
@@ -28,7 +28,7 @@ compare 2010 and 2011 trends.
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Charts2.png)
 
 The next 2 tabs show
-pie charts of ** income**  and ** expense**  by category for the selected
+pie charts of **income**  and **expense**  by category for the selected
 transactions you are looking at.  
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Charts3.png)

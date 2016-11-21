@@ -11,7 +11,7 @@ your known Securities using this View menu item:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Securities.png)
 
 The following view
-appears, and is where you can specify the ** Type** 
+appears, and is where you can specify the **Type** 
 of the security.    The current price for
 Securities is automatically retrieved from [http://www.webservicex.net](http://www.webservicex.net)
 on a daily basis.  The
@@ -31,7 +31,7 @@ Obviously you only
 need to go back as far as your first Buy transaction for each security.  The following web site can be a good source
 of stock split history information: [http://getsplithistory.com/](http://getsplithistory.com/)
 
-** MyMoney**  does not currently keep any stock price
+**MyMoney**  does not currently keep any stock price
 history information, which helps keep your database smaller.  But it does mean it cannot show % change over
 different time ranges.
 

@@ -6,7 +6,7 @@ February 09, 2012
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
-** Warning:**  The budget feature is still very much a work in
+**Warning:**  The budget feature is still very much a work in
 progress.  All suggestions are welcome.
 
 Budgeting is about
@@ -69,7 +69,7 @@ bring up the "Properties" dialog, and there you can enter this budget
 amount.  
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets3.png)
 
-The ** Actual**  field here is showing the average
+The **Actual**  field here is showing the average
 monthly spending.  This field is just
 here for your convenience, you can ignore it or you can compute the actual
 spending for different ranges of time using the following drop down combo:
@@ -111,7 +111,7 @@ split, or the split is not complete:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets8.png)
 
 For example, when
-you expand this split you might see there is an ** unassigned
+you expand this split you might see there is an **unassigned
 amount**  listed:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets9.png)
 
@@ -128,7 +128,7 @@ add a category and try again.
 Once all
 transactions have the required category information the Start button will work
 as follows.  First money is taken from
-your ** Income**  category, typically
+your **Income**  category, typically
 "savings" and is spread across your expense categories according to
 the budget amounts you defined earlier. 
 Then the actual expenses are subtracted for the month you specified and
@@ -147,7 +147,7 @@ But if you see
 something unexpected you can click on that column to see the transactions for
 that month.  You can also filter the
 transaction view to show only the transactions included in your budget by
-selecting the "** Budgeted** " filter
+selecting the "**Budgeted** " filter
 in the following dropdown above the main transaction register.
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets13.png)
 
@@ -186,7 +186,7 @@ checkbox for the transaction on the 3rd of the next month so that transaction
 effectively gets pulled into your current budget balance so it effectively
 disappears completely.
 
-** Budget Transfers** 
+**Budget Transfers** 
 Now in real life we
 don't normally spend exactly according to our past spending habits every
 month.  Some things go up and down over
@@ -236,7 +236,7 @@ transfer:
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets19.png)
 
-Notice the "** Transfer to** :" mentions a category name,
+Notice the "**Transfer to** :" mentions a category name,
 and not a bank account.  This is a
 "category transfer", or a "budget transfer" if you
 like.  You can just delete this transaction
@@ -244,7 +244,7 @@ if you change your mind, or you can change the amount here and the budget
 balances will be updated accordingly.
 
 In fact, this is
-what the "** Start** " button is
+what the "**Start** " button is
 doing.  It is setting up a bunch of
 automatic transfers from your Savings to the various budgeted categories.   If you click on your Savings  category you will see a whole bunch of
 transfers like this where the amounts match what you entered in each category
@@ -261,7 +261,7 @@ yourself doing many similar category transfers every month do you need to then
 go back and change the actual budgeted amounts in the Category Properties
 dialog.
 
-** Results Over Time** 
+**Results Over Time** 
 Over time the Budget
 tab will show your progress comparing the budget amount against actual
 spending.   The green line on this graph
@@ -274,7 +274,7 @@ car or slow down and get less speeding tickets :-)  Only I can really know the 
 with this information.  
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets21.png)
 
-** Next Month's Projection** 
+**Next Month's Projection** 
 It is nice to also
 be able to see where you are at on the current month before you actually
 "commit" that budget by balancing. 
@@ -291,23 +291,24 @@ removing noise and balancing with category transfers and so on.
 In this case I can
 see I'm already over budget on this category, so this is a reminder to tighten
 the belt on that category until the end of the month.     
+
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets15.png)     Note: The running average line in green does NOT take the last column into account as early on in the month this would be misleading.
 
-** The Big Picture** 
+**The Big Picture** 
 Finally, once you
 have all this working you can also click the "Budget" graph tab when
 you are not looking at a specific Category from the Categories Panel and the
-chart shows you the "** Total Budget** ",
-which is an all up summary across all categories.  You can also run the "** Budget** " report to get a table showing all
+chart shows you the "**Total Budget** ",
+which is an all up summary across all categories.  You can also run the "**Budget** " report to get a table showing all
 the numbers across all categories with highlighting in red for those that went
 over budget and totals for each month at the bottom.
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets23.png)
 
 
-** Starting Over** 
+**Starting Over** 
 You can reset all
-your budget balancing using the "** Reset
+your budget balancing using the "**Reset
 Budget** " command on the Categories Panel context menu.  This will also remove all category
 transfers.  This is not an undoable action.  So
 if you change your mind then don't "Save" when you exit.

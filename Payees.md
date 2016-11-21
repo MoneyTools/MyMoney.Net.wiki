@@ -21,7 +21,7 @@ Payee".  Once you are in this view
 you can also select a transaction and get back to the account that transaction
 belongs in using "View By Account" or by using the back button.
 
-** Renaming Payees ** 
+**Renaming Payees** 
 
 When you download
 transactions from your Financial Institution you probably will get some pretty
@@ -37,7 +37,7 @@ have something like this:
     Safeway
 
 You can right click
-such a transaction and select "** Rename Payee** "
+such a transaction and select "**Rename Payee** "
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Payees1.png)
 
@@ -47,7 +47,7 @@ rename across all your transactions. 
 Don't worry it is quick.
 
 But even better, you
-can select the "** Auto-Rename** "
+can select the "**Auto-Rename** "
 checkbox and next time MyMoney downloads a transaction from your bank with this
 "From" field, it will automatically replace it with the string your
 prefer.  This is called an [Alias](https://github.com/clovett/MyMoney.Net/wiki/Aliases).

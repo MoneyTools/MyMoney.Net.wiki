@@ -54,7 +54,7 @@ lot has half the acquisition price and therefore much higher gain.
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Cost%20Basis5.png)
 
-** Transfers** 
+**Transfers** 
 Now
 transfers can make this even more interesting. 
 Suppose you transferred those MSFT shares to a different account before
@@ -71,7 +71,7 @@ the original cost basis information has to flow over to the other account with
 the "transfer".  So in this
 case the Tax report will show the exact same thing.
 
-** FIFO Rule** 
+**FIFO Rule** 
 Now in
 computing the capital gains the assumption is made that when you sell some
 stocks you want to sell from your oldest holdings first in order to minimize

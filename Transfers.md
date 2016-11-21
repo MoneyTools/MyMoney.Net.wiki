@@ -27,7 +27,7 @@ will need to go into balance mode, add another transaction of the same amount,
 mark that as reconciled, then remove the reconciled state from the
 transfer.  Now you can delete the
 transfer.  This may seem painful, but
-believe me, this stops a ** lot**  of bugs
+believe me, this stops a **lot**  of bugs
 creeping into your balancing process.  In
 fact, after 15 years of using this software, I've never had one case where I
 try and balance an account and the "Previous Balance" doesn't match

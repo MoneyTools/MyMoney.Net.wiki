@@ -21,16 +21,16 @@ transactions and a Buy transaction.
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Investment%20Accounts1.png)
 
 The
-"Activity"  types are "** None** " for cash transactions and ** Buy, Sell, Add or Remove**  for security
+"Activity"  types are "**None** " for cash transactions and **Buy, Sell, Add or Remove**  for security
 transactions.  Add/Remove  is normally used in cases where securities
 are transferred into or out of this account and these normally have no
 "Payment" or "Deposit" amount.
 
 Enter the exact
-number of shares you purchased or sold on that date.  Do ** NOT**  adjust the numbers based on future stock splits.  That is taken care of automatically via the [Securities](https://github.com/clovett/MyMoney.Net/wiki/Securities)
+number of shares you purchased or sold on that date.  Do **NOT**  adjust the numbers based on future stock splits.  That is taken care of automatically via the [Securities](https://github.com/clovett/MyMoney.Net/wiki/Securities)
 view.
 
-** Portfolio Tab** 
+**Portfolio Tab** 
 Once the security
 information with stock splits is setup using the [Securities](https://github.com/clovett/MyMoney.Net/wiki/Securities)
 view and current prices are available (either downloaded automatically, or
