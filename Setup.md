@@ -12,6 +12,8 @@ When you first launch the app you will be greeted with a setup dialog where you 
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Setup.png)
 
+Once you have created your database file, you will see the [Welcome](https://github.com/clovett/MyMoney.Net/wiki/Welcome) screen.
+
 **SQL Lite**   stores your data in single file with name ending in *.db.  The file is portable so you can move it with you or store it on a folder that gets synchronized across your machines automatically.  It is strongly recommended that you also provide password to encrypt the file so if anyone steals the file they will not be able to read what is in it.
 
 The following shows an example of what you see inside of an encrypted SQL lite database:
@@ -36,6 +38,8 @@ You can change the password using the File "**Save As** " menu item.  It will p
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Setup2.png)
 
 To open a password protected file on another machine you must provide the same password that was used to save it.  The password is saved in your local Windows Credential Store so you don't have to keep typing it in.  But this convenience could also help you forget the password.  If you open your Windows Credential Manager you will see an entry with a name starting with "MyMoney".
+
+See [Welcome](https://github.com/clovett/MyMoney.Net/wiki/Welcome) to understand the various components of the MyMoney main window.
 
 
 ## Expert Use Only
