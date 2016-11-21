@@ -5,16 +5,16 @@ February 09, 2012
 1:31 AM
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
- 
+
 You can create a
 "Transfer" transaction any time by entering "Transfer to:
 xxx" or "Transfer from: yyy" where "xxx" and
 "yyy" are your account names. 
 These Payees are automatically added to your Payee drop down.  As soon as you type "Transfer" you
 will see the following:
- 
+
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Transfers.png)
- 
+
 Pick the account you
 are transferring money to and enter the amount. 
 A matching transaction will be created automatically in the other
@@ -33,31 +33,31 @@ fact, after 15 years of using this software, I've never had one case where I
 try and balance an account and the "Previous Balance" doesn't match
 my bank statement.   See [Balancing
 Accounts](https://github.com/clovett/MyMoney.Net/wiki/Balancing Accounts) for details.
- 
+
 You can use F12 to
 navigate back and forth between the two sides of the transfer.  For example, if I select this transaction:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Transfers1.png)
- 
+
 And press F12 then I
 will be taken to the Discover account to see the matching "Transfer
 from" transaction with opposite amount:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Transfers2.png)
- 
+
 You can also do
 transfers from a Split:
- 
+
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Transfers3.png)
- 
+
 This is handy if you
 deposit a bunch of checks as one deposit.
- 
+
 What you cannot do
 is have a split transfer go to a split on the other side of that transfer.  
- 
+
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 
- 
+
 
 
