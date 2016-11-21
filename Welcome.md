@@ -1,9 +1,16 @@
 
 
+
+
     Wednesday, February 08, 2012
+
     11:59 PM
 
+
+
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+
+
 
 Once you have
 completed your database [Setup](https://github.com/clovett/MyMoney.Net/wiki/Setup)
@@ -15,15 +22,23 @@ and [Securities](https://github.com/clovett/MyMoney.Net/wiki/Securities).  In t
 banking transactions, and the bottom tabbed section will contain various [charts](https://github.com/clovett/MyMoney.Net/wiki/Charts)
 and download status information.  
 
+
+
 The first thing you
 will want to do is [setup
 your accounts](https://github.com/clovett/MyMoney.Net/wiki/Setup Accounts).
 
+
+
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Welcome.png)
+
+
 
 If you just want to
 play with the app to get a feel for it you can populate your new database with [Sample
 Data](https://github.com/clovett/MyMoney.Net/wiki/Sample Data).
+
+
 
 See also [Quick
 Search](https://github.com/clovett/MyMoney.Net/wiki/Quick Search) |[Filtering](https://github.com/clovett/MyMoney.Net/wiki/Filtering)
@@ -33,6 +48,13 @@ Search](https://github.com/clovett/MyMoney.Net/wiki/Quick Search) |[Filtering](h
 |[Keyboard](https://github.com/clovett/MyMoney.Net/wiki/Keyboard)
 | [Calculator](https://github.com/clovett/MyMoney.Net/wiki/Calculator)
 | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+
+
+
+
+
+
+
 
 
 

@@ -1,13 +1,23 @@
 
 
+
+
     Friday, August 26, 2011
+
     10:19 PM
+
+
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
+
+
 When you create an
 account of type "Investment" 
+
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Investment%20Accounts.png)
+
+
 
 You will see two
 tabs, the first is the "activity" transactions, that you can
@@ -17,19 +27,28 @@ Securities (Stocks, Mutual Funds, etc). The following shows a deposit from
 "Dividends" (which has no Buy/Sell activity) followed by two Sell
 transactions and a Buy transaction.
 
+
+
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Investment%20Accounts1.png)
 
+
+
 The
-"Activity"  types are "None" for cash transactions and Buy, Sell, Add or Remove for security
+"Activity"  types are "**None**" for cash transactions and **Buy, Sell, Add or Remove** for security
 transactions.  Add/Remove  is normally used in cases where securities
 are transferred into or out of this account and these normally have no
 "Payment" or "Deposit" amount.
 
+
+
 Enter the exact
-number of shares you purchased or sold on that date.  Do NOT adjust the numbers based on future stock splits.  That is taken care of automatically via the [Securities](https://github.com/clovett/MyMoney.Net/wiki/Securities)
+number of shares you purchased or sold on that date.  Do **NOT** adjust the numbers based on future stock splits.  That is taken care of automatically via the [Securities](https://github.com/clovett/MyMoney.Net/wiki/Securities)
 view.
 
-Portfolio Tab
+
+
+**Portfolio Tab**
+
 Once the security
 information with stock splits is setup using the [Securities](https://github.com/clovett/MyMoney.Net/wiki/Securities)
 view and current prices are available (either downloaded automatically, or
@@ -38,6 +57,9 @@ Investment account called "Portfolio".  This tab provides a report just for thi
 account listing the holdings in that account (ignoring similar holdings in
 other accounts).  See [Investment
 Portfolio](https://github.com/clovett/MyMoney.Net/wiki/Investment Portfolio) for details on what is in this report.
+
+
+
 
 
 See also [Quick
@@ -49,6 +71,13 @@ Search](https://github.com/clovett/MyMoney.Net/wiki/Quick Search) |[Filtering](h
 | [Calculator](https://github.com/clovett/MyMoney.Net/wiki/Calculator)|
 [Merging](https://github.com/clovett/MyMoney.Net/wiki/Merging)
 | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+
+
+
+
+
+
+
 
 
 
