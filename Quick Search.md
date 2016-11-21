@@ -5,85 +5,85 @@ February 09, 2012
 12:38 AM
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
-
+ 
 At the top of many
 of the panels in MyMoney is a search box:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search.png)
-
+ 
 You can enter any
 search type, hit ENTER and see a filtered list of transactions.
-
+ 
 When a filtering
 search is in effect a close box appears:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search1.png)
-
+ 
 If you click that
 close box, the filter is removed and all the hidden transactions are returned
 to view.
-
+ 
 The matching is
 case-insensitive.
-
+ 
 The search can be a
 boolean expression containing the following:
-### 
+###  
 ### and
 Finds items that
 have both strings 
-
+ 
 ### 
 Same as
 "and"
-
+ 
 ### or
 Finds items that
 have either string 
-
+ 
 ### | 
 Same as
 "or"
-
+ 
 ### () 
 Parentheses can
 group sub expressions
-
+ 
 ### "
 "
 Quotes can escape
 the above special symbols so they are matched as literals
-
-
+ 
+ 
 ## For
 example: 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search2.png)
 find any transaction
 containing the string “costco fuel” in any combination of upper or lower case.
-
+ 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search3.png)
 find any transaction
 containing "costco" and "fuel", this is different from the
 above since the words could be anywhere in the string, not necessarily next to
 each other.
-
+ 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search4.png)
 find any transaction
 containing either "costco" or "fuel".
-
+ 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search5.png)
 Find transactions
 containing both "costco" and "gas" or the word
 "fuel"
-
+ 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search6.png)
 Find transactions
-containing the string "costco gas".So the ampersand here is not treated as a
+containing the string "costco gas".  So the ampersand here is not treated as a
 logical operation because of the double quotes.
-
+ 
 See also [Filtering](https://github.com/clovett/MyMoney.Net/wiki/Filtering)
 | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 
-
+ 
 
 
