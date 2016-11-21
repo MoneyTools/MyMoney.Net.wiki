@@ -24,7 +24,7 @@ building a budget is deciding which bank accounts to include.  You can add a ba
 following box on the [Account
 Properties](https://github.com/clovett/MyMoney.Net/wiki/Setup Accounts) dialog:
 
-![](    https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets.png)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets.png)
 
 The budget then
 operates on your top level categories over transactions in these accounts.  Why would you exclude an account from the
@@ -156,7 +156,7 @@ budget, transactions included in your budget will have a check mark in the
 status column as follows which means this transaction was included in your
 budget.
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets14.png)
-![](    https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets15.png)     Side Note: this transaction is "gray" because it represents a single line item of a split. You can use "go to related transaction" (F12) to see the real transaction that contains this split.
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets15.png)     Side Note: this transaction is "gray" because it represents a single line item of a split. You can use "go to related transaction" (F12) to see the real transaction that contains this split.
 
 You can remove any
 individual transaction from the budget by simply clearing this checkmark.  This is handy for unusual transactions that
@@ -227,7 +227,7 @@ Piling up fake debts to some rigid budget numbers is what kills most
 budgeting systems.  The budget is just a
 "tool", and it should be there to serve you, not punish you.
 
-![](    https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets15.png)     NOTE: you can only do category transfers when in "Balance budget…" mode.          After clicking "Finish" you drag/dropping the category amounts will no longer create a category transfer.
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets15.png)     NOTE: you can only do category transfers when in "Balance budget…" mode.      After clicking "Finish" you drag/dropping the category amounts will no longer create a category transfer.
 
 This one time
 transfer is actually recorded as a real transaction, but you will only see
@@ -291,8 +291,8 @@ removing noise and balancing with category transfers and so on.
 In this case I can
 see I'm already over budget on this category, so this is a reminder to tighten
 the belt on that category until the end of the month.     
-![](    https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets15.png)     Note: The running average line in green does NOT take the last column into account as early on in the month this would be misleading.
-     
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets15.png)     Note: The running average line in green does NOT take the last column into account as early on in the month this would be misleading.
+
 ** The Big Picture** 
 Finally, once you
 have all this working you can also click the "Budget" graph tab when

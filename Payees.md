@@ -28,13 +28,14 @@ transactions from your Financial Institution you probably will get some pretty
 weird Payee information.  For example,
 you might get something like this:
 
-    SAFEWAY          STORE00005330           WOODINVILLE          WA
+    SAFEWAY      STORE00005330       WOODINVILLE 
+    WA
 
 When you'd rather
 have something like this:
 
     Safeway
-     
+
 You can right click
 such a transaction and select "** Rename Payee** "
 

@@ -21,7 +21,7 @@ data from QIF files then you will need to create the accounts first.
 If you are importing
 data from QFX files then the QFX file contains the account names, and import
 will automatically create the accounts for you. 
-** So QFX format is preferred over QIF.** **   ** Some banks also provide OFX file
+** So QFX format is preferred over QIF.**   Some banks also provide OFX file
 download, which is just as good as QFX.
 
 Either way, the New

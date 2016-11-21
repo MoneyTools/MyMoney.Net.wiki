@@ -18,12 +18,16 @@ category and enter it for you.  The
 auto-categorization works best if you have already filled in the
 "Amount" of the transaction since it uses the following algorithm:
 
-1.     Find all other transactions      involving this     ** Payee**      and group them by their categories.
-1.     Find the mean for each group      and find how many standard deviations the new amount is from that mean.
-1.     Pick the group that is      closest.
-1.     Try and avoid picking a      matching transaction that contains a Split unless there's no other choice.
+1. Find all other transactions
+involving this ** Payee**  and group them by their categories.
+1. Find the mean for each group
+and find how many standard deviations the new amount is from that mean.
+1. Pick the group that is
+closest.
+1. Try and avoid picking a
+matching transaction that contains a Split unless there's no other choice.
 
-     
+
 To illustrate how
 well this works, you can use this to figure out which car was just filled with
 gas based on the amount spent (assuming the cars are different - for example,

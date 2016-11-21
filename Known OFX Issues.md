@@ -73,7 +73,7 @@ establish trust relationship for the ** ** SSL/TLS secure channel** ** . **
     FirstBank of Colorado 
     Northern Trust – Banking 
     Northern Trust – Investments 
-     
+
 The result of these
 errors are harder to debug because the error message is so non-descript.  Some of the errors may indicate that the bank
 actually does not talk OFX at all, or they have shut down that gateway, like
@@ -123,7 +123,7 @@ Acceptable. **
 
 ** 2: The remote server returned an error: (500) Internal
 Server Error.** 
-** ** 
+
     Capitol Federal Savings Bank 
     Technology Credit Union 
 
@@ -137,7 +137,7 @@ error occurred on a send. **
 
 ** 3: The remote server returned an error: (503) Server
 Unavailable.** 
-** ** 
+
     First Clearing, LLC 
     Wachovia Bank 
     Wachovia Sec-Wells Fargo Advisors 
@@ -180,7 +180,7 @@ Implemented. **
 
 ** 1: This server does not support the requested
 InstitutionID** 
-** ** 
+
     TIB Bank 
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)

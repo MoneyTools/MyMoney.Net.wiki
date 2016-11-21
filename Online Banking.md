@@ -28,7 +28,7 @@ Name field dropdown. 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking1.png)
 
 Find your bank in
-this list and then click “** C** ** onnect…”.** **   ** If
+this list and then click “** C** ** onnect…”.**   If
 your bank is not listed here you may need to call and find out what the OFX
 Address is, and the Institution Name and ID. 
 Sometimes you can search the web and get the information from other

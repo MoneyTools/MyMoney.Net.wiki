@@ -41,14 +41,23 @@ and click Import and wha-la.  The
 following shows long term capital gains information imported from a txf file
 (which saves a lot of typing):
 
-![](    https://github.com/clovett/MyMoney.Net/wiki/Images/Tax%20Report4.jpeg)
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Tax%20Report4.jpeg)
 
 
 
 
 ** Known bugs:** 
-*     1099-DIV  “total      dividend income” doesn’t import into TurboTax properly yet – that requires      more work to fill out the total income versus qualified and non-qualified      and so on which needs more information.  The work around is to just      copy that information to turbo tax manually which is pretty easy to      do.  It might work if you split each transaction to provide all the      1099-DIV categories, but that is probably more work than is worth the      effort.
-*     Window resizing is really      slow when the Tax Report is visible for some reason, some sort of WPF flow      document bug I suspect.  
+* 1099-DIV  “total
+dividend income” doesn’t import into TurboTax properly yet – that requires
+more work to fill out the total income versus qualified and non-qualified
+and so on which needs more information.  The work around is to just
+copy that information to turbo tax manually which is pretty easy to
+do.  It might work if you split each transaction to provide all the
+1099-DIV categories, but that is probably more work than is worth the
+effort.
+* Window resizing is really
+slow when the Tax Report is visible for some reason, some sort of WPF flow
+document bug I suspect.  
 
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
