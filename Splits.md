@@ -28,8 +28,8 @@ Copy the split onto the clipboard.
 
 ### Paste
 Paste the split into another transaction
-### 
-Delete
+
+### Delete
 Delete the split
 
 ### Copy all splits 
