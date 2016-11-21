@@ -51,9 +51,9 @@ Union
 Mercer 
 Missoula Federal
 Credit Union 
-Morgan Keegan Co, Inc. 
+Morgan Keegan &Co, Inc. 
 Robert W. Baird
-Co. 
+&Co. 
 Sacramento Credit
 Union 
 T. Rowe Price
@@ -147,7 +147,7 @@ Bank of Stockton –
 OLD 
 
 2: General Error 
-BB Banking and
+BB& Banking and
 Bill Payment 
 Xceed Financial
 Credit Union 

@@ -15,7 +15,7 @@ on the accounts panel context menu. 
 
 If you are not sure
 you trust the internet for this sort of thing, please see [OFX
-Security](OFX%20Securityection-id={34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA}age-id={F16CFC57-A461-4E8F-8450-F9C71E6CF679}ndase-path=https://d.docs.live.net/8be02e1f61cabe84/Money%20Specs/Documentation.one) for more information.
+Security](OFX%20Security&ection-id={34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA}&age-id={F16CFC57-A461-4E8F-8450-F9C71E6CF679}&nd&ase-path=https://d.docs.live.net/8be02e1f61cabe84/Money%20Specs/Documentation.one) for more information.
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking.png)
 
@@ -55,7 +55,7 @@ It is possible that
 your bank will also challenge you to provide more information as part of their
 "Multi-Factor Authentication",
 or "AUTHTOKEN", or "ChangePassword" protocols - see   [OFX
-Security](OFX%20Securityection-id={34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA}age-id={F16CFC57-A461-4E8F-8450-F9C71E6CF679}ndase-path=https://d.docs.live.net/8be02e1f61cabe84/Money%20Specs/Documentation.one) for more information.
+Security](OFX%20Security&ection-id={34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA}&age-id={F16CFC57-A461-4E8F-8450-F9C71E6CF679}&nd&ase-path=https://d.docs.live.net/8be02e1f61cabe84/Money%20Specs/Documentation.one) for more information.
 
 If you enter the
 right authentication information then you should see your online accounts which

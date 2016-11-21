@@ -74,8 +74,7 @@ transaction.  It can be blank, "Cleared", "Electronic", "Reconciled"
 or "Void".  Reconciled can only be changed when [Balancing
 Accounts](https://github.com/clovett/MyMoney.Net/wiki/Balancing Accounts)
 
-### Sales
-Tax
+### Sales Tax
 
 Some states allow
 sales tax deductions and so this field can be handy for recording your sales

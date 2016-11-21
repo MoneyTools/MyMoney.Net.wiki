@@ -10,8 +10,7 @@ To get your full Net
 Worth select the Net Worth item under the Reports menu and you will see
 something like this:
 
-## Net
-Worth Statement
+## Net Worth Statement
 ## 
 Generated
 on Tuesday, February 07, 2012

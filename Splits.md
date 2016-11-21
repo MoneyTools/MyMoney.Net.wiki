@@ -49,46 +49,39 @@ the clipboard.
 Paste the split into
 another transaction
 ### 
-
 Delete
 
 Delete the
 split
 
 
-### Copy
-all splits 
+### Copy all splits 
 
 Copy all splits onto
 the clipboard.
 
-### Paste
-All Splits
+### Paste All Splits
 
 Paste all those
 splits elsewhere.
 
 
-### Go to
-related transaction
+### Go to related transaction
 
 Jump to the other
 side of a transfer split.
 
 
-### View
-Transactions by Account
+### View Transactions by Account
 
 View all
 transactions in the same account as the selected split
 
-### View
-Transactions by Category
+### View Transactions by Category
 
 View all
 transactions that have the same category as the selected split
-### ### View
-Transactions by Payee
+### View Transactions by Payee
 
 View all
 transactions that have the same payee as the selected split

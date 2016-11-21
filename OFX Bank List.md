@@ -55,7 +55,7 @@ Apple FCU
 Arizona Federal
 Credit Union 
 Arizona State CU 
-AT Universal
+AT& Universal
 Card 
 Athol Savings Bank 
 Banc of America
@@ -90,7 +90,7 @@ Boeing Employees Credit Union
 Bridgehampton
 National Bank. NY 
 California Bank
-Trust 
+&Trust 
 California Credit
 Union 
 Cambridge Portuguese
@@ -111,7 +111,7 @@ Centra Credit Union
 Central Florida
 Educators Federal Credit Union 
 Centura Bank 
-Charles Schwab Co., INC 
+Charles Schwab &Co., INC 
 Charles Schwab Bank,
 N.A. 
 Charlotte Metro
@@ -245,7 +245,7 @@ Bank
 Fort Sill Federal
 Credit Union 
 Franklin Templeton
-Bank Trust 
+Bank &Trust 
 Franklin Templeton
 Investments 
 Gold Canyon Bank 
@@ -324,13 +324,13 @@ Los Alamos National
 Bank 
 Los Angeles
 Fireman’s Credit Union 
-M Bank 
-M Securities,
+M& Bank 
+M& Securities,
 Inc. 
 Marquette Banks 
 Mellon Bank 
 Merchants Bank – VT 
-Merrill Lynch Co., Inc. 
+Merrill Lynch &Co., Inc. 
 Merrill Lynch Online
 Payment 
 Metcalf Bank ���
@@ -391,7 +391,7 @@ OceanFirst Bank
 OCTFCU 
 Old National 
 OneWest Bank 
-Oppenheimer Co. Inc. 
+Oppenheimer &Co. Inc. 
 OptionsXpress, Inc 
 Oregon College
 Savings Plan 
@@ -404,7 +404,7 @@ Penson Financial
 Services 
 People’s United Bank
 – CT 
-Peremel Company, Inc 
+Peremel &Company, Inc 
 Pershing Advisor
 Solutions 
 PNC Bank 
@@ -428,12 +428,12 @@ Management
 Redstone Federal
 Credit Union 
 Regions Bank 
-Republic Bank Trust 
+Republic Bank &Trust 
 Rivermark Community
 Credit Union 
 Rock Canyon Bank 
-Ryan Beck Co 
-S Bank 
+Ryan Beck &Co 
+S& Bank 
 SAFE Credit Union 
 Salem Five 
 Salomon Smith Barney
@@ -441,7 +441,7 @@ Salomon Smith Barney
 Sandia Laboratory
 Federal Credit Union 
 Savings Institute
-Bank Trust 
+Bank &Trust 
 Schools Financial
 Credit Union 
 Schwab – The 401k
@@ -536,7 +536,7 @@ Vantage Credit Union
 Vectra Bank Colorado
 – QB 
 Vystar Credit Union 
-Waddell Reed –
+Waddell &Reed –
 Ivy Funds 
 Wall Street Access 
 Washington Trust
@@ -551,7 +551,7 @@ Wells Fargo Advisors
 
 Wells Fargo Bank 
 West Coast Bank 
-Wheaton Bank Trust 
+Wheaton Bank &Trust 
 Williamstown Savings
 Bank 
 Wings Financial 

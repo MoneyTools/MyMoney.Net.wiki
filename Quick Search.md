@@ -26,12 +26,14 @@ case-insensitive.
 
 The search can be a
 boolean expression containing the following:
-### ### and
+### and
 
 Finds items that
 have both strings 
 
-### Same as
+### &
+
+Same as
 "and"
 
 ### or
@@ -49,15 +51,13 @@ Same as
 Parentheses can
 group sub expressions
 
-### "
-"
+### " "
 
 Quotes can escape
 the above special symbols so they are matched as literals
 
 
-## For
-example: 
+## For example: 
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search2.png)
 find any transaction
@@ -80,7 +80,7 @@ containing both "costco" and "gas" or the word
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search6.png)
 Find transactions
-containing the string "costco gas".  So the ampersand here is not treated as a
+containing the string "costco &gas".  So the ampersand here is not treated as a
 logical operation because of the double quotes.
 
 See also [Filtering](https://github.com/clovett/MyMoney.Net/wiki/Filtering)

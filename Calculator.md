@@ -64,7 +64,7 @@ calculator
 
 The calculator also
 has some other convenient functions:
-### ### MC
+### MC
 
 Clear the memory
 

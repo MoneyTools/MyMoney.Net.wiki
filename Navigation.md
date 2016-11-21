@@ -16,20 +16,17 @@ top left:
 You can navigate
 (and pivot) using the following commands on the transaction view context menu:
 
-### Goto
-related transaction (F12)
+### Goto related transaction (F12)
 
 navigate between
 each end of a Transfer using 
 
-### View
-Transactions by Account
+### View Transactions by Account
 
 show all
 transactions in the same Account as the selected transaction 
 
-### View
-Transactions by Category
+### View Transactions by Category
 
 show
 all transactions with the same Category 
@@ -40,8 +37,7 @@ as the selected transaction
 show
 all transactions with the same Payee as the selected transaction 
 
-### View
-Transactions by Security
+### View Transactions by Security
 
 show all investment
 transactions with the same Security
