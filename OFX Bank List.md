@@ -1,20 +1,13 @@
 
 
-Tuesday,
-October 30, 2012
+Tuesday, October 30, 2012
 12:57 AM
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
-**We have the OFX URL for the following 338 banks and we
-can get a valid OFX profile response from them, so theoretically with the right
-online user id and password you should be able to connect to these banks and
-download your statements automatically after you follow the** [Online
-Banking](https://github.com/clovett/MyMoney.Net/wiki/Online Banking)**instructions.** 
+**We have the OFX URL for the following 338 banks and we can get a valid OFX profile response from them, so theoretically with the right online user id and password you should be able to connect to these banks and download your statements automatically after you follow the** [Online Banking](https://github.com/clovett/MyMoney.Net/wiki/Online Banking)**instructions.** 
 
-If your bank is not
-listed here, you may be able to get it from [http://www.ofxhome.com/](http://www.ofxhome.com/).   Please also check the [Known
-OFX Issues](https://github.com/clovett/MyMoney.Net/wiki/Known OFX Issues)**.** 
+If your bank is not listed here, you may be able to get it from [http://www.ofxhome.com/](http://www.ofxhome.com/).   Please also check the [Known OFX Issues](https://github.com/clovett/MyMoney.Net/wiki/Known OFX Issues)**.** 
 
     1st Advantage FCU 
     1st Source Bank 
