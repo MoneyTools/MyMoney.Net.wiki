@@ -1,16 +1,10 @@
 
 
-
-
-    Thursday, February 09, 2012
-
-    2:42 AM
-
-
+Thursday,
+February 09, 2012
+2:42 AM
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
-
-
 
 You can
 "Copy" the selected transaction, go to another account and Paste that
@@ -20,30 +14,16 @@ does not create a "Transfer", this is purely a copy.  This is handy if you put 
 the wrong account to begin with since you can just use Cut and Paste to move
 it.
 
-
-
 You can also
 "Copy" a single split and paste it into another transaction to add
 that split to the other transaction.
 
-
-
 Lastly, you can
 "Copy All Splits" if you select the following command after right
 click on a split:
-
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Clipboard.png)
 
-
-
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
-
-
-
-
-
-
-
 
 
 
