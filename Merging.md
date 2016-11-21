@@ -1,8 +1,7 @@
 
 
-Tuesday,
-November 6, 2012
-11:21 PM
+    Tuesday, November 6, 2012
+    11:21 PM
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 

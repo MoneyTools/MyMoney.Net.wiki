@@ -1,8 +1,7 @@
 
 
-Friday,
-August 26, 2011
-10:27 PM
+    Friday, August 26, 2011
+    10:27 PM
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 

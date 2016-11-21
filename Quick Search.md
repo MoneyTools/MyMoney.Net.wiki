@@ -1,8 +1,7 @@
 
 
-Thursday,
-February 09, 2012
-12:38 AM
+    Thursday, February 09, 2012
+    12:38 AM
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
@@ -57,7 +56,7 @@ Quotes can escape
 the above special symbols so they are matched as literals
 
 
-## For example: 
+## ## For example: 
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search2.png)
 find any transaction

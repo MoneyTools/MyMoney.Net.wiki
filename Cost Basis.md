@@ -1,8 +1,7 @@
 
 
-Sunday,
-July 21, 2013
-2:25 PM
+    Sunday, July 21, 2013
+    2:25 PM
 
 The [Investment
 Portfolio](https://github.com/clovett/MyMoney.Net/wiki/Investment Portfolio) report computes the cost basis of shares that you still own based

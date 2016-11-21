@@ -1,8 +1,7 @@
 
 
-Sunday,
-September 1, 2013
-12:47 PM
+    Sunday, September 1, 2013
+    12:47 PM
 
 You can add an
 account to track the value of your assets by selecting "Asset" in the
