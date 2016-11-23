@@ -9,15 +9,13 @@ Once you have setup online banking, downloading statements for all your accounts
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking.png)
 
-If your bank is in the [OFX Bank List](https://github.com/clovett/MyMoney.Net/wiki/OFX Bank List) then chances are MyMoney can automatically download statements for you using the OFX protocol over a secure sockets (SSL) channel.  You can sign up for online banking features using the “**Download Accounts** ” menu item on the accounts panel context menu, or on the top level Online menu.  
+If your bank is in the [OFX Bank List](https://github.com/clovett/MyMoney.Net/wiki/OFX Bank List) then chances are MyMoney can automatically download statements for you using the OFX protocol over a secure sockets (SSL) channel.   If you are not sure you trust the internet for this sort of thing, please see [OFX Security](OFX%20Security&ection-id={34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA}&age-id={F16CFC57-A461-4E8F-8450-F9C71E6CF679}&nd&ase-path=https://d.docs.live.net/8be02e1f61cabe84/Money%20Specs/Documentation.one) for more information.
 
-If you are not sure you trust the internet for this sort of thing, please see [OFX Security](OFX%20Security&ection-id={34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA}&age-id={F16CFC57-A461-4E8F-8450-F9C71E6CF679}&nd&ase-path=https://d.docs.live.net/8be02e1f61cabe84/Money%20Specs/Documentation.one) for more information.
-
-This takes you to the following Online Accounts dialog.  This dialog fetches known banks that support online banking (otherwise known as **OFX** ) and shows a list in the Name field dropdown.  
+You can sign up for online banking features using the “**Download Accounts** ” menu item on the accounts panel context menu, or on the top level **Online**  menu.  This takes you to the following Online Accounts dialog.  This dialog fetches known banks that support online banking (otherwise known as **OFX** ) and shows a list in the Name field dropdown.  
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking1.png)
 
-Find your bank in this list and then click “**C** **onnect…”.**   If your bank is not listed here you may need to call and find out what the OFX Address is, and the Institution Name and ID.  Sometimes you can search the web and get the information from other financial software packages.  If you still have a copy of Quicken lying around it has log files that contain this information.
+Find your bank in this list and then click “**Connect…”.**   If your bank is not listed here you may need to call and find out what the OFX Address is, and the Institution Name and ID.  Sometimes you can search the web and get the information from other financial software packages.  If you still have a copy of Quicken lying around it has log files that contain this information.
 
 When you connect, if anything goes wrong you will see a message like this. 
 
@@ -80,6 +78,7 @@ The first download will get as much data as is available from the online service
 Sometimes the OFX service might be down for maintenance, and you will get an error like this:
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking12.png)
+
 When this happens you can click the "Details" link to find out more about what happened, sometimes this contains a message from the bank as to why the service is unavailable.   If this keeps happening, you can use the X button to remove the online account and stop trying.  You can manually remove the online connection by clearing the Online Account field in your Account Properties dialog.
 
 ### Download Range

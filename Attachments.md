@@ -37,7 +37,9 @@ Click scan and it should recognize the boundary of the image.  If the boundary 
 If you don't like the scan, just press **delete**  and try again.  Some receipts have ten feet of crap at the bottom that has nothing to do with your purchase.  You might want to cut that off before scanning in order to save on disk space.   One year worth of receipts, about 750 of them, takes about 60 megabytes.   So not a big problem, you can easily store every receipt for a life time in a few gigabytes.   Most scanners have a limit to the length they can scan, if you reach that limit, just scan the second half into a new attachment.  You can have as many attachments as you want associated with a single transaction.
 
 When you paste rich text content, it can also contain images.
+
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Attachments7.png)
+
 
 **Printing** 
 Sometimes you need to return an item and you need a print out of the receipt, just select the image and click the print button:
