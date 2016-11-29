@@ -9,7 +9,7 @@ Once you have setup online banking, downloading statements for all your accounts
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking.png)
 
-If your bank is in the [OFX Bank List](https://github.com/clovett/MyMoney.Net/wiki/OFX Bank List) then chances are MyMoney can automatically download statements for you using the OFX protocol over a secure sockets (SSL) channel.   If you are not sure you trust the internet for this sort of thing, please see [OFX Security](OFX%20Security&ection-id={34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA}&age-id={F16CFC57-A461-4E8F-8450-F9C71E6CF679}&nd&ase-path=https://d.docs.live.net/8be02e1f61cabe84/Money%20Specs/Documentation.one) for more information.
+If your bank is in the [OFX Bank List](https://github.com/clovett/MyMoney.Net/wiki/OFX Bank List) then chances are MyMoney can automatically download statements for you using the OFX protocol over a secure sockets (SSL) channel.   If you are not sure you trust the internet for this sort of thing, please see [Online Security](https://github.com/clovett/MyMoney.Net/wiki/Online Security) for more information.
 
 You can sign up for online banking features using the “**Download Accounts** ” menu item on the accounts panel context menu, or on the top level **Online**  menu.  This takes you to the following Online Accounts dialog.  This dialog fetches known banks that support online banking (otherwise known as **OFX** ) and shows a list in the Name field dropdown.  
 
@@ -21,7 +21,7 @@ When you connect, if anything goes wrong you will see a message like this.
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking2.png)
 
-In this case I need to call my bank and ask for the online banking feature to be enabled.   If you have other problems connecting to your bank, then check  the [Known OFX Issues ](https://github.com/clovett/MyMoney.Net/wiki/Known OFX Issues)for more information.
+In this case you need to call your bank and ask for the online banking feature to be enabled.   If you have other problems connecting to your bank, then check  the [Known OFX Issues ](https://github.com/clovett/MyMoney.Net/wiki/Known OFX Issues)for more information.
 
 If the “**Connect** ” step works then it will show you the information returned from the OFX address, together with the credentials you need to logon:
 
@@ -52,7 +52,7 @@ To set this up, edit the "Name" field of the OnlineAccount dialog so it is uniqu
 When you click Connect you will then be prompted for new credentials, type in the different credentials.  
 
 **Deselecting Accounts** 
-Sometimes (for example, when the accounts are linked at the financial institution) the online bank will return both accounts again when you login with the new credentials and so you will see two green checkmarks like this:
+Sometimes (for example, when the accounts are linked at the financial institution) the online bank will return both accounts again when you login with the new credentials  and so you will see two green checkmarks like this:
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Online%20Banking8.png)
 

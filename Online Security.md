@@ -5,7 +5,7 @@ Tuesday, October 30, 2012
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
-All communication with your bank over the OFX protocol is protected by encryption using the **Secure Sockets Layer**  (SSL) over the standard web HTTPS protocol, which is the same level of protection you get when you logon to your bank using your web browser.  The connection to the bank is a direct connection with no other servers in between.  
+All communication with your bank over the OFX protocol is protected by encryption using the **Secure Sockets Layer**  (SSL) over the standard web HTTPS protocol, which is the same level of protection you get when you logon to your bank using your web browser.  The connection to the bank is a direct connection with no other servers in between (unlink [Mint](https://www.mint.com/terms) which uses one or more third party online services to gather your account information).
 
 SSL encryption is hard to break, even if someone was spying on your network watching everything going over the wire, this is what they would see in a typical conversation between MyMoney and your bank.
 

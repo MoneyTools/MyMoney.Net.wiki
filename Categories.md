@@ -56,9 +56,9 @@ When I do that  the following dialog appears:
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Categories6.png)
 
-If I click the big "Move" block on the left it will move the Category, and all the transactions that used that category will now show "Education:Memberships" instead of "Household:Memberships".  
+If you click the big "Move" block on the left it will move the Category, and all the transactions that used that category will now show "Education:Memberships" instead of "Household:Memberships".  
 
-If I click "Merge" it will re-categorize all the transactions (or splits) that used to say "Household:Memberships" so they will all say "Household" instead.  So in a way "Merge" is like a delete operation for the category, but instead of leaving the transactions uncategorized, it moves them all to the new category you chose.
+If you click "Merge" it will re-categorize all the transactions (or splits) that used to say "Household:Memberships" so they will all say "Household" instead.  So in a way "Merge" is like a delete operation for the category, but instead of leaving the transactions uncategorized, it moves them all to the new category you chose.
 
 
 See also [Auto Categorization](https://github.com/clovett/MyMoney.Net/wiki/Auto Categorization) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)

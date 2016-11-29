@@ -19,7 +19,7 @@ Save a lot of typing using [Online Banking](https://github.com/clovett/MyMoney.N
 Secure storage of your data in multiple formats, including encrypted Binary XML, SQL Lite, SQL Compact Edition, SQL Local DB, or SQL Server. Your data can also be exported in XML or CSV formats.   See [Setup](https://github.com/clovett/MyMoney.Net/wiki/Setup) for details.
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home5.png)
-Instant graphs show everything from current spending trends in your accounts, to pie charts showing spending by category, to bar charts showing historical spending by year or month, to portfolio charts showing your current holdings across stocks, mutual funds, and other investment categories. 
+Instant  [Charts](https://github.com/clovett/MyMoney.Net/wiki/Charts) and [Reports](https://github.com/clovett/MyMoney.Net/wiki/Reports) show everything from current spending trends in your accounts, to pie charts showing spending by category, to bar charts showing historical spending by year or month, to portfolio charts showing your current holdings across stocks, mutual funds, and other investment categories. 
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home6.png)
 Basic support for [budgets](https://github.com/clovett/MyMoney.Net/wiki/Budgets) so you can set monthly goals for each category, then it provides a budget balancing feature where you can manually transfer money between budget categories, essentially treating your categories like mini bank accounts. This provides a flexibility in budgeting that makes the system more realistic and less rigid and therefore more likely to be used long term. 

@@ -29,11 +29,11 @@ Since you are viewing by category or by payee, you can switch to the "History" t
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Charts5.png)
 
-You can click a column to see a filtered view of all transactions on that year or month (if you switch the view to Monthly).
+You can change the date range using the drop down in the top right, or you can drill down and view all transactions in a given year/month or day by selecting the columns with a mouse click.
 
 The Budget graph shows where you are at with your current [Budget](https://github.com/clovett/MyMoney.Net/wiki/Budgets)
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home) | [Navigation ](https://github.com/clovett/MyMoney.Net/wiki/Navigation)
 
 
 

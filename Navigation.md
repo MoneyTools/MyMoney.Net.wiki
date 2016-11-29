@@ -28,7 +28,9 @@ show all transactions with the same Payee as the selected transaction
 ### View Transactions by Security
 show all investment transactions with the same Security
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+You can also navigate using the Categories panel, the Payees panel or by selecting parts of a chart or report.
+
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home) | [Categories](https://github.com/clovett/MyMoney.Net/wiki/Categories) | [Payees](https://github.com/clovett/MyMoney.Net/wiki/Payees) | [Charts](https://github.com/clovett/MyMoney.Net/wiki/Charts)
 
 
 
