@@ -3,7 +3,7 @@
 Sunday, July 21, 2013
 2:25 PM
 
-The [Investment Portfolio](https://github.com/clovett/MyMoney.Net/wiki/Investment Portfolio) report computes the cost basis of shares that you still own based on when those shares were added to  your money accounts, taking into account any stock splits that have been recorded for those securities (see [Securities](https://github.com/clovett/MyMoney.Net/wiki/Securities)).  The [Tax Report](https://github.com/clovett/MyMoney.Net/wiki/Tax Report) also computes long term and short term capital gains based on those same Cost Basis calculations.
+The [Investment Portfolio](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Portfolio) report computes the cost basis of shares that you still own based on when those shares were added to  your money accounts, taking into account any stock splits that have been recorded for those securities (see [Securities](https://github.com/clovett/MyMoney.Net/wiki/Securities)).  The [Tax Report](https://github.com/clovett/MyMoney.Net/wiki/Tax%20Report) also computes long term and short term capital gains based on those same Cost Basis calculations.
 
 For example, suppose you bought 100 shares of Microsoft stock on  1/1/2001
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Cost%20Basis.png)
