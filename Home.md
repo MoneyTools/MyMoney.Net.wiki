@@ -10,7 +10,7 @@ Sunday, June 23, 2013
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home1.png)
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home2.png)
-Supports [Banking](https://github.com/clovett/MyMoney.Net/wiki/Bank Accounts), [Credit Card](https://github.com/clovett/MyMoney.Net/wiki/Credit Card Accounts), [Investment](https://github.com/clovett/MyMoney.Net/wiki/Investment Accounts) and [Assets](https://github.com/clovett/MyMoney.Net/wiki/Assets) accounts, with [Auto Categorization](https://github.com/clovett/MyMoney.Net/wiki/Auto Categorization), [Statement Reconcilitation](https://github.com/clovett/MyMoney.Net/wiki/Balancing Accounts), and auto identification and [merging](https://github.com/clovett/MyMoney.Net/wiki/Merging) of duplicate transactions.  
+Supports [Banking](https://github.com/clovett/MyMoney.Net/wiki/Bank%20Accounts), [Credit Card](https://github.com/clovett/MyMoney.Net/wiki/Credit%20Card%20Accounts), [Investment](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Accounts) and [Assets](https://github.com/clovett/MyMoney.Net/wiki/Assets) accounts, with [Auto Categorization](https://github.com/clovett/MyMoney.Net/wiki/Auto%20Categorization), [Statement Reconcilitation](https://github.com/clovett/MyMoney.Net/wiki/Balancing%20Accounts), and auto identification and [merging](https://github.com/clovett/MyMoney.Net/wiki/Merging) of duplicate transactions.  
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home3.png)
 Save a lot of typing using [Online Banking](https://github.com/clovett/MyMoney.Net/wiki/Online Banking) to download statements from your bank, using OFX over [secure](https://github.com/clovett/MyMoney.Net/wiki/Online Security) HTTPS. No middle man storage of your account information, MyMoney talks directory from your PC to your bank, which is just as secure as if you logged onto your Bank website and downloaded transactions yourself. For banks that don't support OFX, you can download Money or Quicken QFX files and import them. 
@@ -25,7 +25,7 @@ Instant  [Charts](https://github.com/clovett/MyMoney.Net/wiki/Charts) and [Repo
 Basic support for [budgets](https://github.com/clovett/MyMoney.Net/wiki/Budgets) so you can set monthly goals for each category, then it provides a budget balancing feature where you can manually transfer money between budget categories, essentially treating your categories like mini bank accounts. This provides a flexibility in budgeting that makes the system more realistic and less rigid and therefore more likely to be used long term. 
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home7.png)
-Tax Categories can be assigned so that you can export your tax information to Turbo Tax. This includes a capital gains tax report for investments organized into short term and long term.   See [Tax Report](https://github.com/clovett/MyMoney.Net/wiki/Tax Report).
+Tax Categories can be assigned so that you can export your tax information to Turbo Tax. This includes a capital gains tax report for investments organized into short term and long term.   See [Tax Report](https://github.com/clovett/MyMoney.Net/wiki/Tax%20Report).
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home8.png)
 Bug free account reconciliation ([balancing](https://github.com/clovett/MyMoney.Net/wiki/Balancing Accounts)) process that guarantees that once a statement is reconciled it stays that way. MyMoney stops you from making silly mistakes that could destroy years of account balancing.
