@@ -28,7 +28,7 @@ Basic support for [budgets](https://github.com/clovett/MyMoney.Net/wiki/Budgets)
 Tax Categories can be assigned so that you can export your tax information to Turbo Tax. This includes a capital gains tax report for investments organized into short term and long term.   See [Tax Report](https://github.com/clovett/MyMoney.Net/wiki/Tax%20Report).
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home8.png)
-Bug free account reconciliation ([balancing](https://github.com/clovett/MyMoney.Net/wiki/Balancing Accounts)) process that guarantees that once a statement is reconciled it stays that way. MyMoney stops you from making silly mistakes that could destroy years of account balancing.
+Bug free account reconciliation ([balancing](https://github.com/clovett/MyMoney.Net/wiki/Balancing%20Accounts)) process that guarantees that once a statement is reconciled it stays that way. MyMoney stops you from making silly mistakes that could destroy years of account balancing.
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home9.png)
 [Quick Search](https://github.com/clovett/MyMoney.Net/wiki/Quick%20Search) gives you a powerful ability to find anything in many years of historical data almost instantly. For example, type "(costco or arco) and fuel" to find all transactions recording a fuel related purchase from either costco or arco. 
