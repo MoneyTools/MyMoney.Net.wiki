@@ -39,7 +39,7 @@ Adds a new row with the same date as the selected row.   This is often more co
 When on the Payee field this jumps you to the Payment field and vice versa.
 
 ### CTRL+SPACE
-Toggles the Accept field on the selected row.  During [Balancing Accounts](https://github.com/clovett/MyMoney.Net/wiki/Balancing Accounts) this also "reconciles" the selected row.  So if your bank statement is in the same order you can often very quickly CTRL+SPACE through your transactions and balance your account in a few seconds.
+Toggles the Accept field on the selected row.  During [Balancing Accounts](https://github.com/clovett/MyMoney.Net/wiki/Balancing%20Accounts) this also "reconciles" the selected row.  So if your bank statement is in the same order you can often very quickly CTRL+SPACE through your transactions and balance your account in a few seconds.
 
 ### ALT-LEFT
 Back button navigation
@@ -48,7 +48,7 @@ Back button navigation
 Forward button navigation
 
 
-See also [Quick Search](https://github.com/clovett/MyMoney.Net/wiki/Quick Search) |[Filtering](https://github.com/clovett/MyMoney.Net/wiki/Filtering) |[Transfers](https://github.com/clovett/MyMoney.Net/wiki/Transfers) |[Splits](https://github.com/clovett/MyMoney.Net/wiki/Splits) |[Navigation](https://github.com/clovett/MyMoney.Net/wiki/Navigation) |[Keyboard](https://github.com/clovett/MyMoney.Net/wiki/Keyboard) | [Calculator](https://github.com/clovett/MyMoney.Net/wiki/Calculator) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+See also [Quick Search](https://github.com/clovett/MyMoney.Net/wiki/Quick%20Search) |[Filtering](https://github.com/clovett/MyMoney.Net/wiki/Filtering) |[Transfers](https://github.com/clovett/MyMoney.Net/wiki/Transfers) |[Splits](https://github.com/clovett/MyMoney.Net/wiki/Splits) |[Navigation](https://github.com/clovett/MyMoney.Net/wiki/Navigation) |[Keyboard](https://github.com/clovett/MyMoney.Net/wiki/Keyboard) | [Calculator](https://github.com/clovett/MyMoney.Net/wiki/Calculator) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 
