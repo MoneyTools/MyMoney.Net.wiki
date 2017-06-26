@@ -6,7 +6,7 @@ Wednesday, February 08, 2012
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
-[**MyMoney.exe** ](http://vteam.com/MyMoney/download/MyMoney.application) is a .NET 4.0 application for managing personal finances.  It is automatically [updated](https://github.com/clovett/MyMoney.Net/wiki/Updates) with the latest features and fixes using a handy ClickOnce installer.
+[**MyMoney.exe** ](http://www.lovettsoftware.com/Downloads/MyMoney/MyMoney.application) is a .NET 4.0 application for managing personal finances.  It is automatically [updated](https://github.com/clovett/MyMoney.Net/wiki/Updates) with the latest features and fixes using a handy ClickOnce installer.
 
 When you first launch the app you will be greeted with a setup dialog where you can choose the type of data store you want to use.  It is strongly recommended you stick with the default SQL Lite option:
 
