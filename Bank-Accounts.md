@@ -32,7 +32,7 @@ You can design any category system you like to bucketize your transactions.  Th
 Type anything you want here, can be reminders.  For downloaded transactions this can contain information that helps you remember what the transaction was for.
 
 ### S
-The status of the transaction.  It can be blank, "**C** leared", "Electronic", "**R** econciled" or "**V** oid".  Reconciled can only be changed when [Balancing Accounts](https://github.com/clovett/MyMoney.Net/wiki/Balancing Accounts)
+The status of the transaction.  It can be blank, "**C** leared", "Electronic", "**R** econciled" or "**V** oid".  Reconciled can only be changed when [Balancing Accounts](https://github.com/clovett/MyMoney.Net/wiki/Balancing%20Accounts)
 
 ### Sales Tax
 Some states allow sales tax deductions and so this field can be handy for recording your sales tax figures, but is otherwise entirely optional.    But for you to get this deduction you must keep receipts.  See [Attachments](https://github.com/clovett/MyMoney.Net/wiki/Attachments). 
@@ -43,7 +43,7 @@ The amount of the transaction.  Use the Payment field if you paid money, otherw
 ### Balance
 A read only field showing you the current balance of your account.  This field only makes sense if you sort the transactions by date (which is the default). 
 
-See also [Quick Search](https://github.com/clovett/MyMoney.Net/wiki/Quick Search) |[Filtering](https://github.com/clovett/MyMoney.Net/wiki/Filtering) |[Transfers](https://github.com/clovett/MyMoney.Net/wiki/Transfers) |[Splits](https://github.com/clovett/MyMoney.Net/wiki/Splits) |[Navigation](https://github.com/clovett/MyMoney.Net/wiki/Navigation) |[Keyboard](https://github.com/clovett/MyMoney.Net/wiki/Keyboard) | [Calculator](https://github.com/clovett/MyMoney.Net/wiki/Calculator) | [Merging](https://github.com/clovett/MyMoney.Net/wiki/Merging) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+See also [Quick Search](https://github.com/clovett/MyMoney.Net/wiki/Quick%20Search) |[Filtering](https://github.com/clovett/MyMoney.Net/wiki/Filtering) |[Transfers](https://github.com/clovett/MyMoney.Net/wiki/Transfers) |[Splits](https://github.com/clovett/MyMoney.Net/wiki/Splits) |[Navigation](https://github.com/clovett/MyMoney.Net/wiki/Navigation) |[Keyboard](https://github.com/clovett/MyMoney.Net/wiki/Keyboard) | [Calculator](https://github.com/clovett/MyMoney.Net/wiki/Calculator) | [Merging](https://github.com/clovett/MyMoney.Net/wiki/Merging) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 
