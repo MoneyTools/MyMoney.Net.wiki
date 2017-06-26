@@ -31,7 +31,7 @@ Tax Categories can be assigned so that you can export your tax information to Tu
 Bug free account reconciliation ([balancing](https://github.com/clovett/MyMoney.Net/wiki/Balancing Accounts)) process that guarantees that once a statement is reconciled it stays that way. MyMoney stops you from making silly mistakes that could destroy years of account balancing.
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home9.png)
-[Quick Search](https://github.com/clovett/MyMoney.Net/wiki/Quick Search) gives you a powerful ability to find anything in many years of historical data almost instantly. For example, type "(costco or arco) and fuel" to find all transactions recording a fuel related purchase from either costco or arco. 
+[Quick Search](https://github.com/clovett/MyMoney.Net/wiki/Quick%20Search) gives you a powerful ability to find anything in many years of historical data almost instantly. For example, type "(costco or arco) and fuel" to find all transactions recording a fuel related purchase from either costco or arco. 
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home10.png)
 [Attachments](https://github.com/clovett/MyMoney.Net/wiki/Attachments) can be associated with each transaction which is handy for tracking additional information that doesn't fit in the memo field. You can also use this to store a scanned copy of your store receipts so you can find your receipts quickly and easily. 
