@@ -21,7 +21,7 @@ The **Export**  button that will export a *.txf file which can be imported into 
 
 If you have set your Tax Categories correctly the report shows a summary for each Tax Category with a total for that each category.  
 
-It also shows long term and short term capital gains (See [Cost Basis](https://github.com/clovett/MyMoney.Net/wiki/Cost Basis)) for any security sales you have in your investment accounts for the selected year.
+It also shows long term and short term capital gains (See [Cost Basis](https://github.com/clovett/MyMoney.Net/wiki/Cost%20Basis)) for any security sales you have in your investment accounts for the selected year.
 
 To import into Turbo Tax, use the Import menu to import “**From Accounting Software** ” then pick “Other Financial Software (TXF file), then click “**Browse to Find File** �� and click Import and wha-la.  The following shows long term capital gains information imported from a txf file (which saves a lot of typing):
 
@@ -35,7 +35,7 @@ To import into Turbo Tax, use the Import menu to import “**From Accounting Sof
 * Window resizing is really      slow when the Tax Report is visible for some reason, some sort of WPF flow      document bug I suspect.  
 
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home) | [Cost Basis](https://github.com/clovett/MyMoney.Net/wiki/Cost Basis)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home) | [Cost Basis](https://github.com/clovett/MyMoney.Net/wiki/Cost%20Basis)
 
 
 
