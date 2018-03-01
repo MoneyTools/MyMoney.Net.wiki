@@ -48,7 +48,7 @@ Multiple currencies. When you setup an account you can specify the currency used
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home14.png)
 Lastly, for additional eye candy, the application supports multiple UI themes, including a Visual Studio 2010 theme, a dark Metro theme and a silvery OSX theme. 
 
-[Windows Download](http://www.lovettsoftware.com/lovettsoftware/downloads/mymoney/mymoney.application)
+[Windows Download](http://www.lovettsoftware.com/downloads/mymoney/mymoney.application)
 
 
 
