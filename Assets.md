@@ -17,7 +17,7 @@ Then over time you will see the trends:
 
 Same can be done with cars or jewelry or any other large asset you wish to track as part of your net worth statement.
 
-See also [Quick Search](https://github.com/clovett/MyMoney.Net/wiki/Quick%20Search) |[Filtering](https://github.com/clovett/MyMoney.Net/wiki/Filtering) |[Transfers](https://github.com/clovett/MyMoney.Net/wiki/Transfers) |[Splits](https://github.com/clovett/MyMoney.Net/wiki/Splits) |[Navigation](https://github.com/clovett/MyMoney.Net/wiki/Navigation) |[Keyboard](https://github.com/clovett/MyMoney.Net/wiki/Keyboard) | [Calculator](https://github.com/clovett/MyMoney.Net/wiki/Calculator) | [Merging](https://github.com/clovett/MyMoney.Net/wiki/Merging) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+See also [Quick Search](https://github.com/clovett/MyMoney.Net/wiki/Quick Search) |[Filtering](https://github.com/clovett/MyMoney.Net/wiki/Filtering) |[Transfers](https://github.com/clovett/MyMoney.Net/wiki/Transfers) |[Splits](https://github.com/clovett/MyMoney.Net/wiki/Splits) |[Navigation](https://github.com/clovett/MyMoney.Net/wiki/Navigation) |[Keyboard](https://github.com/clovett/MyMoney.Net/wiki/Keyboard) | [Calculator](https://github.com/clovett/MyMoney.Net/wiki/Calculator) | [Merging](https://github.com/clovett/MyMoney.Net/wiki/Merging) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 

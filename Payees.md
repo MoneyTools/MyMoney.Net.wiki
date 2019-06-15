@@ -29,7 +29,7 @@ Enter the new name and press OK.  This will do a one time rename across all you
 
 But even better, you can select the "**Auto-Rename** " checkbox and next time MyMoney downloads a transaction from your bank with this "From" field, it will automatically replace it with the string your prefer.  This is called an [Alias](https://github.com/clovett/MyMoney.Net/wiki/Aliases).
 
-Aliases are important for "[Auto Categorization](https://github.com/clovett/MyMoney.Net/wiki/Auto%20Categorization)" to work nicely.
+Aliases are important for "[Auto Categorization](https://github.com/clovett/MyMoney.Net/wiki/Auto Categorization)" to work nicely.
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 

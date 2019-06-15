@@ -50,7 +50,7 @@ View all transactions that have the same category as the selected split
 View all transactions that have the same payee as the selected split
 
 
-See also [Quick Search](https://github.com/clovett/MyMoney.Net/wiki/Quick%20Search) |[Filtering](https://github.com/clovett/MyMoney.Net/wiki/Filtering) |[Transfers](https://github.com/clovett/MyMoney.Net/wiki/Transfers) |[Splits](https://github.com/clovett/MyMoney.Net/wiki/Splits) |[Navigation](https://github.com/clovett/MyMoney.Net/wiki/Navigation) |[Keyboard](https://github.com/clovett/MyMoney.Net/wiki/Keyboard) | [Calculator](https://github.com/clovett/MyMoney.Net/wiki/Calculator) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+See also [Quick Search](https://github.com/clovett/MyMoney.Net/wiki/Quick Search) |[Filtering](https://github.com/clovett/MyMoney.Net/wiki/Filtering) |[Transfers](https://github.com/clovett/MyMoney.Net/wiki/Transfers) |[Splits](https://github.com/clovett/MyMoney.Net/wiki/Splits) |[Navigation](https://github.com/clovett/MyMoney.Net/wiki/Navigation) |[Keyboard](https://github.com/clovett/MyMoney.Net/wiki/Keyboard) | [Calculator](https://github.com/clovett/MyMoney.Net/wiki/Calculator) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 

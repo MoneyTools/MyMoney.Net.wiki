@@ -5,7 +5,7 @@ Thursday, February 09, 2012
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
-You can view a list of your stocks, mutual funds and so on using the "Securities" View menu item.  The following view appears, and is where you can specify the **Type**  of the security.    The current price for Securities is automatically retrieved from [http://download.finance.yahoo.com/d/quotes](http://download.finance.yahoo.com/d/quotes) on a daily basis.  The "LastPrice" is the previous day's closing price and %Change is the daily change since the last download.
+You can view a list of your stocks, mutual funds and so on using the "Securities" View menu item.  The following view appears, and is where you can specify the **Type**  of the security.    The current price for Securities is automatically retrieved if you configure your [Stock Quote Service](https://github.com/clovett/MyMoney.Net/wiki/Stock Quote Services).  The "LastPrice" is the previous day's closing price and %Change is the daily change since the last download.
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Securities.png)
 
