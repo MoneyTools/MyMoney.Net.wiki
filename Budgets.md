@@ -9,7 +9,7 @@ Thursday, February 09, 2012
 
 Budgeting is about "managing" your money in a proactive way.  Rather than passively spending your money on things that come along, budgeting helps you invest your money in the things that are important to you, and control the spending on things that are not important.  You may have experienced the fact that money likes to get itself spent on something, whether you like it or not.  The Budgeting features below are designed to help you make a plan then implement it and then see how you are doing along the way.
 
-The first step in building a budget is deciding which bank accounts to include.  You can add a bank account by checking the following box on the [Account Properties](https://github.com/clovett/MyMoney.Net/wiki/Setup Accounts) dialog:
+The first step in building a budget is deciding which bank accounts to include.  You can add a bank account by checking the following box on the [Account Properties](https://github.com/clovett/MyMoney.Net/wiki/Setup%20Accounts) dialog:
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Budgets.png)
 

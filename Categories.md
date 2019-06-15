@@ -20,7 +20,7 @@ When you enter a new category that has not been seen before the following dialog
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Categories2.png)
 
-Most of these fields are optional, except the name and Type.  The Tax Category field is used by the [Tax Report](https://github.com/clovett/MyMoney.Net/wiki/Tax Report) and is important if you want to export tax information to Turbo Tax.
+Most of these fields are optional, except the name and Type.  The Tax Category field is used by the [Tax Report](https://github.com/clovett/MyMoney.Net/wiki/Tax%20Report) and is important if you want to export tax information to Turbo Tax.
 
 When you select the "CATEGORIES" panel on the left you will see all your categories in a Tree view where you can manage them (add, delete, rename, etc).
 
@@ -61,7 +61,7 @@ If you click the big "Move" block on the left it will move the Category, and all
 If you click "Merge" it will re-categorize all the transactions (or splits) that used to say "Household:Memberships" so they will all say "Household" instead.  So in a way "Merge" is like a delete operation for the category, but instead of leaving the transactions uncategorized, it moves them all to the new category you chose.
 
 
-See also [Auto Categorization](https://github.com/clovett/MyMoney.Net/wiki/Auto Categorization) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+See also [Auto Categorization](https://github.com/clovett/MyMoney.Net/wiki/Auto%20Categorization) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 
