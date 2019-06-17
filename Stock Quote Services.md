@@ -17,6 +17,8 @@ To setup a free account on iexcloud.io, click their Get Started button, create a
 [https://www.alphavantage.co/](https://www.alphavantage.co/)
 Click "Get Your Free API Key Today" button right on the home page, and enter your name and email, then click "get free api key".  The same page will give you a message saying "Your API key is: " with a number that looks like this: "RTY28311JXWBEYOP" and so copy that to the API key field in the MyMoney Stock Quote Service Dialog.  This account has a limit of 5 API requests per minute and MyMoney will send one request per stock that you own, so it will hit this limit quickly.  MyMoney will pause for a minute and continue.  If you want to unblock faster downloads, you can go to a [https://www.alphavantage.co/premium/](https://www.alphavantage.co/premium/) membership.
 
+AlphaVantage.co supports downloading 20 year stock price history and MyMoney will use this feature to fill in any missing UnitPrice information.  These stock quote histories are stored in a new "StockQuote" folder next to your money database.
+
 
 
 
