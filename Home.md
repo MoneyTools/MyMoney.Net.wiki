@@ -16,7 +16,7 @@ Supports [Banking](https://github.com/clovett/MyMoney.Net/wiki/Bank%20Accounts),
 Save a lot of typing using [Online Banking](https://github.com/clovett/MyMoney.Net/wiki/Online%20Banking) to download statements from your bank, using OFX over [secure](https://github.com/clovett/MyMoney.Net/wiki/Online%20Security) HTTPS. No middle man storage of your account information, MyMoney talks directory from your PC to your bank, which is just as secure as if you logged onto your Bank website and downloaded transactions yourself. For banks that don't support OFX, you can download Money or Quicken QFX files and import them. 
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home4.png)
-Secure storage of your data in multiple formats, including encrypted Binary XML, SQL Lite, SQL Compact Edition, SQL Local DB, or SQL Server. Your data can also be exported in XML or CSV formats.   See [Setup](https://github.com/clovett/MyMoney.Net/wiki/Setup) for details.
+Secure storage of your data in a SQL Lite database.  See [Setup](https://github.com/clovett/MyMoney.Net/wiki/Setup) for details.
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home5.png)
 Instant  [Charts](https://github.com/clovett/MyMoney.Net/wiki/Charts) and [Reports](https://github.com/clovett/MyMoney.Net/wiki/Reports) show everything from current spending trends in your accounts, to pie charts showing spending by category, to bar charts showing historical spending by year or month, to portfolio charts showing your current holdings across stocks, mutual funds, and other investment categories. 
