@@ -25,7 +25,7 @@ The **Description**  is entirely optional.
 
 See **Account Type**  description below.
 
-The **Tax Deferred** checkbox causes the value of this account to be separated in [Networth](https://github.com/clovett/MyMoney.Net/wiki/Networth%20Report) and [Investment Portfolio](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Portfolio).  For example, you could check this on a 401k or IRA account.
+The **Tax Deferred** checkbox causes the value of this account to be separated in [Networth](https://github.com/clovett/MyMoney.Net/wiki/Networth%20Report) and [Investment Portfolio](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Portfolio).  For example, you could check this on a 401k or IRA account.  Leave it blank if you have a tax free Roth IRA.
 
 The opening balance is the amount that you need to enter in order to start balancing the account, so whatever month you want start from, grab the ending balance from your previous bank statement.
 
@@ -50,7 +50,9 @@ The following account types are supported:
 
 **Credit**  is for credit cards but is very similar to bank accounts.  See [Credit Card Accounts](https://github.com/clovett/MyMoney.Net/wiki/Credit%20Card%20Accounts).
 
-**Investment**  is for brokerage accounts.  See [Investment Accounts](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Accounts).
+**Brokerage** is for brokerage accounts.  See [Investment Accounts](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Accounts).
+
+**Retirement**  is for retirement accounts like 401k, 403b, and Roth IRA. See [Investment Accounts](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Accounts).
 
 **Asset**  is an account that you can deposit assets into just so they get added to your net worth statement.  See [Assets](https://github.com/clovett/MyMoney.Net/wiki/Assets)**.** 
 
