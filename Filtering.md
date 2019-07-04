@@ -25,7 +25,7 @@ Show only those transactions that have no category information yet.
 Show check marks indicating whether the transaction is included in a budget or not.
 
 
-See also [Quick Search](https://github.com/clovett/MyMoney.Net/wiki/Quick%20Search) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+See also [Quick Search](https://github.com/clovett/MyMoney.Net/wiki/Quick%20Search) | [Advanced Queries](https://github.com/clovett/MyMoney.Net/wiki/Advanced%20Queries) | [Home ](https://github.com/clovett/MyMoney.Net/wiki/Home)
 
 
 

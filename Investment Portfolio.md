@@ -8,9 +8,7 @@ Thursday, February 09, 2012
 If you select the "**Investment Portfolio** " option under the Reports menu you will get a an all up report, similar to the [Portfolio Tab](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Accounts) on a single [Investment Accounts](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Accounts) but this one provides an all up portfolio, ignoring transfers between your accounts.  This report will not include cash balances from bank accounts, or liabilities from any outstanding Loans.  See [Networth Report](https://github.com/clovett/MyMoney.Net/wiki/Networth%20Report) for that.
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Investment%20Portfolio.png)
 
-The Gain/Loss is computed from when the stocks were purchased.  There is no daily/monthly/quarterly numbers on gain/loss since this program doesn't download all the stock price history information.
-
-If you marked an account as tax deferred in the Account properties, then the securities in that account will be separated out in this pie chart prefixed with "**Tax Deferred** ".
+The Gain/Loss is computed from when the stocks were purchased.   If you marked an account as tax deferred in the Account properties, then the securities in that account will be separated out in this pie chart prefixed with "**Tax Deferred** ".  Similarly Retirement accounts are also grouped separately.
 
 The above summary is followed by a list of all positions still held (after accounting for all Sell/Remove transactions) grouped by the security type.  For example, you will see a summary like this for Equities:
 
@@ -23,7 +21,7 @@ This list contains a row for each unique buy date and unit price when you bought
 
 The **Quantity**  column then is the current number of shares that you own today (taking stock splits into account) rounded to the nearest integer.  If this number is not what you expected, then check the Stock Split history in the Securities View.  
 
-The**Market Value**  then is this Quantity times the current market price.  The Gain/Loss represents your gain or loss since you bought that security.  The Unit Cost is what you paid for the security and the Cost Basis is what you paid, but adjusted by any stock splits.  
+The**Market Value**  then is this Quantity times the current market price.  The Gain/Loss represents your gain or loss since you purchased that security.  The Unit Cost is what you paid for the security and the Cost Basis is what you paid, but adjusted by any stock splits.  
 
 See [Tax Report](https://github.com/clovett/MyMoney.Net/wiki/Tax%20Report) for information on how to export capital gains tax information into Turbo Tax.
 

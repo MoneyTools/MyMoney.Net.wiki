@@ -53,13 +53,13 @@ The security may be held in multiple Accounts.  The FIFO column shows buy/sell 
 * **Unit Price** : the price of this stock as      transacted, or the closing price for the day.
 * **Price A.S** .: the effective price after      stock splits
 * **Payment** : the cash paid for buy      transactions, or any other debit (like broker fees).
-* **Deposit** : the cash deposited for sell      transactions and dividents
+* **Deposit** : the cash deposited for sell      transactions and dividends
 * **Balance** : the running balance of the      market value of stock held in this account.
 
 
 
 ### Portfolio Tab
-Once the security information with stock splits is setup using the [Securities](https://github.com/clovett/MyMoney.Net/wiki/Securities) view and current prices are available (either downloaded automatically, or entered by hand in the Securities view), you can use the second tab of your Investment account called "Portfolio".  This tab provides a report just for this account listing the holdings in that account (ignoring similar holdings in other accounts).  See [Investment Portfolio](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Portfolio) for details on what is in this report.
+Once the security information with stock splits is setup using the [Securities](https://github.com/clovett/MyMoney.Net/wiki/Securities) view and current prices are available (either downloaded automatically using [Stock Quote Services](https://github.com/clovett/MyMoney.Net/wiki/Stock%20Quote%20Services), or entered by hand in the Securities view), you can use the second tab of your Investment account called "Portfolio".  This tab provides a report just for this account listing the holdings in that account (ignoring similar holdings in other accounts).  See [Investment Portfolio](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Portfolio) for details on what is in this report.
 
 
 See also [Quick Search](https://github.com/clovett/MyMoney.Net/wiki/Quick%20Search) |[Filtering](https://github.com/clovett/MyMoney.Net/wiki/Filtering) |[Transfers](https://github.com/clovett/MyMoney.Net/wiki/Transfers) |[Splits](https://github.com/clovett/MyMoney.Net/wiki/Splits) |[Navigation](https://github.com/clovett/MyMoney.Net/wiki/Navigation) |[Keyboard](https://github.com/clovett/MyMoney.Net/wiki/Keyboard) | [Calculator](https://github.com/clovett/MyMoney.Net/wiki/Calculator)| [Merging](https://github.com/clovett/MyMoney.Net/wiki/Merging) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)

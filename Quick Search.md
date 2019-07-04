@@ -3,12 +3,10 @@
 Thursday, February 09, 2012
 12:38 AM
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
-
 At the top of many of the panels in MyMoney is a search box:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search.png)
 
-You can enter any search type, hit ENTER and see a filtered list of transactions.
+This provides simple search capability.  You can enter any search string, hit ENTER and see a filtered list of transactions.
 
 When a filtering search is in effect a close box appears:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search1.png)
@@ -56,7 +54,10 @@ Find transactions containing both "costco" and "gas" or the word "fuel"
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search6.png)
 Find transactions containing the string "costco &gas".  So the ampersand here is not treated as a logical operation because of the double quotes.
 
-See also [Filtering](https://github.com/clovett/MyMoney.Net/wiki/Filtering) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+You can also do more [Advanced Queries](https://github.com/clovett/MyMoney.Net/wiki/Advanced%20Queries) to find a specific set of transactions.
+
+
+See also [Filtering](https://github.com/clovett/MyMoney.Net/wiki/Filtering) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home) | [Advanced Queries ](https://github.com/clovett/MyMoney.Net/wiki/Advanced%20Queries)
 
 
 

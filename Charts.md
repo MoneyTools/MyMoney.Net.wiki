@@ -31,7 +31,6 @@ Since you are viewing by category or by payee, you can switch to the "History" t
 
 You can change the date range using the drop down in the top right, or you can drill down and view all transactions in a given year/month or day by selecting the columns with a mouse click.
 
-The Budget graph shows where you are at with your current [Budget](https://github.com/clovett/MyMoney.Net/wiki/Budgets)
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home) | [Navigation ](https://github.com/clovett/MyMoney.Net/wiki/Navigation)
 

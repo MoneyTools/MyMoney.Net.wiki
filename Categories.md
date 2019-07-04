@@ -45,7 +45,7 @@ The Categories Panel provides the following context menu items:
 
 You can also Drag/Drop a category anywhere in this list to change it's parent category.
 
-For information **Balance Budget**  - see [Budgets](https://github.com/clovett/MyMoney.Net/wiki/Budgets)
+For information **Balance Budget**  - see [Budgets](Budgets&ection-id=%7B34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA%7D&age-id=%7B2B2724A8-3917-452A-A0AB-5982BBDE57FF%7D&nd&ase-path=https://pro1fb.docs.live.net/8be02e1f61cabe84/Money%2520Specs/Documentation.one)
 
 
 **Reorganizing using Drag/Drop** 
