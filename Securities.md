@@ -12,7 +12,7 @@ You can view a list of your stocks, mutual funds and so on using the "Securities
 You can enter any type of security in here.  If the Stock Quote Service doesn't know what it is then you can enter the price details manually.  This view is also where you need to enter stock split information.  If you click the little triangle in the first column the stock split window appears:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Securities1.png)
 
-Obviously you only need to go back as far as your first Buy transaction for each security.  The following web site can be a good source of stock split history information: [http://getsplithistory.com/](http://getsplithistory.com/)
+Obviously you only need to go back as far as your first Buy transaction for each security.  The following web site can be a good source of stock split history information: [https://www.stocksplithistory.com](https://www.stocksplithistory.com)
 
 You can use the filter button at the top of the view to list only securities that are currently held rather than all the securities you have owned in the past.
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Securities2.png)

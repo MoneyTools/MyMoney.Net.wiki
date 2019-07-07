@@ -31,6 +31,15 @@ Since you are viewing by category or by payee, you can switch to the "History" t
 
 You can change the date range using the drop down in the top right, or you can drill down and view all transactions in a given year/month or day by selecting the columns with a mouse click.
 
+When you select the "View by Security" view you will get an additional tab labelled "Stock" which will show the complete stock price history for that security.  This will only happen if you have setup your [Stock Quote Services](https://github.com/clovett/MyMoney.Net/wiki/Stock%20Quote%20Services).
+
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Charts6.png)
+
+Note: This graph takes stock splits into account, so if you see a graph with a vertical decline like this:
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Charts7.png)
+
+Then chances are you are missing Stock Split information on that date.  See [Securities](https://github.com/clovett/MyMoney.Net/wiki/Securities) on how to provide stock split information.
+
 
 [Home](https://github.com/clovett/MyMoney.Net/wiki/Home) | [Navigation ](https://github.com/clovett/MyMoney.Net/wiki/Navigation)
 
