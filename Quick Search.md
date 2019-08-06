@@ -16,6 +16,9 @@ If you click that close box, the filter is removed and all the hidden transactio
 The matching is case-insensitive.
 
 The search can be a boolean expression containing the following:
+### not
+Negates the set matched by expression on the right hand side. 
+
 ### and
 Finds items that have both strings 
 
@@ -52,6 +55,9 @@ find any transaction containing either "costco" or "fuel".
 Find transactions containing both "costco" and "gas" or the word "fuel"
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search6.png)
+Find transactions containing the string "costco" but not the string "gas".  
+
+![](https://github.com/clovett/MyMoney.Net/wiki/Images/Quick%20Search7.png)
 Find transactions containing the string "costco &gas".  So the ampersand here is not treated as a logical operation because of the double quotes.
 
 You can also do more [Advanced Queries](https://github.com/clovett/MyMoney.Net/wiki/Advanced%20Queries) to find a specific set of transactions.
