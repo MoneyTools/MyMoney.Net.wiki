@@ -41,6 +41,9 @@ When you paste rich text content, it can also contain images.
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Attachments7.png)
 
 
+**Drag/Drop** 
+You can also drag/drop a .png, .jpg or .gif from your desktop onto a transaction and make an Attachment that way.
+
 **Printing** 
 Sometimes you need to return an item and you need a print out of the receipt, just select the image and click the print button:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Attachments8.png)

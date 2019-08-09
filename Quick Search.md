@@ -19,6 +19,9 @@ The search can be a boolean expression containing the following:
 ### not
 Negates the set matched by expression on the right hand side. 
 
+## !
+Same as "not"
+
 ### and
 Finds items that have both strings 
 
