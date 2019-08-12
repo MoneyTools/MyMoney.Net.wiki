@@ -3,7 +3,7 @@
 Thursday, February 09, 2012
 1:55 AM
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home) | [Investment Accounts](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Accounts) | [Networth Report](https://github.com/clovett/MyMoney.Net/wiki/Networth%20Report)
 
 If you select the "**Investment Portfolio** " option under the Reports menu you will get a an all up report, similar to the [Portfolio Tab](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Accounts) on a single [Investment Accounts](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Accounts) but this one provides an all up portfolio, ignoring transfers between your accounts.  This report will not include cash balances from bank accounts, or liabilities from any outstanding Loans.  See [Networth Report](https://github.com/clovett/MyMoney.Net/wiki/Networth%20Report) for that.
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Investment%20Portfolio.png)
@@ -25,7 +25,7 @@ The**Market Value**  then is this Quantity times the current market price.  The
 
 See [Tax Report](https://github.com/clovett/MyMoney.Net/wiki/Tax%20Report) for information on how to export capital gains tax information into Turbo Tax.
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+[Home](https://github.com/clovett/MyMoney.Net/wiki/Home) | [Investment Accounts](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Accounts) | [Networth Report](https://github.com/clovett/MyMoney.Net/wiki/Networth%20Report)
 
 
 
