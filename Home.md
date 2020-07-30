@@ -6,8 +6,7 @@ Sunday, June 23, 2013
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home.png)
 **MyMoney**  is a rich client [.NET 4.0 ClickOnce application](http://www.lovettsoftware.com/Downloads/MyMoney/MyMoney.application) for managing your personal finances. Once installed follow the simple [Setup](https://github.com/clovett/MyMoney.Net/wiki/Setup) steps to get started.
 
-
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home1.png)
+[![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home1.png)](http://lovettsoftware.com/videos/MyMoney.mp4)
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home2.png)
 Supports [Banking](https://github.com/clovett/MyMoney.Net/wiki/Bank%20Accounts), [Credit Card](https://github.com/clovett/MyMoney.Net/wiki/Credit%20Card%20Accounts), [Investment](https://github.com/clovett/MyMoney.Net/wiki/Investment%20Accounts) and [Assets](https://github.com/clovett/MyMoney.Net/wiki/Assets) accounts, with [Auto Categorization](https://github.com/clovett/MyMoney.Net/wiki/Auto%20Categorization), [Statement Reconcilitation](https://github.com/clovett/MyMoney.Net/wiki/Balancing%20Accounts), and auto identification and [merging](https://github.com/clovett/MyMoney.Net/wiki/Merging) of duplicate transactions.  
