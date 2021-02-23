@@ -53,5 +53,5 @@ Notice it has matched the 100 shares from the first lot that you purchased on 1/
 
 
 
-
+Created with OneNote.
 

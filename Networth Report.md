@@ -24,5 +24,5 @@ You can then use the Opening Balance to record the value of the Asset, or you ca
 
 
 
-
+Created with OneNote.
 

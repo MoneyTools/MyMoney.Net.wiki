@@ -18,9 +18,9 @@ You can close this page by clicking the close box in the top right hand corner t
 When you click Install the app will close and you will see this clickonce setup dialog:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Updates3.png)
 
-The Publisher should show "**vteam.com** ".  
+The Publisher should show "**Chris Lovett** ".  
 
-After installing an update **Windows 8**  may stop the app from launching with this popup:
+After installing an update **Windows 10**  may stop the app from launching with this popup:
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Updates4.png)
 
 If this happens click the "More Info" link, which will expose another choice, namely "Run anyway":
@@ -34,5 +34,5 @@ Click "Run anyway". The "Publisher" saying "Unknown" is actually a bug in Window
 
 
 
-
+Created with OneNote.
 
