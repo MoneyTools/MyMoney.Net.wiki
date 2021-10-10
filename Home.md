@@ -4,7 +4,7 @@ Sunday, June 23, 2013
 9:12 PM
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home.png)
-**MyMoney**  is a rich client [.NET 4.0 ClickOnce application](https://lovettsoftwarestorage.blob.core.windows.net/downloads/XmlNotepad/XmlNotepad.application) for managing your personal finances. Once installed follow the simple [Setup](https://github.com/clovett/MyMoney.Net/wiki/Setup) steps to get started.
+**MyMoney**  is a rich client [.NET 4.0 ClickOnce application](https://lovettsoftwarestorage.blob.core.windows.net/downloads/MyMoney/MyMoney.application) for managing your personal finances. Once installed follow the simple [Setup](https://github.com/clovett/MyMoney.Net/wiki/Setup) steps to get started.
 
 [![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home1.png)](https://lovettsoftwarestorage.blob.core.windows.net/videos/MyMoney.mp4)
 
@@ -43,8 +43,6 @@ Multiple currencies. When you setup an account you can specify the currency used
 
 ![](https://github.com/clovett/MyMoney.Net/wiki/Images/Home13.png)
 Lastly, for additional eye candy, the application supports multiple UI themes, including a Visual Studio 2010 theme, a dark Metro theme and a silvery OSX theme.
-
-[Windows Download](http://vteam.com/MyMoney/download/MyMoney.application)
 
 
 
