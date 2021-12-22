@@ -3,11 +3,11 @@
 Wednesday, February 08, 2012
 12:29 AM
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+[Home](Home)
 
 You can associate your categories with "Tax Categories" using the following field of the Category Properties dialog:
 
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Tax%20Report.png)
+![](Images/Tax%20Report.png)
 
 The tax categories are defined here: [http://turbotax.intuit.com/txf/TXF041.jsp](http://turbotax.intuit.com/txf/TXF041.jsp)
 
@@ -15,17 +15,17 @@ The "Reports" menu contains an "Income Tax Report" and a "W3 and Other Tax Forms
 
 ### Income Tax Report
 The income tax report provides the following options to select the year, and specify how you want the details to be reported and whether to show capital gains only.
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Tax%20Report1.png)
+![](Images/Tax%20Report1.png)
 
 The **Export**  button that will export a *.txf file which can be imported into Turbo Tax.
 
 If you have set your Tax Categories correctly the report shows a summary for each Tax Category with a total for that each category.  
 
-It also shows long term and short term capital gains (See [Cost Basis](https://github.com/clovett/MyMoney.Net/wiki/Cost%20Basis)) for any security sales you have in your investment accounts for the selected year.
+It also shows long term and short term capital gains (See [Cost Basis](Cost%20Basis)) for any security sales you have in your investment accounts for the selected year.
 
 To import into Turbo Tax, use the Import menu to import “**From Accounting Software** ” then pick “Other Financial Software (TXF file), then click “**Browse to Find File** �� and click Import and wha-la.  The following shows long term capital gains information imported from a txf file (which saves a lot of typing):
 
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Tax%20Report2.jpeg)
+![](Images/Tax%20Report2.jpeg)
 
 
 
@@ -35,7 +35,7 @@ To import into Turbo Tax, use the Import menu to import “**From Accounting Sof
 * Window resizing is really      slow when the Tax Report is visible for some reason, some sort of WPF flow      document bug I suspect.  
 
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home) | [Cost Basis](https://github.com/clovett/MyMoney.Net/wiki/Cost%20Basis)
+[Home](Home) | [Cost Basis](Cost%20Basis)
 
 
 

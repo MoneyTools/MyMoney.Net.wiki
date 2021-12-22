@@ -3,7 +3,7 @@
 Tuesday, October 30, 2012
 12:59 AM
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+[Home](Home)
 
 If you have trouble getting Online Banking working with your bank you may be able to correct the problem by simply opening the Online Account properties and re-connecting.
 
@@ -147,7 +147,7 @@ The result of these errors are harder to debug because the error message is so n
 
     TIB Bank 
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+[Home](Home)
 
 
 

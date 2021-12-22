@@ -5,7 +5,7 @@ Saturday, June 15, 2019
 
 Daily stock prices can be downloaded from a configured stock quote service.  Select **Stock Quote Account**  from the Online Menu to configure your service.
 
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Stock%20Quote%20Services.png)
+![](Images/Stock%20Quote%20Services.png)
 
 MyMoney can download from **iexcloud.io**  and/or from **alphavantage.co** .  Both of these services require a registered account and will provide an API Key which you enter here.  Depending on your plan you will also have limits on the number of requests per minute or per day or per month.  Enter those numbers here and MyMoney will ensure those limits are not exceeded.  Just leave the value at 0 if there is no limit.  MyMoney supports using both services at once since iexcloud.io is best at downloading a bunch of stock quotes and alphavantage.co is best at downloading history.
 

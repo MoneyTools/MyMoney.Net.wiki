@@ -3,16 +3,16 @@
 Wednesday, February 08, 2012
 11:39 PM
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+[Home](Home)
 
 
-[**MyMoney.exe** ](https://lovettsoftwarestorage.blob.core.windows.net/downloads/XmlNotepad/XmlNotepad.application) is a .NET 4.0 application for managing personal finances.  It is automatically [updated](https://github.com/clovett/MyMoney.Net/wiki/Updates) with the latest features and fixes using a handy ClickOnce installer.
+[**MyMoney.exe** ](https://lovettsoftwarestorage.blob.core.windows.net/downloads/XmlNotepad/XmlNotepad.application) is a .NET 4.0 application for managing personal finances.  It is automatically [updated](Updates) with the latest features and fixes using a handy ClickOnce installer.
 
 When you first launch the app you will be greeted with a setup dialog where you can choose where to put your SQL lite database and a password to protect it.
 
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Setup.png)
+![](Images/Setup.png)
 
-Once you have created your database file, you will see the [Welcome](https://github.com/clovett/MyMoney.Net/wiki/Welcome) screen.
+Once you have created your database file, you will see the [Welcome](Welcome) screen.
 
 **SQL Lite**   stores your data in single file with name ending in *.mmdb.  The file is portable so you can move it with you or store it on a folder that gets synchronized across your machines automatically.  It is strongly recommended that you also provide password to encrypt the file so if anyone steals the file they will not be able to read what is in it.
 
@@ -31,18 +31,18 @@ As you can see the encryption makes it impossible to read, so your data is secur
 
 If you are opening an existing database using File.Open then you need to ensure you provide the correct password, otherwise you might see an error message like this, which is the result of a failed decryption.  This is what a hacker will see :-) 
 
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Setup1.png)
+![](Images/Setup1.png)
 
 You can change the password using the View "**Options** " menu item:  
 
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Setup2.png)
+![](Images/Setup2.png)
 
 To open a password protected file on another machine you must provide the same password that was used to save it.  The password is saved in your local Windows Credential Store so you don't have to keep typing it in.  But this convenience could also help you forget the password.  If you open your Windows Credential Manager you will see an entry with a name starting with "MyMoney".
 
-See [Welcome](https://github.com/clovett/MyMoney.Net/wiki/Welcome) to understand the various components of the MyMoney main window.
+See [Welcome](Welcome) to understand the various components of the MyMoney main window.
 
 
-Next step, see [Welcome](https://github.com/clovett/MyMoney.Net/wiki/Welcome) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+Next step, see [Welcome](Welcome) | [Home](Home)
 
 
 

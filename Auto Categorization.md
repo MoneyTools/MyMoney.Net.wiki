@@ -3,7 +3,7 @@
 Friday, March 23, 2012
 1:49 PM
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+[Home](Home)
 
 When transactions are downloaded they will not have any "Category" information.  But often times the category is 1:1 related to the "Payee".  For example, you usually buy "Auto:Fuel" from ARCO, or you normally by "Food:Groceries" from Safeway.
 
@@ -19,7 +19,7 @@ To illustrate how well this works, you can use this to figure out which car was 
 
 This works best if your Payee names are normalized using payee aliasing.
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home) | [Categories](https://github.com/clovett/MyMoney.Net/wiki/Categories) | [Aliases](https://github.com/clovett/MyMoney.Net/wiki/Aliases)
+[Home](Home) | [Categories](Categories) | [Aliases](Aliases)
 
 
 

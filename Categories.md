@@ -3,33 +3,33 @@
 Thursday, February 09, 2012
 12:26 AM
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+[Home](Home)
 
 Entering new categories is easy, simply type in the category name you want.  For example, I might enter "Food:Groceries" for this QFC item:
 
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Categories.png)
+![](Images/Categories.png)
 
 The colon (:) separator denotes a sub-category, so I'm saying I want "**Groceries** " to be a sub-category of the top level "**Food** " category.   You can define any top level categories and sub-categories that you want, you can even have sub-sub categories if you really need them.
 
 The drop down is automatically filtered to show you matching categories and you can just type in any new category you want here and it will add a new category for you.  
 
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Categories1.png)
+![](Images/Categories1.png)
 
 
 When you enter a new category that has not been seen before the following dialog will appear:
 
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Categories2.png)
+![](Images/Categories2.png)
 
-Most of these fields are optional, except the name and Type.  The Tax Category field is used by the [Tax Report](https://github.com/clovett/MyMoney.Net/wiki/Tax%20Report) and is important if you want to export tax information to Turbo Tax.
+Most of these fields are optional, except the name and Type.  The Tax Category field is used by the [Tax Report](Tax%20Report) and is important if you want to export tax information to Turbo Tax.
 
 When you select the "CATEGORIES" panel on the left you will see all your categories in a Tree view where you can manage them (add, delete, rename, etc).
 
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Categories3.png)
+![](Images/Categories3.png)
 
 
 When you select a category from this Categories Panel it will instantly show you all transactions that are assigned that category together with a chart of historical spending :
 
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Categories4.png)
+![](Images/Categories4.png)
 
 You can also get to this view from any transaction using Right Click "View By Category".  Once you are in this view you can also select a transaction and get back to the account that transaction belongs in using "View By Account" or the back button.
 
@@ -50,18 +50,18 @@ For information **Balance Budget**  - see [Budgets](Budgets&ection-id=%7B34AD507
 
 **Reorganizing using Drag/Drop** 
 You can drag one category and drop it on another to merge or move a category in the hierarchy.  For example, I could move the category "Memberships" from Household to Education, by dragging it up to Education and dropping it.
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Categories5.png)
+![](Images/Categories5.png)
 
 When I do that  the following dialog appears:
 
-![](https://github.com/clovett/MyMoney.Net/wiki/Images/Categories6.png)
+![](Images/Categories6.png)
 
 If you click the big "Move" block on the left it will move the Category, and all the transactions that used that category will now show "Education:Memberships" instead of "Household:Memberships".  
 
 If you click "Merge" it will re-categorize all the transactions (or splits) that used to say "Household:Memberships" so they will all say "Household" instead.  So in a way "Merge" is like a delete operation for the category, but instead of leaving the transactions uncategorized, it moves them all to the new category you chose.
 
 
-See also [Auto Categorization](https://github.com/clovett/MyMoney.Net/wiki/Auto%20Categorization) | [Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+See also [Auto Categorization](Auto%20Categorization) | [Home](Home)
 
 
 

@@ -3,11 +3,11 @@
 Tuesday, October 30, 2012
 12:57 AM
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+[Home](Home)
 
-**We have the OFX URL for the following 338 banks and we can get a valid OFX profile response from them, so theoretically with the right online user id and password you should be able to connect to these banks and download your statements automatically after you follow the** [Online Banking](https://github.com/clovett/MyMoney.Net/wiki/Online%20Banking)**instructions.** 
+**We have the OFX URL for the following 338 banks and we can get a valid OFX profile response from them, so theoretically with the right online user id and password you should be able to connect to these banks and download your statements automatically after you follow the** [Online Banking](Online%20Banking)**instructions.** 
 
-If your bank is not listed here, you may be able to get it from [http://www.ofxhome.com/](http://www.ofxhome.com/).   Please also check the [Known OFX Issues](https://github.com/clovett/MyMoney.Net/wiki/Known%20OFX%20Issues)**.** 
+If your bank is not listed here, you may be able to get it from [http://www.ofxhome.com/](http://www.ofxhome.com/).   Please also check the [Known OFX Issues](Known%20OFX%20Issues)**.** 
 
     1st Advantage FCU 
     1st Source Bank 
@@ -348,7 +348,7 @@ If your bank is not listed here, you may be able to get it from [http://www.ofxh
     zWachovia 
     ZZZ – U.S. Trust Company, N.A.
 
-[Home](https://github.com/clovett/MyMoney.Net/wiki/Home)
+[Home](Home)
 
 
 
