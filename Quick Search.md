@@ -4,11 +4,13 @@ Thursday, February 09, 2012
 12:38 AM
 
 At the top of many of the panels in MyMoney is a search box:
+
 ![](Images/Quick%20Search.png)
 
 This provides simple search capability.  You can enter any search string, hit ENTER and see a filtered list of transactions.
 
 When a filtering search is in effect a close box appears:
+
 ![](Images/Quick%20Search1.png)
 
 If you click that close box, the filter is removed and all the hidden transactions are returned to view.

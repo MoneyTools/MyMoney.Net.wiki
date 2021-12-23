@@ -44,6 +44,7 @@ Everything else, from interested, to long and short term capital gains distribut
 You can view all the transactions associated with a single security by right clicking on a row and selecting "View Transactions By Security" or pressing F5.  This will produce a different view showing all activity with a single security, and a balance equal to the market value of your holdings, using unit price information, and taking stock splits into account.
 
 This view has some additional columns:
+
 ![](Images/Investment%20Accounts3.png)
 
 The security may be held in multiple Accounts.  The FIFO column shows buy/sell activity (assuming FIFO rule). Then the remaining columns have the following meaning:

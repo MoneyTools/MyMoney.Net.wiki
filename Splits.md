@@ -17,6 +17,7 @@ Then a little widget will appear next to the payment column so you can expand/co
 You can enter multiple split entries with different payee/category information, and it will calculate the difference between your split entries and the transaction amount and show any "Unassigned amount".  It is good to ensure there is no unassigned amount when you are done.    You can also press F6 when focused on a Payment field and it will calculate the amount of the selected split such that there is no unassigned amount.
 
 You can also use this button on the toolbar to show or hide all splits for all transactions:
+
 ![](Images/Splits2.png)
 
 You can do a transfer in a split, see [Transfers](Transfers) for details.

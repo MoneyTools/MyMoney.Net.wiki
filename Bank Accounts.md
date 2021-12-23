@@ -5,7 +5,8 @@ Thursday, February 09, 2012
 
 [Home](Home)
 
-When you setup a bank account it will be empty, and you can start entering data by clicking in any column.   Click the column headers to sort the list by that column value.
+When you [setup a bank account](Setup%20Accounts) it will be empty, and you can start entering data by clicking in any column.   Click the column headers to sort the list by that column value.
+
 ![](Images/Bank%20Accounts.png)
 
 You can add a new transaction by clicking below the last one or by typing ENTER key twice after selecting the last row.  You can add a new transaction right before the selected one by typing the INSERT key on your keyboard, which is handy if you want to give it a date in that general location rather than scrolling to the end.

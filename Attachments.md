@@ -10,9 +10,11 @@ The first column of a transaction view is labeled "A" and stands for "Attachment
 ![](Images/Attachments.png)
 
 When you have an attachment associated with a transaction a little paper clip appears like this:
+
 ![](Images/Attachments1.png)
 
 When you select this paper clip a scanner button appears:
+
 ![](Images/Attachments2.png)
 
 
@@ -29,7 +31,9 @@ If you want to add a new attachment you can paste an image or any rich text (whi
 ![](Images/Attachments4.png)
 
 A little USB connected scanner like this is perfect for scanning receipts:
+
 ![](Images/Attachments5.png)
+
 Click scan and it should recognize the boundary of the image.  If the boundary is not correct, you can move the blue image cropping boundary to wherever you want and the image will be cropped when you click **save**  or close the dialog.
 
 ![](Images/Attachments6.png)
@@ -46,6 +50,7 @@ You can also drag/drop a .png, .jpg or .gif from your desktop onto a transaction
 
 **Printing** 
 Sometimes you need to return an item and you need a print out of the receipt, just select the image and click the print button:
+
 ![](Images/Attachments8.png)
 
 [Home](Home)

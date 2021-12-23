@@ -47,12 +47,13 @@ If you were expecting a green check mark, but instead see a blue question mark f
 If you are tracking multiple accounts in the same Money Database that come from the same online bank (for example, you may have a personal AMEX card and one for work) then you may need two separate online accounts for that bank, with different logon credentials.  
 
 To set this up, edit the "Name" field of the OnlineAccount dialog so it is unique:
+
 ![](Images/Online%20Banking7.png)
 
 When you click Connect you will then be prompted for new credentials, type in the different credentials.  
 
 **Deselecting Accounts** 
-Sometimes (for example, when the accounts are linked at the financial institution) the online bank will return both accounts again when you login with the new credentials  and so you will see two green checkmarks like this:
+Sometimes (for example, when the accounts are linked at the financial institution) the online bank will return both accounts again when you login with the new credentials and so you will see two green checkmarks like this:
 
 ![](Images/Online%20Banking8.png)
 

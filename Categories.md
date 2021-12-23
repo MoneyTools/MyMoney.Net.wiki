@@ -50,6 +50,7 @@ For information **Balance Budget**  - see [Budgets](Budgets&ection-id=%7B34AD507
 
 **Reorganizing using Drag/Drop** 
 You can drag one category and drop it on another to merge or move a category in the hierarchy.  For example, I could move the category "Memberships" from Household to Education, by dragging it up to Education and dropping it.
+
 ![](Images/Categories5.png)
 
 When I do that  the following dialog appears:

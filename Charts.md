@@ -35,6 +35,7 @@ When you select the "View by Security" view you will get an additional tab label
 ![](Images/Charts5.png)
 
 Note: This graph takes stock splits into account, so if you see a graph with a vertical decline like this:
+
 ![](Images/Charts6.png)
 
 Then chances are you are missing Stock Split information on that date.  See [Securities](Securities) on how to provide stock split information.

@@ -18,6 +18,7 @@ The little triangle arrow on the left side expands to show this view where you c
 You only need to go back as far as your first Buy transaction for each security.  The following web site can be a good source of stock split history information: [https://www.stocksplithistory.com](https://www.stocksplithistory.com)
 
 You can use the filter button at the top of the view to list only securities that are currently held rather than all the securities you have owned in the past.
+
 ![](Images/Securities2.png)
 
 Lastly the CUSIP column may be important for automatically finding the right security when you download your statements.  For this to work you need to look up the CUSIP number for your security (you can sometimes find it the memo field or the Payee field - for a new security we haven't seen before).  You can then add the new security with that CUSPID and correct Name and Symbol, then future downloads will match that correctly.

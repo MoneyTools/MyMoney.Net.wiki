@@ -6,6 +6,7 @@ Thursday, February 09, 2012
 [Home](Home) | [Investment Accounts](Investment%20Accounts) | [Networth Report](Networth%20Report)
 
 If you select the "**Investment Portfolio** " option under the Reports menu you will get a an all up report, similar to the [Portfolio Tab](Investment%20Accounts) on a single [Investment Accounts](Investment%20Accounts) but this one provides an all up portfolio, ignoring transfers between your accounts.  This report will not include cash balances from bank accounts, or liabilities from any outstanding Loans.  See [Networth Report](Networth%20Report) for that.
+
 ![](Images/Investment%20Portfolio.png)
 
 The Gain/Loss is computed from when the stocks were purchased.   If you marked an account as tax deferred in the Account properties, then the securities in that account will be separated out in this pie chart prefixed with "**Tax Deferred** ".  Similarly Retirement accounts are also grouped separately.
@@ -15,6 +16,7 @@ The above summary is followed by a list of all positions still held (after accou
 ![](Images/Investment%20Portfolio1.png)
 
 Each row here is expandable if you click on the little triangle on the left. For example, if you expand "**Microsoft corp total** " here you will see a list of details like this:
+
 ![](Images/Investment%20Portfolio2.png)
 
 This list contains a row for each unique buy date and unit price when you bought this stock.  So each row then has unique "[**cost basis** ](Cost%20Basis)" which is why it is separated this way, and lists only those purchases that still have unsold shares.  Stock sales are matched in First-in First-out (FIFO) order since you usually minimize capital gains taxes that way.  If you sold your stock a different way, then this report will not be correct.  

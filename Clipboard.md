@@ -10,6 +10,7 @@ You can "Copy" the selected transaction, go to another account and Paste that tr
 You can also "Copy" a single split and paste it into another transaction to add that split to the other transaction.
 
 Lastly, you can "Copy All Splits" if you select the following command after right click on a split:
+
 ![](Images/Clipboard.png)
 
 [Home](Home)

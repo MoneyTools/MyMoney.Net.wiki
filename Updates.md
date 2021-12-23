@@ -5,22 +5,26 @@ Friday, March 16, 2012
 
 [Home](Home)
 
-The **MyMoney**  application shows you information about the available updates that you can download.  First it pings the vteam site and finds the latest info and if a newer version is available a new button appears on top right of the toolbar:
+The **MyMoney**  application shows you information about the available updates that you can download.  First it pings the web site and finds the latest info and if a newer version is available a new button appears on top right of the toolbar:
 
 ![](Images/Updates.png)
 
 If you click the button it will show you the details of what is changed in the pending update so you can decide whether or not you want to get this version, like this:
+
 ![](Images/Updates1.png)
 
 You can close this page by clicking the close box in the top right hand corner that looks like this:
+
 ![](Images/Updates2.png)
 
 When you click Install the app will close and you will see this clickonce setup dialog:
+
 ![](Images/Updates3.png)
 
 The Publisher should show "**Chris Lovett** ".  
 
 After installing an update **Windows 10**  may stop the app from launching with this popup:
+
 ![](Images/Updates4.png)
 
 If this happens click the "More Info" link, which will expose another choice, namely "Run anyway":

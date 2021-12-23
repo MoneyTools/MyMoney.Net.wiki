@@ -15,6 +15,7 @@ The "Reports" menu contains an "Income Tax Report" and a "W3 and Other Tax Forms
 
 ### Income Tax Report
 The income tax report provides the following options to select the year, and specify how you want the details to be reported and whether to show capital gains only.
+
 ![](Images/Tax%20Report1.png)
 
 The **Export**  button that will export a *.txf file which can be imported into Turbo Tax.
