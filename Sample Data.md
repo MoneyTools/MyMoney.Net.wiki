@@ -13,9 +13,13 @@ This will create a few accounts, and enter a bunch of transactions, populate sam
 
 ![](Images/Sample%20Data1.png)
 
+Once completed you should see something like this:
+
+![](Images/Sample%20Data2.png)
+
 You can create your own sample data template using "Export Sample Data" which generates a histogram from your real data which can then be used in creating other sample data sets more similar to yours, but randomly generated so as to protect your confidentiality.
 
-[Home](Home)
+[Home](Home) | [Categories](Categories) | [Payees](Payees)
 
 
 

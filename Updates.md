@@ -21,9 +21,9 @@ When you click Install the app will close and you will see this clickonce setup 
 
 ![](Images/Updates3.png)
 
-The Publisher should show "**Chris Lovett** ".  
+Check that the "From:" field matches what you see here.
 
-After installing an update **Windows 10**  may stop the app from launching with this popup:
+After installing an update **Windows** may stop the app from launching with this popup:
 
 ![](Images/Updates4.png)
 
@@ -31,7 +31,7 @@ If this happens click the "More Info" link, which will expose another choice, na
 
 ![](Images/Updates5.png)
 
-Click "Run anyway". The "Publisher" saying "Unknown" is actually a bug in Windows 8.  The ClickOnce setup would not have installed the update if the publisher was not set correctly in the digitally signed manifest.
+Click "Run anyway". The "Publisher" saying "Unknown" is actually a bug in Windows.  The ClickOnce setup would not have installed the update if the publisher was not set correctly in the digitally signed manifest.
 
 [Home](Home)
 
