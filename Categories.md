@@ -27,7 +27,7 @@ When you select the "CATEGORIES" panel on the left you will see all your categor
 ![](Images/Categories3.png)
 
 
-When you select a category from this Categories Panel it will instantly show you all transactions that are assigned that category together with a chart of historical spending :
+When you select a category from this Categories Panel it will instantly show you all transactions that are assigned that category together with a [chart of historical](History%20Chart) spending :
 
 ![](Images/Categories4.png)
 
@@ -45,9 +45,6 @@ The Categories Panel provides the following context menu items:
 
 You can also Drag/Drop a category anywhere in this list to change it's parent category.
 
-For information **Balance Budget**  - see [Budgets](Budgets&ection-id=%7B34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA%7D&age-id=%7B2B2724A8-3917-452A-A0AB-5982BBDE57FF%7D&nd&ase-path=https://pro1fb.docs.live.net/8be02e1f61cabe84/Money%2520Specs/Documentation.one)
-
-
 **Reorganizing using Drag/Drop** 
 You can drag one category and drop it on another to merge or move a category in the hierarchy.  For example, I could move the category "Memberships" from Household to Education, by dragging it up to Education and dropping it.
 
@@ -62,7 +59,7 @@ If you click the big "Move" block on the left it will move the Category, and all
 If you click "Merge" it will re-categorize all the transactions (or splits) that used to say "Household:Memberships" so they will all say "Household" instead.  So in a way "Merge" is like a delete operation for the category, but instead of leaving the transactions uncategorized, it moves them all to the new category you chose.
 
 
-See also [Auto Categorization](Auto%20Categorization) | [Home](Home)
+See also [Auto Categorization](Auto%20Categorization) | [Home](Home) | [History Chart](History%20Chart)
 
 
 

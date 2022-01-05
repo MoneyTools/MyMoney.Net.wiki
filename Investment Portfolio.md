@@ -5,7 +5,7 @@ Thursday, February 09, 2012
 
 [Home](Home) | [Investment Accounts](Investment%20Accounts) | [Networth Report](Networth%20Report)
 
-If you select the "**Investment Portfolio** " option under the Reports menu you will get a an all up report, similar to the [Portfolio Tab](Investment%20Accounts) on a single [Investment Accounts](Investment%20Accounts) but this one provides an all up portfolio, ignoring transfers between your accounts.  This report will not include cash balances from bank accounts, or liabilities from any outstanding Loans.  See [Networth Report](Networth%20Report) for that.
+If you select the "**Investment Portfolio** " option under the Reports menu you will get a an all up report, similar to the [Portfolio Tab](Investment%20Accounts) on a single [Investment Accounts](Investment%20Accounts) but this one provides an all up portfolio, ignoring transfers between your accounts.  This report will not include cash balances from bank accounts, or liabilities from any outstanding Loans or any other [Assets](Assets).  See [Networth Report](Networth%20Report) for that.
 
 ![](Images/Investment%20Portfolio.png)
 

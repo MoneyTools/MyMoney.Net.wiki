@@ -5,11 +5,7 @@ Thursday, February 09, 2012
 
 [Home](Home) | [Investment Portfolio](Investment%20Portfolio) | [Asset](Assets)
 
-To get your full Net Worth select the Net Worth item under the Reports menu and you will see something like this:
-
-## Net Worth Statement
-## 
-Generated on Tuesday, February 07, 2012
+To get a report on Net Worth select the Net Worth item under the Reports menu and you will see something like this:
 
 ![](Images/Networth%20Report.png)
 

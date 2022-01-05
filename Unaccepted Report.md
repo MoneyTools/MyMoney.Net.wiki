@@ -3,6 +3,8 @@
 Tuesday, November 29, 2016
 3:28 AM
 
+[Home](Home)
+
 This Unaccepted report from the [Reports](Reports) menu shows you a list of all transactions across all accounts that have not been marked as accepted.
 
 "Unaccepted" transactions are marked in bold from the time it was download or imported.  You can right click a transaction and select "Toggle Accept" to mark it as accepted, or you can use CTRL+SPACE.
@@ -14,6 +16,8 @@ You can also view unaccepted transactions in the selected account using this fil
 ![](Images/Unaccepted%20Report.png)
 
 And this filter provides some other handy options.
+
+See also [Home](Home)
 
 
 

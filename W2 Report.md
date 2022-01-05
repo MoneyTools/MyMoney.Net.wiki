@@ -3,6 +3,8 @@
 Tuesday, November 29, 2016
 3:41 AM
 
+[Home](Home)
+
 The W2 Report from the [Reports](Reports) menu shows a summary of all [Categories](Categories) that have an associated Tax Category.
 
 The following is an example of what you might see if you setup Tax Categories in each of these areas:

@@ -15,7 +15,7 @@ In which case you see an increase from 607k to 651k, an increase of 44k, so you 
 
 ![](Images/Assets2.png)
 
-Then over time you will see the trends:
+Then over time you will see the trends if you right click and select "Show All":
 
 ![](Images/Assets3.png)
 

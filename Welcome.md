@@ -13,7 +13,9 @@ The first thing you will want to do is [setup your accounts](Setup%20Accounts).
 
 If you just want to play with the app to get a feel for it you can populate your new database with [Sample Data](Sample%20Data).
 
-See also [Quick Search](Quick%20Search) |[Filtering](Filtering) |[Transfers](Transfers) |[Splits](Splits) |[Navigation](Navigation) |[Keyboard](Keyboard) | [Calculator](Calculator) | [Home](Home)
+
+[Navigation](Navigation) | [Keyboard](Keyboard) | [Calculator](Calculator) | 
+[Home](Home)
 
 
 

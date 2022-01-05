@@ -48,7 +48,13 @@ Back button navigation
 Forward button navigation
 
 
-See also [Quick Search](Quick%20Search) |[Filtering](Filtering) |[Transfers](Transfers) |[Splits](Splits) |[Navigation](Navigation) |[Keyboard](Keyboard) | [Calculator](Calculator) | [Home](Home)
+
+See also [Quick Search](Quick%20Search)|[Filtering](Filtering)|[Transfers](Transfers)| 
+[Splits](Splits)|[Navigation](Navigation)|[Keyboard](Keyboard)| [Calculator](Calculator)| 
+[Home](Home)
+
+
+
 
 
 

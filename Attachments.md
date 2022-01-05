@@ -47,6 +47,7 @@ When you paste rich text content, it can also contain images.
 
 **Drag/Drop** 
 You can also drag/drop a .png, .jpg or .gif from your desktop onto a transaction and make an Attachment that way.
+You can also paste an image onto the selected transaction and it will add the image to the attachments.
 
 **Printing** 
 Sometimes you need to return an item and you need a print out of the receipt, just select the image and click the print button:

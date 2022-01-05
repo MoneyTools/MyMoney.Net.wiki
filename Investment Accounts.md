@@ -63,7 +63,10 @@ The security may be held in multiple Accounts.  The FIFO column shows buy/sell 
 Once the security information with stock splits is setup using the [Securities](Securities) view and current prices are available (either downloaded automatically using [Stock Quote Services](Stock%20Quote%20Services), or entered by hand in the Securities view), you can use the second tab of your Investment account called "Portfolio".  This tab provides a report just for this account listing the holdings in that account (ignoring similar holdings in other accounts).  See [Investment Portfolio](Investment%20Portfolio) for details on what is in this report.
 
 
-See also [Quick Search](Quick%20Search) |[Filtering](Filtering) |[Transfers](Transfers) |[Splits](Splits) |[Navigation](Navigation) |[Keyboard](Keyboard) | [Calculator](Calculator)| [Merging](Merging) | [Home](Home) | [Investment Portfolio](Investment%20Portfolio)
+[Quick Search](Quick%20Search)|[Filtering](Filtering)|[Transfers](Transfers)| 
+[Splits](Splits)|[Navigation](Navigation)|[Keyboard](Keyboard)| 
+[Calculator](Calculator)| [Merging](Merging)| [Home](Home)| 
+[Investment Portfolio](Investment%20Portfolio)
 
 
 

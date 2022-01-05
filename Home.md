@@ -42,7 +42,7 @@ Every numeric field in the application pops up a [calculator](Calculator) so you
 Multiple currencies. When you setup an account you can specify the currency used by that account. This is handy if you have overseas accounts. It is then able to handle the fact that transfers between accounts with different currencies will not necessarily have the same amount on either side of those transfers. 
 
 ![](Images/Home13.png)
-Lastly, for additional eye candy, the application supports multiple UI themes, including a Visual Studio 2010 theme, a dark Metro theme and a silvery OSX theme. 
+Lastly, for additional eye candy, the application supports multiple UI themes, including a Visual Studio 2010 theme, and a dark Metro theme. See [Options](Options).
 
 
 
