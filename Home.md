@@ -4,7 +4,7 @@ Sunday, June 23, 2013
 9:12 PM
 
 ![](Images/Home.png)
-**MyMoney**  is a rich client [.NET 4.0 ClickOnce application](https://lovettsoftwarestorage.blob.core.windows.net/downloads/MyMoney/MyMoney.application) for managing your personal finances. Once installed follow the simple [Setup](Setup) steps to get started.
+**MyMoney**  is a rich client [.NET 4.8 ClickOnce application](https://lovettsoftwarestorage.blob.core.windows.net/downloads/MyMoney/MyMoney.application) for managing your personal finances. You must first ensure you have [.NET 4.8 installed](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48). Once installed follow the simple [Setup](Setup) steps to get started.
 
 [![](Images/Home1.png)](https://lovettsoftwarestorage.blob.core.windows.net/videos/MyMoney.mp4)
 
