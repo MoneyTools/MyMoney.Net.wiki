@@ -47,23 +47,30 @@ If your search starts with asterix (*), it will search all accounts rather than 
 
 
 ## For example: 
+
 ![](Images/Quick%20Search2.png)
-find any transaction containing the string “costco fuel” in any combination of upper or lower case.
+
+find any transaction containing the string “costco” in any combination of upper or lower case.
 
 ![](Images/Quick%20Search3.png)
+
 find any transaction containing "costco" and "fuel", this is different from the above since the words could be anywhere in the string, not necessarily next to each other.
 
 ![](Images/Quick%20Search4.png)
-find any transaction containing either "costco" or "fuel".
+
+find any transaction containing either "costco" or "fuel" so now you might see fuel from other sources added to the matching transactions.
 
 ![](Images/Quick%20Search5.png)
-Find transactions containing both "costco" and "gas" or the word "fuel"
+
+Find transactions containing both "costco" and "gas" or the word "fuel", so now you have just gas related transactions.
 
 ![](Images/Quick%20Search6.png)
-Find transactions containing the string "costco" but not the string "gas".  
+
+Find transactions containing the string "costco" but not the string "gas" so now you have all the other Costco transactions not involving buying gas.
 
 ![](Images/Quick%20Search7.png)
-Find transactions containing the string "costco &gas".  So the ampersand here is not treated as a logical operation because of the double quotes.
+
+Find transactions containing the literal string "costco &gas".  So the ampersand here is not treated as a logical operation because of the double quotes.
 
 You can also do more [Advanced Queries](Advanced%20Queries) to find a specific set of transactions.
 

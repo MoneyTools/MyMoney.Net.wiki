@@ -11,6 +11,12 @@ As you enter Payees they are automatically shown in the Payees panel on the left
 
 You can also get to this view from any transaction using Right Click "View By Payee".  Once you are in this view you can also select a transaction and get back to the account that transaction belongs in using "View By Account" or by using the back button.
 
+You can also view a breakdown of the types of categories this Payee is involved in:
+
+![](Images/Payees1.png)
+
+You can click a slice of the pie to see a "View by Category" for just the transactions involving this Payee and so on.  Slicing and dicing is very simple and fast.
+
 **Renaming Payees** 
 
 When you download transactions from your Financial Institution you probably will get some pretty weird Payee information.  For example, you might get something like this:
@@ -23,11 +29,11 @@ When you'd rather have something like this:
 
 You can right click such a transaction and select "**Rename Payee** "
 
-![](Images/Payees1.png)
+![](Images/Payees2.png)
 
 Enter the new name and press OK.  This will do a one time rename across all your transactions.  Don't worry it is quick.
 
-But even better, you can select the "**Auto-Rename** " checkbox and next time MyMoney downloads a transaction from your bank with this "From" field, it will automatically replace it with the string your prefer.  This is called an [Alias](Aliases).
+But even better, you can select the "**Auto-Rename** " checkbox and next time MyMoney downloads a transaction from your bank matching this "From" field, it will automatically replace it with the string your prefer.  This is called an [Alias](Aliases).
 
 Aliases are important for "[Auto Categorization](Auto%20Categorization)" to work nicely.
 

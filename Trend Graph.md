@@ -21,6 +21,8 @@ For example, you could pick "Year To Date", then Add Series to compare 2017 and 
 
 The mouse will move over the "selected chart" - you can change the selection by clicking on the item in the legend.
 
+The Export button will export the current graph data to a .csv file and open it, if you have Excel installed you will see it open in Excel.
+
 [Home](Home) | [Trend Graph](Trend%20Graph) | [History Chart](History%20Chart) | 
 [Pie Charts](Pie%20Charts) | [Stock Chart](Stock%20Chart)
 

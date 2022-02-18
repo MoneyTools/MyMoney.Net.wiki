@@ -6,7 +6,7 @@ Sunday, June 23, 2013
 ![](Images/Home.png)
 **MyMoney**  is a rich client [.NET 4.8 ClickOnce application](https://lovettsoftwarestorage.blob.core.windows.net/downloads/MyMoney/MyMoney.application) for managing your personal finances. You must first ensure you have [.NET 4.8 installed](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48). Once installed follow the simple [Setup](Setup) steps to get started.
 
-[![](Images/Home1.png)](https://lovettsoftwarestorage.blob.core.windows.net/videos/MyMoney.mp4)
+[![](Images/Home1.png)](section-id=%7B34AD5074-F79D-4ED9-A4FE-E1BC6B2761EA%7D&nd&ase-path=https://lovettsoftware-my.sharepoint.com/personal/chris_lovettsoftware_com/Documents/OneNotes/Money%2520Specs/Documentation.one)
 
 ![](Images/Home2.png)
 Supports [Banking](Bank%20Accounts), [Credit Card](Credit%20Card%20Accounts), [Investment](Investment%20Accounts) and [Assets](Assets) accounts, with [Auto Categorization](Auto%20Categorization), [Statement Reconcilitation](Balancing%20Accounts), and auto identification and [merging](Merging) of duplicate transactions.  

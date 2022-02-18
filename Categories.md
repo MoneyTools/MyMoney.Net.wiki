@@ -22,7 +22,7 @@ When you enter a new category that has not been seen before the following dialog
 
 Most of these fields are optional, except the name and Type.  The Tax Category field is used by the [Tax Report](Tax%20Report) and is important if you want to export tax information to Turbo Tax.
 
-When you select the "CATEGORIES" panel on the left you will see all your categories in a Tree view where you can manage them (add, delete, rename, etc).
+When you select the "CATEGORIES" panel on the left you will see all your categories in a Tree view where you can manage them (add, delete, rename, merge, etc).
 
 ![](Images/Categories3.png)
 
@@ -41,22 +41,26 @@ The Categories Panel provides the following context menu items:
 
 **Rename**  allows you to edit the category name, but won't let you specify an existing name here.  If you want to "merge" two categories use Drag/Drop - see below.
 
-**Delete**  can only delete an unused category and will pop up the rename category dialog if you have transactions using this category so that you can redirect those transactions to some other category.
+**Delete**  will pop up the rename category dialog if you have transactions using this category so that you can redirect those transactions to some other category.
 
 You can also Drag/Drop a category anywhere in this list to change it's parent category.
 
 **Reorganizing using Drag/Drop** 
-You can drag one category and drop it on another to merge or move a category in the hierarchy.  For example, I could move the category "Memberships" from Household to Education, by dragging it up to Education and dropping it.
+You can drag one category and drop it on another to merge or move a category in the hierarchy.  For example, You could move the category "Videos" by dragging it up to Movies and dropping it.
 
 ![](Images/Categories5.png)
 
-When I do that  the following dialog appears:
+When I do that  it will become a new child under Movies:
 
 ![](Images/Categories6.png)
 
-If you click the big "Move" block on the left it will move the Category, and all the transactions that used that category will now show "Education:Memberships" instead of "Household:Memberships".  
+If instead you hold the Control key while you drag you will see a different message showing that this will be a merge operation:
 
-If you click "Merge" it will re-categorize all the transactions (or splits) that used to say "Household:Memberships" so they will all say "Household" instead.  So in a way "Merge" is like a delete operation for the category, but instead of leaving the transactions uncategorized, it moves them all to the new category you chose.
+![](Images/Categories7.png)
+
+When the "Merge" is complete all transactions that used "Fun:Videos" will now have the category "Fun:Movies" so you have one less subcategory under Fun:
+
+![](Images/Categories8.png)
 
 
 See also [Auto Categorization](Auto%20Categorization) | [Home](Home) | [History Chart](History%20Chart)

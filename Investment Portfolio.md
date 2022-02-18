@@ -11,7 +11,7 @@ If you select the "**Investment Portfolio** " option under the Reports menu you 
 
 The Gain/Loss is computed from when the stocks were purchased.   If you marked an account as tax deferred in the Account properties, then the securities in that account will be separated out in this pie chart prefixed with "**Tax Deferred** ".  Similarly Retirement accounts are also grouped separately.
 
-The above summary is followed by a list of all positions still held (after accounting for all Sell/Remove transactions) grouped by the security type.  For example, you will see a summary like this for Equities:
+The above summary is followed by a list of all positions still held (after accounting for all Sell/Remove transactions) grouped by the security type.  For example, you will see a summary like this:
 
 ![](Images/Investment%20Portfolio1.png)
 

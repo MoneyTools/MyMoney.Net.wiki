@@ -5,7 +5,7 @@ Friday, March 16, 2012
 
 [Home](Home)
 
-The **MyMoney**  application shows you information about the available updates that you can download.  First it pings the web site and finds the latest info and if a newer version is available a new button appears on top right of the toolbar:
+The **MyMoney**  application shows you information about the available updates that you can download.  First it pings the web site and finds the latest info and if a newer version is available a new button appears on top right of the toolbar titled "View Changes" or "View Updates":
 
 ![](Images/Updates.png)
 

@@ -8,17 +8,15 @@ Friday, August 26, 2011
 When you create an account of type "**Brokerage** " or "**Retirement** " the Transactions View changes to show some additional columns.  You will also see two tabs at the top, the first is the "activity" transactions, that you can edit.
 The second provides a portfolio report.
 
-![](Images/Investment%20Accounts.png)
-
 The transaction columns are augmented with the ability to record Buy/Sell/Add/Remove activity with Securities (Stocks, Mutual Funds, etc). The following shows a Sell, a Buy and a deposit from "Dividends" :
 
-![](Images/Investment%20Accounts1.png)
+![](Images/Investment%20Accounts.png)
 
 The quantity of shares bought or sold is the exact number of shares on that date.  Do **NOT**  adjust the numbers based on future stock splits.  That is taken care of automatically via the [Securities](Securities) view.  The Balance in this view is just the cash balance, not the overall market value of the account.
 
 The "**Activity** "  column provides the following dropdown:
 
-![](Images/Investment%20Accounts2.png)
+![](Images/Investment%20Accounts1.png)
 
 ### Add 
 Is when stocks are transferred into an account.
@@ -45,7 +43,7 @@ You can view all the transactions associated with a single security by right cli
 
 This view has some additional columns:
 
-![](Images/Investment%20Accounts3.png)
+![](Images/Investment%20Accounts2.png)
 
 The security may be held in multiple Accounts.  The FIFO column shows buy/sell activity (assuming FIFO rule). Then the remaining columns have the following meaning:
 * **Units** : actual units involved in      the transaction only applicable to buy, sell, add or remove transactions.
@@ -61,6 +59,8 @@ The security may be held in multiple Accounts.  The FIFO column shows buy/sell 
 
 ### Portfolio Tab
 Once the security information with stock splits is setup using the [Securities](Securities) view and current prices are available (either downloaded automatically using [Stock Quote Services](Stock%20Quote%20Services), or entered by hand in the Securities view), you can use the second tab of your Investment account called "Portfolio".  This tab provides a report just for this account listing the holdings in that account (ignoring similar holdings in other accounts).  See [Investment Portfolio](Investment%20Portfolio) for details on what is in this report.
+
+![](Images/Investment%20Accounts3.png)
 
 
 [Quick Search](Quick%20Search)|[Filtering](Filtering)|[Transfers](Transfers)| 

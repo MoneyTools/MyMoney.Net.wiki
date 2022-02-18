@@ -11,7 +11,10 @@ For example, in the following we see a duplicate transaction for $11.73 to Paner
 
 ![](Images/Merging.png)
 
-In this case if you agree it is a duplicate you can click the "Merge" button and the transactions will be merged.  You can do the same operation using drag/drop.
+In this case if you agree it is a duplicate you can click the "Merge" button and the transactions will be merged.  You can do the same operation using drag/drop.  Note that if a row is selected and you left click it again to begin a drag drop it will not drag drop it will go into edit mode:
+![](Images/Merging1.png)
+
+To solve this, click on a different row, then you can drag this row.
 
 The transactions are merged in a way that tries to preserve any information that you might have entered in each transaction.  For example, if you added a Category on one, and a Memo on the other, both of these edits will be preserved.
 

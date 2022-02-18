@@ -5,7 +5,7 @@ Wednesday, February 08, 2012
 
 [Home](Home)
 
-You can associate your categories with "Tax Categories" using the following field of the Category Properties dialog:
+You can associate your categories with "Tax Categories" using the field shown in the Category Properties dialog below:
 
 ![](Images/Tax%20Report.png)
 
