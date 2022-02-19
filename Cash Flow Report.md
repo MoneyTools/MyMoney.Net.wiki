@@ -19,15 +19,20 @@ You can expand these summaries to see data by category, for example, if you expa
 
 You can click any blue linked number to see the transactions behind that cell in the report.  Use the back button to get back to the report.
 
-You can change the columns so they show tallies for 1 month versus an entire year by selecting "by month" in this drop down.
+If you have transactions with no Category or a category with type None then you will also get an "Unknown" row in your cashflow report.  It also reports any Split transactions that have unassigned amounts (the splits do not add up to the transaction amount) The link here is a handy way to find all those transactions that need to be fixed.
 
 ![](Images/Cash%20Flow%20Report3.png)
+
+
+You can change the columns so they show tallies for 1 month versus an entire year by selecting "by month" in this drop down.
+
+![](Images/Cash%20Flow%20Report4.png)
 
 You probably should reduce the date range to 1 year otherwise you will get a lot of columns!
 
 You will also see an export button which you can use to get a .csv file that you can then play with in your favorite spreadsheet app:
 
-![](Images/Cash%20Flow%20Report4.png)
+![](Images/Cash%20Flow%20Report5.png)
 
 
 The bottom of the report also shows the Net cash flow for the selected period.
